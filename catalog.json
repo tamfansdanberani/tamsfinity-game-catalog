@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T17:34:02.777Z",
+  "updatedAt": "2026-11-26T17:50:26.174Z",
   "games": [
     {
       "slug": "mbg",
@@ -233,6 +233,66 @@
         "description": "Preset terlengkap: Spawn 69 spesies ikan & variasi level, gift daging proporsional, avatar gifter in-game, kontrol level, dan cheat ikan.",
         "descriptionEn": "Complete preset: spawn 69 fish species & level variations, proportional meat gifts, in-game gifter avatars, and level controls.",
         "templateUrl": "presets/fng.json"
+      }
+    },
+    {
+      "slug": "demo-test",
+      "actionGameId": "demo-test",
+      "presetKey": "demo-test",
+      "enabled": true,
+      "order": 4,
+      "name": "Demo Test Mod x Tamsfinity",
+      "actionLabel": "Demo Test Mod (Uji Coba Dinamis)",
+      "subtitle": "Game uji coba dinamis — tampil tanpa update .exe",
+      "subtitleEn": "Dynamic catalog test mod — appears without updating .exe",
+      "version": "v0.1 Demo",
+      "badge": "UJI COBA",
+      "themeColor": "#a855f7",
+      "accentGradient": "linear-gradient(135deg, #a855f7, #6366f1)",
+      "headerBackground": "linear-gradient(135deg, #1e1b4b 0%, #3b0764 55%, #0f172a 100%)",
+      "iconUrl": "",
+      "bannerUrl": "",
+      "description": "Kartu game sementara ini ditarik otomatis langsung dari GitHub catalog.json untuk membuktikan mod baru langsung muncul di Game Center, Action, dan 1-Click Preset tanpa update aplikasi.",
+      "descriptionEn": "Temporary test card loaded live from GitHub catalog.json to demonstrate new game mods appearing across Game Center, Actions, and 1-Click Presets without app updates.",
+      "features": [
+        "Muncul Tanpa Update Exe",
+        "3 Aksi Demo + Timer",
+        "1-Click Preset Uji Coba",
+        "Bisa Dihapus Kapan Saja"
+      ],
+      "featuresEn": [
+        "No App Update Needed",
+        "3 Demo Actions + Timer",
+        "1-Click Test Preset",
+        "Removable Anytime"
+      ],
+      "license": {
+        "mode": "free",
+        "freeLabel": "Gratis (Uji Coba)",
+        "freeLabelEn": "Free (Demo Test)"
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-game-catalog",
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6899",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "test_spawn",
+        "avatarProxyFormat": "none",
+        "durationCommands": [
+          "test_buff"
+        ]
+      },
+      "commandsUrl": "commands/demo-test.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "DemoTestxTamsfinity",
+        "title": "Demo Test Mod · Uji Coba Katalog",
+        "badge": "1 Action & 1 Event",
+        "icon": "rocket_launch",
+        "accentColor": "#a855f7",
+        "description": "Preset sementara untuk menguji fitur Dynamic Game Catalog langsung dari GitHub.",
+        "descriptionEn": "Temporary preset to verify GitHub Dynamic Game Catalog.",
+        "templateUrl": "presets/demo-test.json"
       }
     }
   ]

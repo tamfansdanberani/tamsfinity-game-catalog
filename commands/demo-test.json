@@ -1,0 +1,18 @@
+[
+  {
+    "value": "test_spawn",
+    "label": "🚀 Spawn Demo Object (Uji Coba)",
+    "color": "#38bdf8"
+  },
+  {
+    "value": "test_chaos",
+    "label": "💥 Chaos Effect (Uji Coba)",
+    "color": "#f97316"
+  },
+  {
+    "value": "test_buff",
+    "label": "🛡️ Buff Timed 30s (Uji Coba)",
+    "color": "#facc15",
+    "supportsDuration": true
+  }
+]

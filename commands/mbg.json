@@ -1,0 +1,118 @@
+[
+  {
+    "value": "spawn_ambulance",
+    "label": "Ambulance"
+  },
+  {
+    "value": "spawn_rocket",
+    "label": "Rocket"
+  },
+  {
+    "value": "spawn_gojek",
+    "label": "Gojek"
+  },
+  {
+    "value": "spawn_angkot",
+    "label": "Angkot"
+  },
+  {
+    "value": "spawn_taxi",
+    "label": "Taxi"
+  },
+  {
+    "value": "spawn_pickup",
+    "label": "Pickup"
+  },
+  {
+    "value": "spawn_pertamina",
+    "label": "Pertamina"
+  },
+  {
+    "value": "spawn_bus",
+    "label": "Bus Gunung Harta"
+  },
+  {
+    "value": "spawn_jet",
+    "label": "Jet Tempur"
+  },
+  {
+    "value": "spawn_kopdes",
+    "label": "Kopdes"
+  },
+  {
+    "value": "spawn_ufo",
+    "label": "UFO Alien"
+  },
+  {
+    "value": "spawn_meteor",
+    "label": "Meteor"
+  },
+  {
+    "value": "spawn_goku",
+    "label": "Goku"
+  },
+  {
+    "value": "spawn_luffy",
+    "label": "Luffy Gear 5"
+  },
+  {
+    "value": "spawn_horeg",
+    "label": "Sound Horeg"
+  },
+  {
+    "value": "spawn_maybank",
+    "label": "Maybank"
+  },
+  {
+    "value": "spawn_petronas",
+    "label": "Petronas"
+  },
+  {
+    "value": "spawn_pm",
+    "label": "PM"
+  },
+  {
+    "value": "spawn_jnt",
+    "label": "J&T Express"
+  },
+  {
+    "value": "spawn_rxking",
+    "label": "RX King"
+  },
+  {
+    "value": "spawn_ngabers",
+    "label": "Ngabers Aerox"
+  },
+  {
+    "value": "spawn_indomaret",
+    "label": "Indomaret"
+  },
+  {
+    "value": "spawn_alfamart",
+    "label": "Alfamart"
+  },
+  {
+    "value": "spawn_damkar",
+    "label": "Damkar"
+  },
+  {
+    "value": "spawn_nyiroro",
+    "label": "Nyi Roro Kidul"
+  },
+  {
+    "value": "spawn_gatotkaca",
+    "label": "Gatotkaca"
+  },
+  {
+    "value": "spin",
+    "label": "Spin Roda"
+  },
+  {
+    "value": "reset_to_start",
+    "label": "Reset ke Start"
+  },
+  {
+    "value": "teleport_to_win",
+    "label": "Teleport Menang"
+  }
+]

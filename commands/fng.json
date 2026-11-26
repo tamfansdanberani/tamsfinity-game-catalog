@@ -1,0 +1,4178 @@
+[
+  {
+    "value": "gantiikan",
+    "label": "🎲 Ganti Ikan Player (Acak)",
+    "color": "#38bdf8",
+    "group": "Gameplay"
+  },
+  {
+    "value": "spawn_random_bos",
+    "label": "👑 Spawn Ikan BOSS Acak",
+    "color": "#f59e0b",
+    "group": "Gameplay"
+  },
+  {
+    "value": "spawn_random_all",
+    "label": "🌊 Spawn Ikan Acak Semua Jenis",
+    "color": "#60a5fa",
+    "group": "Gameplay"
+  },
+  {
+    "value": "spawn_random_ikan",
+    "label": "🐟 Spawn Ikan Normal Acak",
+    "color": "#4ade80",
+    "group": "Gameplay"
+  },
+  {
+    "value": "duplikatikan",
+    "label": "👥 Duplikat Ikan Player",
+    "color": "#a78bfa",
+    "group": "Gameplay"
+  },
+  {
+    "value": "sleepfish",
+    "label": "💤 Buat Ikan Tertidur (Sleep)",
+    "color": "#94a3b8",
+    "group": "Gameplay"
+  },
+  {
+    "value": "deathfish",
+    "label": "💀 Matikan Ikan Player (Death)",
+    "color": "#ef4444",
+    "group": "Gameplay"
+  },
+  {
+    "value": "daging",
+    "label": "🥩 Beri Makan / Daging",
+    "color": "#f87171",
+    "group": "Gameplay"
+  },
+  {
+    "value": "scan_daging",
+    "label": "🔍 Scan Daging Sekitar",
+    "color": "#fb923c",
+    "group": "Gameplay"
+  },
+  {
+    "value": "levelnaik1",
+    "label": "⬆️ Naik 1 Level",
+    "color": "#34d399",
+    "group": "Level Control"
+  },
+  {
+    "value": "levelnaik1000",
+    "label": "🚀 Naik 1000 Level (Max)",
+    "color": "#10b981",
+    "group": "Level Control"
+  },
+  {
+    "value": "levelturun1",
+    "label": "⬇️ Turun 1 Level",
+    "color": "#fbbf24",
+    "group": "Level Control"
+  },
+  {
+    "value": "levelturun1000",
+    "label": "💀 Turun 1000 Level (Reset)",
+    "color": "#ef4444",
+    "group": "Level Control"
+  },
+  {
+    "value": "tele",
+    "label": "🌀 Teleport Ikan ke Depan",
+    "color": "#c084fc",
+    "group": "Gameplay"
+  },
+  {
+    "value": "spawn_aligator50",
+    "label": "Spawn Aligator gar - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_aligator70",
+    "label": "Spawn Aligator gar - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_aligator100",
+    "label": "Spawn Aligator gar - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_aligator150",
+    "label": "Spawn Aligator gar - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_aligator200",
+    "label": "Spawn Aligator gar - Lvl 200",
+    "color": "#facc15",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_aligator300",
+    "label": "Spawn Aligator gar - Lvl 300",
+    "color": "#facc15",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_aligator500",
+    "label": "Spawn Aligator gar - Lvl 500",
+    "color": "#facc15",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_aligator700",
+    "label": "Spawn Aligator gar - Lvl 700",
+    "color": "#f97316",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_aligator900",
+    "label": "Spawn Aligator gar - Lvl 900",
+    "color": "#f97316",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_aligator1500",
+    "label": "Spawn Aligator gar - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Aligator gar"
+  },
+  {
+    "value": "spawn_anglerfish50",
+    "label": "Spawn Angler fish - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_anglerfish70",
+    "label": "Spawn Angler fish - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_anglerfish100",
+    "label": "Spawn Angler fish - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_anglerfish150",
+    "label": "Spawn Angler fish - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_anglerfish200",
+    "label": "Spawn Angler fish - Lvl 200",
+    "color": "#facc15",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_anglerfish300",
+    "label": "Spawn Angler fish - Lvl 300",
+    "color": "#facc15",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_anglerfish500",
+    "label": "Spawn Angler fish - Lvl 500",
+    "color": "#facc15",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_anglerfish700",
+    "label": "Spawn Angler fish - Lvl 700",
+    "color": "#f97316",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_anglerfish900",
+    "label": "Spawn Angler fish - Lvl 900",
+    "color": "#f97316",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_anglerfish1500",
+    "label": "Spawn Angler fish - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Angler fish"
+  },
+  {
+    "value": "spawn_arapaima50",
+    "label": "Spawn Arapaima - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arapaima70",
+    "label": "Spawn Arapaima - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arapaima100",
+    "label": "Spawn Arapaima - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arapaima150",
+    "label": "Spawn Arapaima - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arapaima200",
+    "label": "Spawn Arapaima - Lvl 200",
+    "color": "#facc15",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arapaima300",
+    "label": "Spawn Arapaima - Lvl 300",
+    "color": "#facc15",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arapaima500",
+    "label": "Spawn Arapaima - Lvl 500",
+    "color": "#facc15",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arapaima700",
+    "label": "Spawn Arapaima - Lvl 700",
+    "color": "#f97316",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arapaima900",
+    "label": "Spawn Arapaima - Lvl 900",
+    "color": "#f97316",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arapaima1500",
+    "label": "Spawn Arapaima - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Arapaima"
+  },
+  {
+    "value": "spawn_arowana50",
+    "label": "Spawn Arowana - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_arowana70",
+    "label": "Spawn Arowana - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_arowana100",
+    "label": "Spawn Arowana - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_arowana150",
+    "label": "Spawn Arowana - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_arowana200",
+    "label": "Spawn Arowana - Lvl 200",
+    "color": "#facc15",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_arowana300",
+    "label": "Spawn Arowana - Lvl 300",
+    "color": "#facc15",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_arowana500",
+    "label": "Spawn Arowana - Lvl 500",
+    "color": "#facc15",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_arowana700",
+    "label": "Spawn Arowana - Lvl 700",
+    "color": "#f97316",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_arowana900",
+    "label": "Spawn Arowana - Lvl 900",
+    "color": "#f97316",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_arowana1500",
+    "label": "Spawn Arowana - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Arowana"
+  },
+  {
+    "value": "spawn_bandeng50",
+    "label": "Spawn Bandeng - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_bandeng70",
+    "label": "Spawn Bandeng - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_bandeng100",
+    "label": "Spawn Bandeng - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_bandeng150",
+    "label": "Spawn Bandeng - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_bandeng200",
+    "label": "Spawn Bandeng - Lvl 200",
+    "color": "#facc15",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_bandeng300",
+    "label": "Spawn Bandeng - Lvl 300",
+    "color": "#facc15",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_bandeng500",
+    "label": "Spawn Bandeng - Lvl 500",
+    "color": "#facc15",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_bandeng700",
+    "label": "Spawn Bandeng - Lvl 700",
+    "color": "#f97316",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_bandeng900",
+    "label": "Spawn Bandeng - Lvl 900",
+    "color": "#f97316",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_bandeng1500",
+    "label": "Spawn Bandeng - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Bandeng"
+  },
+  {
+    "value": "spawn_barracuda50",
+    "label": "Spawn Barracuda - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_barracuda70",
+    "label": "Spawn Barracuda - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_barracuda100",
+    "label": "Spawn Barracuda - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_barracuda150",
+    "label": "Spawn Barracuda - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_barracuda200",
+    "label": "Spawn Barracuda - Lvl 200",
+    "color": "#facc15",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_barracuda300",
+    "label": "Spawn Barracuda - Lvl 300",
+    "color": "#facc15",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_barracuda500",
+    "label": "Spawn Barracuda - Lvl 500",
+    "color": "#facc15",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_barracuda700",
+    "label": "Spawn Barracuda - Lvl 700",
+    "color": "#f97316",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_barracuda900",
+    "label": "Spawn Barracuda - Lvl 900",
+    "color": "#f97316",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_barracuda1500",
+    "label": "Spawn Barracuda - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Barracuda"
+  },
+  {
+    "value": "spawn_bass50",
+    "label": "Spawn Bass - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_bass70",
+    "label": "Spawn Bass - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_bass100",
+    "label": "Spawn Bass - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_bass150",
+    "label": "Spawn Bass - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_bass200",
+    "label": "Spawn Bass - Lvl 200",
+    "color": "#facc15",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_bass300",
+    "label": "Spawn Bass - Lvl 300",
+    "color": "#facc15",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_bass500",
+    "label": "Spawn Bass - Lvl 500",
+    "color": "#facc15",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_bass700",
+    "label": "Spawn Bass - Lvl 700",
+    "color": "#f97316",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_bass900",
+    "label": "Spawn Bass - Lvl 900",
+    "color": "#f97316",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_bass1500",
+    "label": "Spawn Bass - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Bass"
+  },
+  {
+    "value": "spawn_beluga50",
+    "label": "Spawn Beluga - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_beluga70",
+    "label": "Spawn Beluga - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_beluga100",
+    "label": "Spawn Beluga - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_beluga150",
+    "label": "Spawn Beluga - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_beluga200",
+    "label": "Spawn Beluga - Lvl 200",
+    "color": "#facc15",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_beluga300",
+    "label": "Spawn Beluga - Lvl 300",
+    "color": "#facc15",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_beluga500",
+    "label": "Spawn Beluga - Lvl 500",
+    "color": "#facc15",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_beluga700",
+    "label": "Spawn Beluga - Lvl 700",
+    "color": "#f97316",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_beluga900",
+    "label": "Spawn Beluga - Lvl 900",
+    "color": "#f97316",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_beluga1500",
+    "label": "Spawn Beluga - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Beluga"
+  },
+  {
+    "value": "spawn_betta50",
+    "label": "Spawn Betta Fish - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_betta70",
+    "label": "Spawn Betta Fish - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_betta100",
+    "label": "Spawn Betta Fish - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_betta150",
+    "label": "Spawn Betta Fish - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_betta200",
+    "label": "Spawn Betta Fish - Lvl 200",
+    "color": "#facc15",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_betta300",
+    "label": "Spawn Betta Fish - Lvl 300",
+    "color": "#facc15",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_betta500",
+    "label": "Spawn Betta Fish - Lvl 500",
+    "color": "#facc15",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_betta700",
+    "label": "Spawn Betta Fish - Lvl 700",
+    "color": "#f97316",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_betta900",
+    "label": "Spawn Betta Fish - Lvl 900",
+    "color": "#f97316",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_betta1500",
+    "label": "Spawn Betta Fish - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Betta Fish"
+  },
+  {
+    "value": "spawn_blacktip50",
+    "label": "Spawn Blacktip shark - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_blacktip70",
+    "label": "Spawn Blacktip shark - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_blacktip100",
+    "label": "Spawn Blacktip shark - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_blacktip150",
+    "label": "Spawn Blacktip shark - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_blacktip200",
+    "label": "Spawn Blacktip shark - Lvl 200",
+    "color": "#facc15",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_blacktip300",
+    "label": "Spawn Blacktip shark - Lvl 300",
+    "color": "#facc15",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_blacktip500",
+    "label": "Spawn Blacktip shark - Lvl 500",
+    "color": "#facc15",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_blacktip700",
+    "label": "Spawn Blacktip shark - Lvl 700",
+    "color": "#f97316",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_blacktip900",
+    "label": "Spawn Blacktip shark - Lvl 900",
+    "color": "#f97316",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_blacktip1500",
+    "label": "Spawn Blacktip shark - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Blacktip shark"
+  },
+  {
+    "value": "spawn_bloop50",
+    "label": "Spawn Bloop - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bloop70",
+    "label": "Spawn Bloop - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bloop100",
+    "label": "Spawn Bloop - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bloop150",
+    "label": "Spawn Bloop - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bloop200",
+    "label": "Spawn Bloop - Lvl 200",
+    "color": "#facc15",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bloop300",
+    "label": "Spawn Bloop - Lvl 300",
+    "color": "#facc15",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bloop500",
+    "label": "Spawn Bloop - Lvl 500",
+    "color": "#facc15",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bloop700",
+    "label": "Spawn Bloop - Lvl 700",
+    "color": "#f97316",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bloop900",
+    "label": "Spawn Bloop - Lvl 900",
+    "color": "#f97316",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bloop1500",
+    "label": "Spawn Bloop - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Bloop"
+  },
+  {
+    "value": "spawn_bonrex50",
+    "label": "Spawn Bonrex - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_bonrex70",
+    "label": "Spawn Bonrex - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_bonrex100",
+    "label": "Spawn Bonrex - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_bonrex150",
+    "label": "Spawn Bonrex - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_bonrex200",
+    "label": "Spawn Bonrex - Lvl 200",
+    "color": "#facc15",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_bonrex300",
+    "label": "Spawn Bonrex - Lvl 300",
+    "color": "#facc15",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_bonrex500",
+    "label": "Spawn Bonrex - Lvl 500",
+    "color": "#facc15",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_bonrex700",
+    "label": "Spawn Bonrex - Lvl 700",
+    "color": "#f97316",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_bonrex900",
+    "label": "Spawn Bonrex - Lvl 900",
+    "color": "#f97316",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_bonrex1500",
+    "label": "Spawn Bonrex - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Bonrex"
+  },
+  {
+    "value": "spawn_catfish50",
+    "label": "Spawn Catfish - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_catfish70",
+    "label": "Spawn Catfish - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_catfish100",
+    "label": "Spawn Catfish - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_catfish150",
+    "label": "Spawn Catfish - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_catfish200",
+    "label": "Spawn Catfish - Lvl 200",
+    "color": "#facc15",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_catfish300",
+    "label": "Spawn Catfish - Lvl 300",
+    "color": "#facc15",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_catfish500",
+    "label": "Spawn Catfish - Lvl 500",
+    "color": "#facc15",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_catfish700",
+    "label": "Spawn Catfish - Lvl 700",
+    "color": "#f97316",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_catfish900",
+    "label": "Spawn Catfish - Lvl 900",
+    "color": "#f97316",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_catfish1500",
+    "label": "Spawn Catfish - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Catfish"
+  },
+  {
+    "value": "spawn_nimo10",
+    "label": "Spawn Clownfish - Lvl 10",
+    "color": "#38bdf8",
+    "group": "Clownfish"
+  },
+  {
+    "value": "spawn_coccosteus50",
+    "label": "Spawn Coccosteus - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_coccosteus70",
+    "label": "Spawn Coccosteus - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_coccosteus100",
+    "label": "Spawn Coccosteus - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_coccosteus150",
+    "label": "Spawn Coccosteus - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_coccosteus200",
+    "label": "Spawn Coccosteus - Lvl 200",
+    "color": "#facc15",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_coccosteus300",
+    "label": "Spawn Coccosteus - Lvl 300",
+    "color": "#facc15",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_coccosteus500",
+    "label": "Spawn Coccosteus - Lvl 500",
+    "color": "#facc15",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_coccosteus700",
+    "label": "Spawn Coccosteus - Lvl 700",
+    "color": "#f97316",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_coccosteus900",
+    "label": "Spawn Coccosteus - Lvl 900",
+    "color": "#f97316",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_coccosteus1500",
+    "label": "Spawn Coccosteus - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Coccosteus"
+  },
+  {
+    "value": "spawn_dolphin50",
+    "label": "Spawn Dolphin - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dolphin70",
+    "label": "Spawn Dolphin - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dolphin100",
+    "label": "Spawn Dolphin - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dolphin150",
+    "label": "Spawn Dolphin - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dolphin200",
+    "label": "Spawn Dolphin - Lvl 200",
+    "color": "#facc15",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dolphin300",
+    "label": "Spawn Dolphin - Lvl 300",
+    "color": "#facc15",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dolphin500",
+    "label": "Spawn Dolphin - Lvl 500",
+    "color": "#facc15",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dolphin700",
+    "label": "Spawn Dolphin - Lvl 700",
+    "color": "#f97316",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dolphin900",
+    "label": "Spawn Dolphin - Lvl 900",
+    "color": "#f97316",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dolphin1500",
+    "label": "Spawn Dolphin - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Dolphin"
+  },
+  {
+    "value": "spawn_dorudon50",
+    "label": "Spawn Dorudon - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dorudon70",
+    "label": "Spawn Dorudon - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dorudon100",
+    "label": "Spawn Dorudon - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dorudon150",
+    "label": "Spawn Dorudon - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dorudon200",
+    "label": "Spawn Dorudon - Lvl 200",
+    "color": "#facc15",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dorudon300",
+    "label": "Spawn Dorudon - Lvl 300",
+    "color": "#facc15",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dorudon500",
+    "label": "Spawn Dorudon - Lvl 500",
+    "color": "#facc15",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dorudon700",
+    "label": "Spawn Dorudon - Lvl 700",
+    "color": "#f97316",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dorudon900",
+    "label": "Spawn Dorudon - Lvl 900",
+    "color": "#f97316",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dorudon1500",
+    "label": "Spawn Dorudon - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Dorudon"
+  },
+  {
+    "value": "spawn_dunkleosteus50",
+    "label": "Spawn Dunkleosteus - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_dunkleosteus70",
+    "label": "Spawn Dunkleosteus - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_dunkleosteus100",
+    "label": "Spawn Dunkleosteus - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_dunkleosteus150",
+    "label": "Spawn Dunkleosteus - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_dunkleosteus200",
+    "label": "Spawn Dunkleosteus - Lvl 200",
+    "color": "#facc15",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_dunkleosteus300",
+    "label": "Spawn Dunkleosteus - Lvl 300",
+    "color": "#facc15",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_dunkleosteus500",
+    "label": "Spawn Dunkleosteus - Lvl 500",
+    "color": "#facc15",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_dunkleosteus700",
+    "label": "Spawn Dunkleosteus - Lvl 700",
+    "color": "#f97316",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_dunkleosteus900",
+    "label": "Spawn Dunkleosteus - Lvl 900",
+    "color": "#f97316",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_dunkleosteus1500",
+    "label": "Spawn Dunkleosteus - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Dunkleosteus"
+  },
+  {
+    "value": "spawn_buaya50",
+    "label": "Spawn Dwarf Caiman - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_buaya70",
+    "label": "Spawn Dwarf Caiman - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_buaya100",
+    "label": "Spawn Dwarf Caiman - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_buaya150",
+    "label": "Spawn Dwarf Caiman - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_buaya200",
+    "label": "Spawn Dwarf Caiman - Lvl 200",
+    "color": "#facc15",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_buaya300",
+    "label": "Spawn Dwarf Caiman - Lvl 300",
+    "color": "#facc15",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_buaya500",
+    "label": "Spawn Dwarf Caiman - Lvl 500",
+    "color": "#facc15",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_buaya700",
+    "label": "Spawn Dwarf Caiman - Lvl 700",
+    "color": "#f97316",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_buaya900",
+    "label": "Spawn Dwarf Caiman - Lvl 900",
+    "color": "#f97316",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_buaya1500",
+    "label": "Spawn Dwarf Caiman - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Dwarf Caiman"
+  },
+  {
+    "value": "spawn_electric_eel50",
+    "label": "Spawn Electric eel - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_electric_eel70",
+    "label": "Spawn Electric eel - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_electric_eel100",
+    "label": "Spawn Electric eel - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_electric_eel150",
+    "label": "Spawn Electric eel - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_electric_eel200",
+    "label": "Spawn Electric eel - Lvl 200",
+    "color": "#facc15",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_electric_eel300",
+    "label": "Spawn Electric eel - Lvl 300",
+    "color": "#facc15",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_electric_eel500",
+    "label": "Spawn Electric eel - Lvl 500",
+    "color": "#facc15",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_electric_eel700",
+    "label": "Spawn Electric eel - Lvl 700",
+    "color": "#f97316",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_electric_eel900",
+    "label": "Spawn Electric eel - Lvl 900",
+    "color": "#f97316",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_electric_eel1500",
+    "label": "Spawn Electric eel - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Electric eel"
+  },
+  {
+    "value": "spawn_evilcrab50",
+    "label": "Spawn Evil king crab - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_evilcrab70",
+    "label": "Spawn Evil king crab - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_evilcrab100",
+    "label": "Spawn Evil king crab - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_evilcrab150",
+    "label": "Spawn Evil king crab - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_evilcrab200",
+    "label": "Spawn Evil king crab - Lvl 200",
+    "color": "#facc15",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_evilcrab300",
+    "label": "Spawn Evil king crab - Lvl 300",
+    "color": "#facc15",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_evilcrab500",
+    "label": "Spawn Evil king crab - Lvl 500",
+    "color": "#facc15",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_evilcrab700",
+    "label": "Spawn Evil king crab - Lvl 700",
+    "color": "#f97316",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_evilcrab900",
+    "label": "Spawn Evil king crab - Lvl 900",
+    "color": "#f97316",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_evilcrab1500",
+    "label": "Spawn Evil king crab - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Evil king crab"
+  },
+  {
+    "value": "spawn_goliath50",
+    "label": "Spawn Goliath - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_goliath70",
+    "label": "Spawn Goliath - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_goliath100",
+    "label": "Spawn Goliath - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_goliath150",
+    "label": "Spawn Goliath - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_goliath200",
+    "label": "Spawn Goliath - Lvl 200",
+    "color": "#facc15",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_goliath300",
+    "label": "Spawn Goliath - Lvl 300",
+    "color": "#facc15",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_goliath500",
+    "label": "Spawn Goliath - Lvl 500",
+    "color": "#facc15",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_goliath700",
+    "label": "Spawn Goliath - Lvl 700",
+    "color": "#f97316",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_goliath900",
+    "label": "Spawn Goliath - Lvl 900",
+    "color": "#f97316",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_goliath1500",
+    "label": "Spawn Goliath - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Goliath"
+  },
+  {
+    "value": "spawn_granmaja50",
+    "label": "Spawn Gran Maja - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_granmaja70",
+    "label": "Spawn Gran Maja - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_granmaja100",
+    "label": "Spawn Gran Maja - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_granmaja150",
+    "label": "Spawn Gran Maja - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_granmaja200",
+    "label": "Spawn Gran Maja - Lvl 200",
+    "color": "#facc15",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_granmaja300",
+    "label": "Spawn Gran Maja - Lvl 300",
+    "color": "#facc15",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_granmaja500",
+    "label": "Spawn Gran Maja - Lvl 500",
+    "color": "#facc15",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_granmaja700",
+    "label": "Spawn Gran Maja - Lvl 700",
+    "color": "#f97316",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_granmaja900",
+    "label": "Spawn Gran Maja - Lvl 900",
+    "color": "#f97316",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_granmaja1500",
+    "label": "Spawn Gran Maja - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Gran Maja"
+  },
+  {
+    "value": "spawn_mecha50",
+    "label": "Spawn Great Mecha - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_mecha70",
+    "label": "Spawn Great Mecha - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_mecha100",
+    "label": "Spawn Great Mecha - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_mecha150",
+    "label": "Spawn Great Mecha - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_mecha200",
+    "label": "Spawn Great Mecha - Lvl 200",
+    "color": "#facc15",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_mecha300",
+    "label": "Spawn Great Mecha - Lvl 300",
+    "color": "#facc15",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_mecha500",
+    "label": "Spawn Great Mecha - Lvl 500",
+    "color": "#facc15",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_mecha700",
+    "label": "Spawn Great Mecha - Lvl 700",
+    "color": "#f97316",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_mecha900",
+    "label": "Spawn Great Mecha - Lvl 900",
+    "color": "#f97316",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_mecha1500",
+    "label": "Spawn Great Mecha - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Great Mecha"
+  },
+  {
+    "value": "spawn_great_white50",
+    "label": "Spawn Great White - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white70",
+    "label": "Spawn Great White - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white100",
+    "label": "Spawn Great White - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white150",
+    "label": "Spawn Great White - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white200",
+    "label": "Spawn Great White - Lvl 200",
+    "color": "#facc15",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white300",
+    "label": "Spawn Great White - Lvl 300",
+    "color": "#facc15",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white500",
+    "label": "Spawn Great White - Lvl 500",
+    "color": "#facc15",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white700",
+    "label": "Spawn Great White - Lvl 700",
+    "color": "#f97316",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white900",
+    "label": "Spawn Great White - Lvl 900",
+    "color": "#f97316",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white1500",
+    "label": "Spawn Great White - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Great White"
+  },
+  {
+    "value": "spawn_great_white250",
+    "label": "Spawn Great White2 - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white270",
+    "label": "Spawn Great White2 - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white2100",
+    "label": "Spawn Great White2 - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white2150",
+    "label": "Spawn Great White2 - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white2200",
+    "label": "Spawn Great White2 - Lvl 200",
+    "color": "#facc15",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white2300",
+    "label": "Spawn Great White2 - Lvl 300",
+    "color": "#facc15",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white2500",
+    "label": "Spawn Great White2 - Lvl 500",
+    "color": "#facc15",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white2700",
+    "label": "Spawn Great White2 - Lvl 700",
+    "color": "#f97316",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white2900",
+    "label": "Spawn Great White2 - Lvl 900",
+    "color": "#f97316",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white21500",
+    "label": "Spawn Great White2 - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Great White2"
+  },
+  {
+    "value": "spawn_great_white_shark50",
+    "label": "Spawn Great white shark - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark70",
+    "label": "Spawn Great white shark - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark100",
+    "label": "Spawn Great white shark - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark150",
+    "label": "Spawn Great white shark - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark200",
+    "label": "Spawn Great white shark - Lvl 200",
+    "color": "#facc15",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark300",
+    "label": "Spawn Great white shark - Lvl 300",
+    "color": "#facc15",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark500",
+    "label": "Spawn Great white shark - Lvl 500",
+    "color": "#facc15",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark700",
+    "label": "Spawn Great white shark - Lvl 700",
+    "color": "#f97316",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark900",
+    "label": "Spawn Great white shark - Lvl 900",
+    "color": "#f97316",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark1500",
+    "label": "Spawn Great white shark - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Great white shark"
+  },
+  {
+    "value": "spawn_great_white_shark_150",
+    "label": "Spawn Great white shark 1 - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_170",
+    "label": "Spawn Great white shark 1 - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_1100",
+    "label": "Spawn Great white shark 1 - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_1150",
+    "label": "Spawn Great white shark 1 - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_1200",
+    "label": "Spawn Great white shark 1 - Lvl 200",
+    "color": "#facc15",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_1300",
+    "label": "Spawn Great white shark 1 - Lvl 300",
+    "color": "#facc15",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_1500",
+    "label": "Spawn Great white shark 1 - Lvl 500",
+    "color": "#facc15",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_1700",
+    "label": "Spawn Great white shark 1 - Lvl 700",
+    "color": "#f97316",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_1900",
+    "label": "Spawn Great white shark 1 - Lvl 900",
+    "color": "#f97316",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_11500",
+    "label": "Spawn Great white shark 1 - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Great white shark 1"
+  },
+  {
+    "value": "spawn_great_white_shark_250",
+    "label": "Spawn Great white shark 2 - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_great_white_shark_270",
+    "label": "Spawn Great white shark 2 - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_great_white_shark_2100",
+    "label": "Spawn Great white shark 2 - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_great_white_shark_2150",
+    "label": "Spawn Great white shark 2 - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_great_white_shark_2200",
+    "label": "Spawn Great white shark 2 - Lvl 200",
+    "color": "#facc15",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_great_white_shark_2300",
+    "label": "Spawn Great white shark 2 - Lvl 300",
+    "color": "#facc15",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_great_white_shark_2500",
+    "label": "Spawn Great white shark 2 - Lvl 500",
+    "color": "#facc15",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_great_white_shark_2700",
+    "label": "Spawn Great white shark 2 - Lvl 700",
+    "color": "#f97316",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_great_white_shark_2900",
+    "label": "Spawn Great white shark 2 - Lvl 900",
+    "color": "#f97316",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_great_white_shark_21500",
+    "label": "Spawn Great white shark 2 - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Great white shark 2"
+  },
+  {
+    "value": "spawn_green_moray50",
+    "label": "Spawn Green Moray - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_green_moray70",
+    "label": "Spawn Green Moray - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_green_moray100",
+    "label": "Spawn Green Moray - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_green_moray150",
+    "label": "Spawn Green Moray - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_green_moray200",
+    "label": "Spawn Green Moray - Lvl 200",
+    "color": "#facc15",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_green_moray300",
+    "label": "Spawn Green Moray - Lvl 300",
+    "color": "#facc15",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_green_moray500",
+    "label": "Spawn Green Moray - Lvl 500",
+    "color": "#facc15",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_green_moray700",
+    "label": "Spawn Green Moray - Lvl 700",
+    "color": "#f97316",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_green_moray900",
+    "label": "Spawn Green Moray - Lvl 900",
+    "color": "#f97316",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_green_moray1500",
+    "label": "Spawn Green Moray - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Green Moray"
+  },
+  {
+    "value": "spawn_hammerhead50",
+    "label": "Spawn Hammerhead - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_hammerhead70",
+    "label": "Spawn Hammerhead - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_hammerhead100",
+    "label": "Spawn Hammerhead - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_hammerhead150",
+    "label": "Spawn Hammerhead - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_hammerhead200",
+    "label": "Spawn Hammerhead - Lvl 200",
+    "color": "#facc15",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_hammerhead300",
+    "label": "Spawn Hammerhead - Lvl 300",
+    "color": "#facc15",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_hammerhead500",
+    "label": "Spawn Hammerhead - Lvl 500",
+    "color": "#facc15",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_hammerhead700",
+    "label": "Spawn Hammerhead - Lvl 700",
+    "color": "#f97316",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_hammerhead900",
+    "label": "Spawn Hammerhead - Lvl 900",
+    "color": "#f97316",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_hammerhead1500",
+    "label": "Spawn Hammerhead - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Hammerhead"
+  },
+  {
+    "value": "spawn_jellyfish50",
+    "label": "Spawn Jellyfish - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_jellyfish70",
+    "label": "Spawn Jellyfish - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_jellyfish100",
+    "label": "Spawn Jellyfish - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_jellyfish150",
+    "label": "Spawn Jellyfish - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_jellyfish200",
+    "label": "Spawn Jellyfish - Lvl 200",
+    "color": "#facc15",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_jellyfish300",
+    "label": "Spawn Jellyfish - Lvl 300",
+    "color": "#facc15",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_jellyfish500",
+    "label": "Spawn Jellyfish - Lvl 500",
+    "color": "#facc15",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_jellyfish700",
+    "label": "Spawn Jellyfish - Lvl 700",
+    "color": "#f97316",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_jellyfish900",
+    "label": "Spawn Jellyfish - Lvl 900",
+    "color": "#f97316",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_jellyfish1500",
+    "label": "Spawn Jellyfish - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Jellyfish"
+  },
+  {
+    "value": "spawn_komodo50",
+    "label": "Spawn Komodo - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_komodo70",
+    "label": "Spawn Komodo - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_komodo100",
+    "label": "Spawn Komodo - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_komodo150",
+    "label": "Spawn Komodo - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_komodo200",
+    "label": "Spawn Komodo - Lvl 200",
+    "color": "#facc15",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_komodo300",
+    "label": "Spawn Komodo - Lvl 300",
+    "color": "#facc15",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_komodo500",
+    "label": "Spawn Komodo - Lvl 500",
+    "color": "#facc15",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_komodo700",
+    "label": "Spawn Komodo - Lvl 700",
+    "color": "#f97316",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_komodo900",
+    "label": "Spawn Komodo - Lvl 900",
+    "color": "#f97316",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_komodo1500",
+    "label": "Spawn Komodo - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Komodo"
+  },
+  {
+    "value": "spawn_krono50",
+    "label": "Spawn Kronosaurus - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_krono70",
+    "label": "Spawn Kronosaurus - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_krono100",
+    "label": "Spawn Kronosaurus - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_krono150",
+    "label": "Spawn Kronosaurus - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_krono200",
+    "label": "Spawn Kronosaurus - Lvl 200",
+    "color": "#facc15",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_krono300",
+    "label": "Spawn Kronosaurus - Lvl 300",
+    "color": "#facc15",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_krono500",
+    "label": "Spawn Kronosaurus - Lvl 500",
+    "color": "#facc15",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_krono700",
+    "label": "Spawn Kronosaurus - Lvl 700",
+    "color": "#f97316",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_krono900",
+    "label": "Spawn Kronosaurus - Lvl 900",
+    "color": "#f97316",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_krono1500",
+    "label": "Spawn Kronosaurus - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Kronosaurus"
+  },
+  {
+    "value": "spawn_leopard_seal50",
+    "label": "Spawn Leopard Seal - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leopard_seal70",
+    "label": "Spawn Leopard Seal - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leopard_seal100",
+    "label": "Spawn Leopard Seal - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leopard_seal150",
+    "label": "Spawn Leopard Seal - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leopard_seal200",
+    "label": "Spawn Leopard Seal - Lvl 200",
+    "color": "#facc15",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leopard_seal300",
+    "label": "Spawn Leopard Seal - Lvl 300",
+    "color": "#facc15",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leopard_seal500",
+    "label": "Spawn Leopard Seal - Lvl 500",
+    "color": "#facc15",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leopard_seal700",
+    "label": "Spawn Leopard Seal - Lvl 700",
+    "color": "#f97316",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leopard_seal900",
+    "label": "Spawn Leopard Seal - Lvl 900",
+    "color": "#f97316",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leopard_seal1500",
+    "label": "Spawn Leopard Seal - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Leopard Seal"
+  },
+  {
+    "value": "spawn_leviathan50",
+    "label": "Spawn Leviatan - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_leviathan70",
+    "label": "Spawn Leviatan - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_leviathan100",
+    "label": "Spawn Leviatan - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_leviathan150",
+    "label": "Spawn Leviatan - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_leviathan200",
+    "label": "Spawn Leviatan - Lvl 200",
+    "color": "#facc15",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_leviathan300",
+    "label": "Spawn Leviatan - Lvl 300",
+    "color": "#facc15",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_leviathan500",
+    "label": "Spawn Leviatan - Lvl 500",
+    "color": "#facc15",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_leviathan700",
+    "label": "Spawn Leviatan - Lvl 700",
+    "color": "#f97316",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_leviathan900",
+    "label": "Spawn Leviatan - Lvl 900",
+    "color": "#f97316",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_leviathan1500",
+    "label": "Spawn Leviatan - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Leviatan"
+  },
+  {
+    "value": "spawn_lohan50",
+    "label": "Spawn Lohan - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_lohan70",
+    "label": "Spawn Lohan - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_lohan100",
+    "label": "Spawn Lohan - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_lohan150",
+    "label": "Spawn Lohan - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_lohan200",
+    "label": "Spawn Lohan - Lvl 200",
+    "color": "#facc15",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_lohan300",
+    "label": "Spawn Lohan - Lvl 300",
+    "color": "#facc15",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_lohan500",
+    "label": "Spawn Lohan - Lvl 500",
+    "color": "#facc15",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_lohan700",
+    "label": "Spawn Lohan - Lvl 700",
+    "color": "#f97316",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_lohan900",
+    "label": "Spawn Lohan - Lvl 900",
+    "color": "#f97316",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_lohan1500",
+    "label": "Spawn Lohan - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Lohan"
+  },
+  {
+    "value": "spawn_mahi_mahi50",
+    "label": "Spawn Mahi Mahi - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mahi_mahi70",
+    "label": "Spawn Mahi Mahi - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mahi_mahi100",
+    "label": "Spawn Mahi Mahi - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mahi_mahi150",
+    "label": "Spawn Mahi Mahi - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mahi_mahi200",
+    "label": "Spawn Mahi Mahi - Lvl 200",
+    "color": "#facc15",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mahi_mahi300",
+    "label": "Spawn Mahi Mahi - Lvl 300",
+    "color": "#facc15",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mahi_mahi500",
+    "label": "Spawn Mahi Mahi - Lvl 500",
+    "color": "#facc15",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mahi_mahi700",
+    "label": "Spawn Mahi Mahi - Lvl 700",
+    "color": "#f97316",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mahi_mahi900",
+    "label": "Spawn Mahi Mahi - Lvl 900",
+    "color": "#f97316",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mahi_mahi1500",
+    "label": "Spawn Mahi Mahi - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Mahi Mahi"
+  },
+  {
+    "value": "spawn_mako50",
+    "label": "Spawn Mako - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mako70",
+    "label": "Spawn Mako - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mako100",
+    "label": "Spawn Mako - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mako150",
+    "label": "Spawn Mako - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mako200",
+    "label": "Spawn Mako - Lvl 200",
+    "color": "#facc15",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mako300",
+    "label": "Spawn Mako - Lvl 300",
+    "color": "#facc15",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mako500",
+    "label": "Spawn Mako - Lvl 500",
+    "color": "#facc15",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mako700",
+    "label": "Spawn Mako - Lvl 700",
+    "color": "#f97316",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mako900",
+    "label": "Spawn Mako - Lvl 900",
+    "color": "#f97316",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mako1500",
+    "label": "Spawn Mako - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Mako"
+  },
+  {
+    "value": "spawn_mantis50",
+    "label": "Spawn Mantis shrimp - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mantis70",
+    "label": "Spawn Mantis shrimp - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mantis100",
+    "label": "Spawn Mantis shrimp - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mantis150",
+    "label": "Spawn Mantis shrimp - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mantis200",
+    "label": "Spawn Mantis shrimp - Lvl 200",
+    "color": "#facc15",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mantis300",
+    "label": "Spawn Mantis shrimp - Lvl 300",
+    "color": "#facc15",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mantis500",
+    "label": "Spawn Mantis shrimp - Lvl 500",
+    "color": "#facc15",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mantis700",
+    "label": "Spawn Mantis shrimp - Lvl 700",
+    "color": "#f97316",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mantis900",
+    "label": "Spawn Mantis shrimp - Lvl 900",
+    "color": "#f97316",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mantis1500",
+    "label": "Spawn Mantis shrimp - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Mantis shrimp"
+  },
+  {
+    "value": "spawn_mega50",
+    "label": "Spawn Megalodon - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_mega70",
+    "label": "Spawn Megalodon - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_mega100",
+    "label": "Spawn Megalodon - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_mega150",
+    "label": "Spawn Megalodon - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_mega200",
+    "label": "Spawn Megalodon - Lvl 200",
+    "color": "#facc15",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_mega300",
+    "label": "Spawn Megalodon - Lvl 300",
+    "color": "#facc15",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_mega500",
+    "label": "Spawn Megalodon - Lvl 500",
+    "color": "#facc15",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_mega700",
+    "label": "Spawn Megalodon - Lvl 700",
+    "color": "#f97316",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_mega900",
+    "label": "Spawn Megalodon - Lvl 900",
+    "color": "#f97316",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_mega1500",
+    "label": "Spawn Megalodon - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Megalodon"
+  },
+  {
+    "value": "spawn_kalajengking50",
+    "label": "Spawn Megalograptus - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_kalajengking70",
+    "label": "Spawn Megalograptus - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_kalajengking100",
+    "label": "Spawn Megalograptus - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_kalajengking150",
+    "label": "Spawn Megalograptus - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_kalajengking200",
+    "label": "Spawn Megalograptus - Lvl 200",
+    "color": "#facc15",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_kalajengking300",
+    "label": "Spawn Megalograptus - Lvl 300",
+    "color": "#facc15",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_kalajengking500",
+    "label": "Spawn Megalograptus - Lvl 500",
+    "color": "#facc15",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_kalajengking700",
+    "label": "Spawn Megalograptus - Lvl 700",
+    "color": "#f97316",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_kalajengking900",
+    "label": "Spawn Megalograptus - Lvl 900",
+    "color": "#f97316",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_kalajengking1500",
+    "label": "Spawn Megalograptus - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Megalograptus"
+  },
+  {
+    "value": "spawn_mosa50",
+    "label": "Spawn Mosasaurus - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_mosa70",
+    "label": "Spawn Mosasaurus - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_mosa100",
+    "label": "Spawn Mosasaurus - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_mosa150",
+    "label": "Spawn Mosasaurus - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_mosa200",
+    "label": "Spawn Mosasaurus - Lvl 200",
+    "color": "#facc15",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_mosa300",
+    "label": "Spawn Mosasaurus - Lvl 300",
+    "color": "#facc15",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_mosa500",
+    "label": "Spawn Mosasaurus - Lvl 500",
+    "color": "#facc15",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_mosa700",
+    "label": "Spawn Mosasaurus - Lvl 700",
+    "color": "#f97316",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_mosa900",
+    "label": "Spawn Mosasaurus - Lvl 900",
+    "color": "#f97316",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_mosa1500",
+    "label": "Spawn Mosasaurus - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Mosasaurus"
+  },
+  {
+    "value": "spawn_muskellunge50",
+    "label": "Spawn Muskellunge - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_muskellunge70",
+    "label": "Spawn Muskellunge - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_muskellunge100",
+    "label": "Spawn Muskellunge - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_muskellunge150",
+    "label": "Spawn Muskellunge - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_muskellunge200",
+    "label": "Spawn Muskellunge - Lvl 200",
+    "color": "#facc15",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_muskellunge300",
+    "label": "Spawn Muskellunge - Lvl 300",
+    "color": "#facc15",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_muskellunge500",
+    "label": "Spawn Muskellunge - Lvl 500",
+    "color": "#facc15",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_muskellunge700",
+    "label": "Spawn Muskellunge - Lvl 700",
+    "color": "#f97316",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_muskellunge900",
+    "label": "Spawn Muskellunge - Lvl 900",
+    "color": "#f97316",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_muskellunge1500",
+    "label": "Spawn Muskellunge - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Muskellunge"
+  },
+  {
+    "value": "spawn_narwhal50",
+    "label": "Spawn Narwhal - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_narwhal70",
+    "label": "Spawn Narwhal - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_narwhal100",
+    "label": "Spawn Narwhal - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_narwhal150",
+    "label": "Spawn Narwhal - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_narwhal200",
+    "label": "Spawn Narwhal - Lvl 200",
+    "color": "#facc15",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_narwhal300",
+    "label": "Spawn Narwhal - Lvl 300",
+    "color": "#facc15",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_narwhal500",
+    "label": "Spawn Narwhal - Lvl 500",
+    "color": "#facc15",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_narwhal700",
+    "label": "Spawn Narwhal - Lvl 700",
+    "color": "#f97316",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_narwhal900",
+    "label": "Spawn Narwhal - Lvl 900",
+    "color": "#f97316",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_narwhal1500",
+    "label": "Spawn Narwhal - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Narwhal"
+  },
+  {
+    "value": "spawn_norway_redfish50",
+    "label": "Spawn Norway redfish - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_norway_redfish70",
+    "label": "Spawn Norway redfish - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_norway_redfish100",
+    "label": "Spawn Norway redfish - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_norway_redfish150",
+    "label": "Spawn Norway redfish - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_norway_redfish200",
+    "label": "Spawn Norway redfish - Lvl 200",
+    "color": "#facc15",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_norway_redfish300",
+    "label": "Spawn Norway redfish - Lvl 300",
+    "color": "#facc15",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_norway_redfish500",
+    "label": "Spawn Norway redfish - Lvl 500",
+    "color": "#facc15",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_norway_redfish700",
+    "label": "Spawn Norway redfish - Lvl 700",
+    "color": "#f97316",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_norway_redfish900",
+    "label": "Spawn Norway redfish - Lvl 900",
+    "color": "#f97316",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_norway_redfish1500",
+    "label": "Spawn Norway redfish - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Norway redfish"
+  },
+  {
+    "value": "spawn_orca50",
+    "label": "Spawn Orca - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_orca70",
+    "label": "Spawn Orca - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_orca100",
+    "label": "Spawn Orca - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_orca150",
+    "label": "Spawn Orca - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_orca200",
+    "label": "Spawn Orca - Lvl 200",
+    "color": "#facc15",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_orca300",
+    "label": "Spawn Orca - Lvl 300",
+    "color": "#facc15",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_orca500",
+    "label": "Spawn Orca - Lvl 500",
+    "color": "#facc15",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_orca700",
+    "label": "Spawn Orca - Lvl 700",
+    "color": "#f97316",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_orca900",
+    "label": "Spawn Orca - Lvl 900",
+    "color": "#f97316",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_orca1500",
+    "label": "Spawn Orca - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Orca"
+  },
+  {
+    "value": "spawn_payara50",
+    "label": "Spawn Payara - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_payara70",
+    "label": "Spawn Payara - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_payara100",
+    "label": "Spawn Payara - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_payara150",
+    "label": "Spawn Payara - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_payara200",
+    "label": "Spawn Payara - Lvl 200",
+    "color": "#facc15",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_payara300",
+    "label": "Spawn Payara - Lvl 300",
+    "color": "#facc15",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_payara500",
+    "label": "Spawn Payara - Lvl 500",
+    "color": "#facc15",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_payara700",
+    "label": "Spawn Payara - Lvl 700",
+    "color": "#f97316",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_payara900",
+    "label": "Spawn Payara - Lvl 900",
+    "color": "#f97316",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_payara1500",
+    "label": "Spawn Payara - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Payara"
+  },
+  {
+    "value": "spawn_perch50",
+    "label": "Spawn Perch - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_perch70",
+    "label": "Spawn Perch - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_perch100",
+    "label": "Spawn Perch - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_perch150",
+    "label": "Spawn Perch - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_perch200",
+    "label": "Spawn Perch - Lvl 200",
+    "color": "#facc15",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_perch300",
+    "label": "Spawn Perch - Lvl 300",
+    "color": "#facc15",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_perch500",
+    "label": "Spawn Perch - Lvl 500",
+    "color": "#facc15",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_perch700",
+    "label": "Spawn Perch - Lvl 700",
+    "color": "#f97316",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_perch900",
+    "label": "Spawn Perch - Lvl 900",
+    "color": "#f97316",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_perch1500",
+    "label": "Spawn Perch - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Perch"
+  },
+  {
+    "value": "spawn_pike50",
+    "label": "Spawn Pike - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_pike70",
+    "label": "Spawn Pike - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_pike100",
+    "label": "Spawn Pike - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_pike150",
+    "label": "Spawn Pike - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_pike200",
+    "label": "Spawn Pike - Lvl 200",
+    "color": "#facc15",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_pike300",
+    "label": "Spawn Pike - Lvl 300",
+    "color": "#facc15",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_pike500",
+    "label": "Spawn Pike - Lvl 500",
+    "color": "#facc15",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_pike700",
+    "label": "Spawn Pike - Lvl 700",
+    "color": "#f97316",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_pike900",
+    "label": "Spawn Pike - Lvl 900",
+    "color": "#f97316",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_pike1500",
+    "label": "Spawn Pike - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Pike"
+  },
+  {
+    "value": "spawn_piranha10",
+    "label": "Spawn Piranha - Lvl 10",
+    "color": "#38bdf8",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha50",
+    "label": "Spawn Piranha - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha70",
+    "label": "Spawn Piranha - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha100",
+    "label": "Spawn Piranha - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha150",
+    "label": "Spawn Piranha - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha200",
+    "label": "Spawn Piranha - Lvl 200",
+    "color": "#facc15",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha300",
+    "label": "Spawn Piranha - Lvl 300",
+    "color": "#facc15",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha500",
+    "label": "Spawn Piranha - Lvl 500",
+    "color": "#facc15",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha700",
+    "label": "Spawn Piranha - Lvl 700",
+    "color": "#f97316",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha900",
+    "label": "Spawn Piranha - Lvl 900",
+    "color": "#f97316",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_piranha1500",
+    "label": "Spawn Piranha - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Piranha"
+  },
+  {
+    "value": "spawn_prognathodon50",
+    "label": "Spawn Prognathodon - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_prognathodon70",
+    "label": "Spawn Prognathodon - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_prognathodon100",
+    "label": "Spawn Prognathodon - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_prognathodon150",
+    "label": "Spawn Prognathodon - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_prognathodon200",
+    "label": "Spawn Prognathodon - Lvl 200",
+    "color": "#facc15",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_prognathodon300",
+    "label": "Spawn Prognathodon - Lvl 300",
+    "color": "#facc15",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_prognathodon500",
+    "label": "Spawn Prognathodon - Lvl 500",
+    "color": "#facc15",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_prognathodon700",
+    "label": "Spawn Prognathodon - Lvl 700",
+    "color": "#f97316",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_prognathodon900",
+    "label": "Spawn Prognathodon - Lvl 900",
+    "color": "#f97316",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_prognathodon1500",
+    "label": "Spawn Prognathodon - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Prognathodon"
+  },
+  {
+    "value": "spawn_river_piranha50",
+    "label": "Spawn River piranha - Lvl 50",
+    "color": "#38bdf8",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_river_piranha70",
+    "label": "Spawn River piranha - Lvl 70",
+    "color": "#38bdf8",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_river_piranha100",
+    "label": "Spawn River piranha - Lvl 100",
+    "color": "#38bdf8",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_river_piranha150",
+    "label": "Spawn River piranha - Lvl 150",
+    "color": "#38bdf8",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_river_piranha200",
+    "label": "Spawn River piranha - Lvl 200",
+    "color": "#facc15",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_river_piranha300",
+    "label": "Spawn River piranha - Lvl 300",
+    "color": "#facc15",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_river_piranha500",
+    "label": "Spawn River piranha - Lvl 500",
+    "color": "#facc15",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_river_piranha700",
+    "label": "Spawn River piranha - Lvl 700",
+    "color": "#f97316",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_river_piranha900",
+    "label": "Spawn River piranha - Lvl 900",
+    "color": "#f97316",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_river_piranha1500",
+    "label": "Spawn River piranha - Lvl 1500",
+    "color": "#dc2626",
+    "group": "River piranha"
+  },
+  {
+    "value": "spawn_sailfish50",
+    "label": "Spawn Sailfish - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_sailfish70",
+    "label": "Spawn Sailfish - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_sailfish100",
+    "label": "Spawn Sailfish - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_sailfish150",
+    "label": "Spawn Sailfish - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_sailfish200",
+    "label": "Spawn Sailfish - Lvl 200",
+    "color": "#facc15",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_sailfish300",
+    "label": "Spawn Sailfish - Lvl 300",
+    "color": "#facc15",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_sailfish500",
+    "label": "Spawn Sailfish - Lvl 500",
+    "color": "#facc15",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_sailfish700",
+    "label": "Spawn Sailfish - Lvl 700",
+    "color": "#f97316",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_sailfish900",
+    "label": "Spawn Sailfish - Lvl 900",
+    "color": "#f97316",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_sailfish1500",
+    "label": "Spawn Sailfish - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Sailfish"
+  },
+  {
+    "value": "spawn_salmon50",
+    "label": "Spawn Salmon - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_salmon70",
+    "label": "Spawn Salmon - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_salmon100",
+    "label": "Spawn Salmon - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_salmon150",
+    "label": "Spawn Salmon - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_salmon200",
+    "label": "Spawn Salmon - Lvl 200",
+    "color": "#facc15",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_salmon300",
+    "label": "Spawn Salmon - Lvl 300",
+    "color": "#facc15",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_salmon500",
+    "label": "Spawn Salmon - Lvl 500",
+    "color": "#facc15",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_salmon700",
+    "label": "Spawn Salmon - Lvl 700",
+    "color": "#f97316",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_salmon900",
+    "label": "Spawn Salmon - Lvl 900",
+    "color": "#f97316",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_salmon1500",
+    "label": "Spawn Salmon - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Salmon"
+  },
+  {
+    "value": "spawn_seaturtle50",
+    "label": "Spawn Sea Turtle - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_seaturtle70",
+    "label": "Spawn Sea Turtle - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_seaturtle100",
+    "label": "Spawn Sea Turtle - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_seaturtle150",
+    "label": "Spawn Sea Turtle - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_seaturtle200",
+    "label": "Spawn Sea Turtle - Lvl 200",
+    "color": "#facc15",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_seaturtle300",
+    "label": "Spawn Sea Turtle - Lvl 300",
+    "color": "#facc15",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_seaturtle500",
+    "label": "Spawn Sea Turtle - Lvl 500",
+    "color": "#facc15",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_seaturtle700",
+    "label": "Spawn Sea Turtle - Lvl 700",
+    "color": "#f97316",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_seaturtle900",
+    "label": "Spawn Sea Turtle - Lvl 900",
+    "color": "#f97316",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_seaturtle1500",
+    "label": "Spawn Sea Turtle - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Sea Turtle"
+  },
+  {
+    "value": "spawn_snakehead50",
+    "label": "Spawn Snakehead - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_snakehead70",
+    "label": "Spawn Snakehead - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_snakehead100",
+    "label": "Spawn Snakehead - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_snakehead150",
+    "label": "Spawn Snakehead - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_snakehead200",
+    "label": "Spawn Snakehead - Lvl 200",
+    "color": "#facc15",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_snakehead300",
+    "label": "Spawn Snakehead - Lvl 300",
+    "color": "#facc15",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_snakehead500",
+    "label": "Spawn Snakehead - Lvl 500",
+    "color": "#facc15",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_snakehead700",
+    "label": "Spawn Snakehead - Lvl 700",
+    "color": "#f97316",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_snakehead900",
+    "label": "Spawn Snakehead - Lvl 900",
+    "color": "#f97316",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_snakehead1500",
+    "label": "Spawn Snakehead - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Snakehead"
+  },
+  {
+    "value": "spawn_sperm50",
+    "label": "Spawn SpermWhale - Lvl 50",
+    "color": "#38bdf8",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_sperm70",
+    "label": "Spawn SpermWhale - Lvl 70",
+    "color": "#38bdf8",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_sperm100",
+    "label": "Spawn SpermWhale - Lvl 100",
+    "color": "#38bdf8",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_sperm150",
+    "label": "Spawn SpermWhale - Lvl 150",
+    "color": "#38bdf8",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_sperm200",
+    "label": "Spawn SpermWhale - Lvl 200",
+    "color": "#facc15",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_sperm300",
+    "label": "Spawn SpermWhale - Lvl 300",
+    "color": "#facc15",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_sperm500",
+    "label": "Spawn SpermWhale - Lvl 500",
+    "color": "#facc15",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_sperm700",
+    "label": "Spawn SpermWhale - Lvl 700",
+    "color": "#f97316",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_sperm900",
+    "label": "Spawn SpermWhale - Lvl 900",
+    "color": "#f97316",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_sperm1500",
+    "label": "Spawn SpermWhale - Lvl 1500",
+    "color": "#dc2626",
+    "group": "SpermWhale"
+  },
+  {
+    "value": "spawn_styxosaurus50",
+    "label": "Spawn Styxosaurus - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_styxosaurus70",
+    "label": "Spawn Styxosaurus - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_styxosaurus100",
+    "label": "Spawn Styxosaurus - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_styxosaurus150",
+    "label": "Spawn Styxosaurus - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_styxosaurus200",
+    "label": "Spawn Styxosaurus - Lvl 200",
+    "color": "#facc15",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_styxosaurus300",
+    "label": "Spawn Styxosaurus - Lvl 300",
+    "color": "#facc15",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_styxosaurus500",
+    "label": "Spawn Styxosaurus - Lvl 500",
+    "color": "#facc15",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_styxosaurus700",
+    "label": "Spawn Styxosaurus - Lvl 700",
+    "color": "#f97316",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_styxosaurus900",
+    "label": "Spawn Styxosaurus - Lvl 900",
+    "color": "#f97316",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_styxosaurus1500",
+    "label": "Spawn Styxosaurus - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Styxosaurus"
+  },
+  {
+    "value": "spawn_tiger_shark50",
+    "label": "Spawn Tiger shark - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tiger_shark70",
+    "label": "Spawn Tiger shark - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tiger_shark100",
+    "label": "Spawn Tiger shark - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tiger_shark150",
+    "label": "Spawn Tiger shark - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tiger_shark200",
+    "label": "Spawn Tiger shark - Lvl 200",
+    "color": "#facc15",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tiger_shark300",
+    "label": "Spawn Tiger shark - Lvl 300",
+    "color": "#facc15",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tiger_shark500",
+    "label": "Spawn Tiger shark - Lvl 500",
+    "color": "#facc15",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tiger_shark700",
+    "label": "Spawn Tiger shark - Lvl 700",
+    "color": "#f97316",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tiger_shark900",
+    "label": "Spawn Tiger shark - Lvl 900",
+    "color": "#f97316",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tiger_shark1500",
+    "label": "Spawn Tiger shark - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Tiger shark"
+  },
+  {
+    "value": "spawn_tigerfish50",
+    "label": "Spawn TigerFish - Lvl 50",
+    "color": "#38bdf8",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_tigerfish70",
+    "label": "Spawn TigerFish - Lvl 70",
+    "color": "#38bdf8",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_tigerfish100",
+    "label": "Spawn TigerFish - Lvl 100",
+    "color": "#38bdf8",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_tigerfish150",
+    "label": "Spawn TigerFish - Lvl 150",
+    "color": "#38bdf8",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_tigerfish200",
+    "label": "Spawn TigerFish - Lvl 200",
+    "color": "#facc15",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_tigerfish300",
+    "label": "Spawn TigerFish - Lvl 300",
+    "color": "#facc15",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_tigerfish500",
+    "label": "Spawn TigerFish - Lvl 500",
+    "color": "#facc15",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_tigerfish700",
+    "label": "Spawn TigerFish - Lvl 700",
+    "color": "#f97316",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_tigerfish900",
+    "label": "Spawn TigerFish - Lvl 900",
+    "color": "#f97316",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_tigerfish1500",
+    "label": "Spawn TigerFish - Lvl 1500",
+    "color": "#dc2626",
+    "group": "TigerFish"
+  },
+  {
+    "value": "spawn_titanichthys50",
+    "label": "Spawn Titanichthys - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_titanichthys70",
+    "label": "Spawn Titanichthys - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_titanichthys100",
+    "label": "Spawn Titanichthys - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_titanichthys150",
+    "label": "Spawn Titanichthys - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_titanichthys200",
+    "label": "Spawn Titanichthys - Lvl 200",
+    "color": "#facc15",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_titanichthys300",
+    "label": "Spawn Titanichthys - Lvl 300",
+    "color": "#facc15",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_titanichthys500",
+    "label": "Spawn Titanichthys - Lvl 500",
+    "color": "#facc15",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_titanichthys700",
+    "label": "Spawn Titanichthys - Lvl 700",
+    "color": "#f97316",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_titanichthys900",
+    "label": "Spawn Titanichthys - Lvl 900",
+    "color": "#f97316",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_titanichthys1500",
+    "label": "Spawn Titanichthys - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Titanichthys"
+  },
+  {
+    "value": "spawn_trout50",
+    "label": "Spawn Trout - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_trout70",
+    "label": "Spawn Trout - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_trout100",
+    "label": "Spawn Trout - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_trout150",
+    "label": "Spawn Trout - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_trout200",
+    "label": "Spawn Trout - Lvl 200",
+    "color": "#facc15",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_trout300",
+    "label": "Spawn Trout - Lvl 300",
+    "color": "#facc15",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_trout500",
+    "label": "Spawn Trout - Lvl 500",
+    "color": "#facc15",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_trout700",
+    "label": "Spawn Trout - Lvl 700",
+    "color": "#f97316",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_trout900",
+    "label": "Spawn Trout - Lvl 900",
+    "color": "#f97316",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_trout1500",
+    "label": "Spawn Trout - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Trout"
+  },
+  {
+    "value": "spawn_tuna50",
+    "label": "Spawn Tuna - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_tuna70",
+    "label": "Spawn Tuna - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_tuna100",
+    "label": "Spawn Tuna - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_tuna150",
+    "label": "Spawn Tuna - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_tuna200",
+    "label": "Spawn Tuna - Lvl 200",
+    "color": "#facc15",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_tuna300",
+    "label": "Spawn Tuna - Lvl 300",
+    "color": "#facc15",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_tuna500",
+    "label": "Spawn Tuna - Lvl 500",
+    "color": "#facc15",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_tuna700",
+    "label": "Spawn Tuna - Lvl 700",
+    "color": "#f97316",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_tuna900",
+    "label": "Spawn Tuna - Lvl 900",
+    "color": "#f97316",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_tuna1500",
+    "label": "Spawn Tuna - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Tuna"
+  },
+  {
+    "value": "spawn_whale_shark50",
+    "label": "Spawn Whale shark - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_whale_shark70",
+    "label": "Spawn Whale shark - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_whale_shark100",
+    "label": "Spawn Whale shark - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_whale_shark150",
+    "label": "Spawn Whale shark - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_whale_shark200",
+    "label": "Spawn Whale shark - Lvl 200",
+    "color": "#facc15",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_whale_shark300",
+    "label": "Spawn Whale shark - Lvl 300",
+    "color": "#facc15",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_whale_shark500",
+    "label": "Spawn Whale shark - Lvl 500",
+    "color": "#facc15",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_whale_shark700",
+    "label": "Spawn Whale shark - Lvl 700",
+    "color": "#f97316",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_whale_shark900",
+    "label": "Spawn Whale shark - Lvl 900",
+    "color": "#f97316",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_whale_shark1500",
+    "label": "Spawn Whale shark - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Whale shark"
+  },
+  {
+    "value": "spawn_xiphactinus50",
+    "label": "Spawn Xiphactinus - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_xiphactinus70",
+    "label": "Spawn Xiphactinus - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_xiphactinus100",
+    "label": "Spawn Xiphactinus - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_xiphactinus150",
+    "label": "Spawn Xiphactinus - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_xiphactinus200",
+    "label": "Spawn Xiphactinus - Lvl 200",
+    "color": "#facc15",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_xiphactinus300",
+    "label": "Spawn Xiphactinus - Lvl 300",
+    "color": "#facc15",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_xiphactinus500",
+    "label": "Spawn Xiphactinus - Lvl 500",
+    "color": "#facc15",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_xiphactinus700",
+    "label": "Spawn Xiphactinus - Lvl 700",
+    "color": "#f97316",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_xiphactinus900",
+    "label": "Spawn Xiphactinus - Lvl 900",
+    "color": "#f97316",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_xiphactinus1500",
+    "label": "Spawn Xiphactinus - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Xiphactinus"
+  },
+  {
+    "value": "spawn_zander50",
+    "label": "Spawn Zander - Lvl 50",
+    "color": "#38bdf8",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_zander70",
+    "label": "Spawn Zander - Lvl 70",
+    "color": "#38bdf8",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_zander100",
+    "label": "Spawn Zander - Lvl 100",
+    "color": "#38bdf8",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_zander150",
+    "label": "Spawn Zander - Lvl 150",
+    "color": "#38bdf8",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_zander200",
+    "label": "Spawn Zander - Lvl 200",
+    "color": "#facc15",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_zander300",
+    "label": "Spawn Zander - Lvl 300",
+    "color": "#facc15",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_zander500",
+    "label": "Spawn Zander - Lvl 500",
+    "color": "#facc15",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_zander700",
+    "label": "Spawn Zander - Lvl 700",
+    "color": "#f97316",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_zander900",
+    "label": "Spawn Zander - Lvl 900",
+    "color": "#f97316",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_zander1500",
+    "label": "Spawn Zander - Lvl 1500",
+    "color": "#dc2626",
+    "group": "Zander"
+  },
+  {
+    "value": "spawn_gurame50",
+    "label": "Spawn gurame - Lvl 50",
+    "color": "#38bdf8",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_gurame70",
+    "label": "Spawn gurame - Lvl 70",
+    "color": "#38bdf8",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_gurame100",
+    "label": "Spawn gurame - Lvl 100",
+    "color": "#38bdf8",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_gurame150",
+    "label": "Spawn gurame - Lvl 150",
+    "color": "#38bdf8",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_gurame200",
+    "label": "Spawn gurame - Lvl 200",
+    "color": "#facc15",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_gurame300",
+    "label": "Spawn gurame - Lvl 300",
+    "color": "#facc15",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_gurame500",
+    "label": "Spawn gurame - Lvl 500",
+    "color": "#facc15",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_gurame700",
+    "label": "Spawn gurame - Lvl 700",
+    "color": "#f97316",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_gurame900",
+    "label": "Spawn gurame - Lvl 900",
+    "color": "#f97316",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_gurame1500",
+    "label": "Spawn gurame - Lvl 1500",
+    "color": "#dc2626",
+    "group": "gurame"
+  },
+  {
+    "value": "spawn_koi50",
+    "label": "Spawn koi - Lvl 50",
+    "color": "#38bdf8",
+    "group": "koi"
+  },
+  {
+    "value": "spawn_koi70",
+    "label": "Spawn koi - Lvl 70",
+    "color": "#38bdf8",
+    "group": "koi"
+  },
+  {
+    "value": "spawn_koi100",
+    "label": "Spawn koi - Lvl 100",
+    "color": "#38bdf8",
+    "group": "koi"
+  },
+  {
+    "value": "spawn_koi150",
+    "label": "Spawn koi - Lvl 150",
+    "color": "#38bdf8",
+    "group": "koi"
+  },
+  {
+    "value": "spawn_koi200",
+    "label": "Spawn koi - Lvl 200",
+    "color": "#facc15",
+    "group": "koi"
+  },
+  {
+    "value": "spawn_koi300",
+    "label": "Spawn koi - Lvl 300",
+    "color": "#facc15",
+    "group": "koi"
+  },
+  {
+    "value": "spawn_koi500",
+    "label": "Spawn koi - Lvl 500",
+    "color": "#facc15",
+    "group": "koi"
+  },
+  {
+    "value": "spawn_koi700",
+    "label": "Spawn koi - Lvl 700",
+    "color": "#f97316",
+    "group": "koi"
+  },
+  {
+    "value": "spawn_koi900",
+    "label": "Spawn koi - Lvl 900",
+    "color": "#f97316",
+    "group": "koi"
+  },
+  {
+    "value": "spawn_koi1500",
+    "label": "Spawn koi - Lvl 1500",
+    "color": "#dc2626",
+    "group": "koi"
+  }
+]

@@ -1,0 +1,473 @@
+{
+    "name":  "RDR2xTamsfinity",
+    "lastUpdatedAt":  1794924502394,
+    "actions":  [
+                    {
+                        "id":  "act_rdr2_taptap",
+                        "name":  "RDR2: Spawn 1 Caveman Unarmed (100 Likes / Tap-Tap)",
+                        "enabled":  true,
+                        "duration":  30,
+                        "overlayScreen":  "1",
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "settings":  {
+                                         "overlayScreen":  "1",
+                                         "volume":  100,
+                                         "autoDuration":  true,
+                                         "repeat":  true,
+                                         "mbgGame":  "rdr2",
+                                         "mbgCommand":  "spawn_unarmed",
+                                         "mbgCount":  1,
+                                         "mbgUrl":  "http://127.0.0.1:6802",
+                                         "mbgDuration":  30
+                                     }
+                    },
+                    {
+                        "id":  "act_rdr2_outlaw",
+                        "name":  "RDR2: Spawn 1 Outlaw Armed (1 Koin / Mawar)",
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  30,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "",
+                                         "audioUrl":  "",
+                                         "audioName":  "",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "",
+                                         "mbgGame":  "rdr2",
+                                         "mbgCommand":  "spawn_outlaw",
+                                         "mbgUrl":  "http://127.0.0.1:6802",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "act_rdr2_kickflip",
+                        "name":  "RDR2: Arthur Kickflip (5 Koin / Finger Heart)",
+                        "enabled":  true,
+                        "duration":  5,
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "settings":  {
+                                         "overlayScreen":  "1",
+                                         "volume":  100,
+                                         "autoDuration":  true,
+                                         "repeat":  true,
+                                         "mbgGame":  "rdr2",
+                                         "mbgCommand":  "kickflip",
+                                         "mbgCount":  1,
+                                         "mbgUrl":  "http://127.0.0.1:6802",
+                                         "mbgDuration":  5
+                                     }
+                    },
+                    {
+                        "id":  "act_rdr2_odriscoll",
+                        "name":  "RDR2: Spawn 3  O\u0027Driscoll Gang (10 Koin / Rosa)",
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  30,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "",
+                                         "audioUrl":  "",
+                                         "audioName":  "",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "",
+                                         "mbgGame":  "rdr2",
+                                         "mbgCommand":  "spawn_odriscoll",
+                                         "mbgUrl":  "http://127.0.0.1:6802",
+                                         "mbgCount":  3,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "act_rdr2_lemoyne",
+                        "name":  "RDR2: Spawn 10 Lemoyne Raider (100 Koin / Confetti)",
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  30,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "",
+                                         "audioUrl":  "",
+                                         "audioName":  "",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "",
+                                         "mbgGame":  "rdr2",
+                                         "mbgCommand":  "spawn_lemoyne_raider",
+                                         "mbgUrl":  "http://127.0.0.1:6802",
+                                         "mbgCount":  10,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "act_rdr2_bull",
+                        "name":  "RDR2: Spawn 20 Angry Bull (199 Koin / Sunglasses)",
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  30,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "",
+                                         "audioUrl":  "",
+                                         "audioName":  "",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "",
+                                         "mbgGame":  "rdr2",
+                                         "mbgCommand":  "spawn_bull",
+                                         "mbgUrl":  "http://127.0.0.1:6802",
+                                         "mbgCount":  20,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "act_rdr2_skinner",
+                        "name":  "RDR2: Spawn 30 Skinner Brothers (299 Koin / Corgi)",
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  30,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "",
+                                         "audioUrl":  "",
+                                         "audioName":  "",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "",
+                                         "mbgGame":  "rdr2",
+                                         "mbgCommand":  "spawn_skinner_brothers",
+                                         "mbgUrl":  "http://127.0.0.1:6802",
+                                         "mbgCount":  30,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "act_rdr2_boss",
+                        "name":  "RDR2: BOSS Grizzly Bear 1-Hit (500 Koin / Money Gun)",
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  60,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "",
+                                         "audioUrl":  "",
+                                         "audioName":  "",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "",
+                                         "mbgGame":  "rdr2",
+                                         "mbgCommand":  "spawn_bear",
+                                         "mbgUrl":  "http://127.0.0.1:6802",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  60,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    }
+                ],
+    "events":  [
+                   {
+                       "id":  "ev_rdr2_taptap",
+                       "enabled":  true,
+                       "what":  "likes",
+                       "minLikes":  100,
+                       "triggerAll":  [
+                                          "act_rdr2_taptap"
+                                      ]
+                   },
+                   {
+                       "id":  "ev_rdr2_rose",
+                       "enabled":  true,
+                       "what":  "specific_gift",
+                       "specificGift":  "5655",
+                       "triggerAll":  [
+                                          "act_rdr2_outlaw"
+                                      ]
+                   },
+                   {
+                       "id":  "ev_rdr2_kickflip",
+                       "enabled":  true,
+                       "what":  "specific_gift",
+                       "specificGift":  "5487",
+                       "triggerAll":  [
+                                          "act_rdr2_kickflip"
+                                      ]
+                   },
+                   {
+                       "id":  "ev_rdr2_odriscoll",
+                       "enabled":  true,
+                       "what":  "specific_gift",
+                       "specificGift":  "8913",
+                       "triggerAll":  [
+                                          "act_rdr2_odriscoll"
+                                      ]
+                   },
+                   {
+                       "id":  "ev_rdr2_godmode",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "act_rdr2_lemoyne"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  0,
+                       "minCoins":  0,
+                       "specificGift":  "5585",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000,
+                       "minTako":  10000,
+                       "topGifterMaxRank":  10,
+                       "topGifterPeriod":  "all"
+                   },
+                   {
+                       "id":  "ev_rdr2_bull",
+                       "enabled":  true,
+                       "what":  "specific_gift",
+                       "specificGift":  "5509",
+                       "triggerAll":  [
+                                          "act_rdr2_bull"
+                                      ]
+                   },
+                   {
+                       "id":  "ev_rdr2_skinner",
+                       "enabled":  true,
+                       "what":  "specific_gift",
+                       "specificGift":  "6267",
+                       "triggerAll":  [
+                                          "act_rdr2_skinner"
+                                      ]
+                   },
+                   {
+                       "id":  "ev_rdr2_earthquake",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "act_rdr2_boss"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  0,
+                       "minCoins":  0,
+                       "specificGift":  "7168",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000,
+                       "minTako":  10000,
+                       "topGifterMaxRank":  10,
+                       "topGifterPeriod":  "all"
+                   }
+               ],
+    "chatbot":  {
+                    "enabled":  false,
+                    "onJoinGreeting":  false,
+                    "greetingTemplate":  "Selamat datang, {user}!",
+                    "giftThankYou":  false,
+                    "giftTemplate":  "Terima kasih untuk {gift}-nya kak {user}!",
+                    "minGifterLevel":  0,
+                    "requireFanBadge":  false,
+                    "commands":  [
+
+                                 ],
+                    "autoTimerIntervalMs":  900000,
+                    "autoTimerMessage":  "Jangan lupa tap tap layar ya!"
+                },
+    "soundAlerts":  {
+                        "alerts":  [
+
+                                   ],
+                        "settings":  {
+                                         "enabled":  true,
+                                         "playSimultaneously":  true,
+                                         "firstEmoteOnly":  true,
+                                         "maxQueue":  100
+                                     }
+                    },
+    "_lastSyncHash":  "ac47be68014e1a2e2d04dc7c48cc2e31"
+}

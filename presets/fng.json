@@ -1,0 +1,2920 @@
+{
+    "name":  "FNGxTamsfinity",
+    "actions":  [
+                    {
+                        "id":  "1778810093554",
+                        "name":  "RANDOM FISH",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  0,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  24,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\vine-boom_cbc532d7.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/vine-boom.mp3",
+                                         "audioName":  "VINE BOOM SOUND",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "{username}",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_random_ikan",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_random_ikan",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778810226736",
+                        "name":  "BOS FISH RANDOM",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  1,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  41,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\vine-boom_cbc532d7.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/vine-boom.mp3",
+                                         "audioName":  "VINE BOOM SOUND",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_random_bos",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_random_bos",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778812540238",
+                        "name":  "LEVEL -1",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  0,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  23,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\applepay_2b9330ca.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/applepay.mp3",
+                                         "audioName":  "Apple Pay",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/levelturun1",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "levelturun1",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778812542052",
+                        "name":  "LEVEL -1000",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  1,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  18,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\applepay_2b9330ca.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/applepay.mp3",
+                                         "audioName":  "Apple Pay",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/levelturun1000",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "levelturun1000",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778812569948",
+                        "name":  "LEVEL +1",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  0,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  38,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\mario-1-up_5f3c69f9.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/mario-1-up.mp3",
+                                         "audioName":  "Mario 1 up",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/levelnaik1",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "levelnaik1",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778812601082",
+                        "name":  "LEVEL +1000",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  1,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  32,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\mario-1-up_5f3c69f9.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/mario-1-up.mp3",
+                                         "audioName":  "Mario 1 up",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/levelnaik1000",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "levelnaik1000",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778812824301",
+                        "name":  "DUPLIKAT IKAN",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  0,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  31,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\naruto_shadow_clones_1d864257.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/naruto_shadow_clones.mp3",
+                                         "audioName":  "kage bunshin no jutsu Naruto",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/duplikatikan",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "duplikatikan",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778812845219",
+                        "name":  "TIGER FISH",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  1,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\movie_1_8b0b658c.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/movie_1.mp3",
+                                         "audioName":  "BRUH",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_tigerfish300",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_tigerfish300",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778812904855",
+                        "name":  "KERAPU",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  1,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\dry-fart_d9763b12.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/dry-fart.mp3",
+                                         "audioName":  "Fart",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_goliath150",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_goliath150",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778812974752",
+                        "name":  "ORCA 150",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  2,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\rizz-sound-effect_48eb08b3.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/rizz-sound-effect.mp3",
+                                         "audioName":  "rizz sound effect",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_orca150:2",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_orca150",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  2,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778813102291",
+                        "name":  "BUAYA",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  2,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\pop_7e9Is8L_9ee945b4.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/pop_7e9Is8L.mp3",
+                                         "audioName":  "Pop SFX",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_buaya100",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_buaya100",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778813245288",
+                        "name":  "KRONOSAURUS",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  2,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\troll-face-among-us-meme_739e46f2.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/troll-face-among-us-meme.mp3",
+                                         "audioName":  "among us yellow sus",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_krono70:2",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_krono70",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  2,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778813391687",
+                        "name":  "ANGLER FISH",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_webhook",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  2,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\53b1bab6-a8c3-4a1a-82db-7110ce1c29ef_6KNDGWD_84c8cb11.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/53b1bab6-a8c3-4a1a-82db-7110ce1c29ef_6KNDGWD.mp3",
+                                         "audioName":  "Amongus Sus",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_anglerfish150",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_anglerfish150",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778813609841",
+                        "name":  "JELLYFISH",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_webhook",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  3,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\wrong-lie-incorrect-buzzer_f0ef6ac8.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/wrong-lie-incorrect-buzzer.mp3",
+                                         "audioName":  "Wrong lie incorrect buzzer",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_jellyfish300",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_jellyfish300",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778813831990",
+                        "name":  "SUICIDE",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\tf_nemesis_6a75cd83.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/tf_nemesis.mp3",
+                                         "audioName":  "Sad Violin (the meme one)",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6722/deathfish",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "deathfish",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778813894325",
+                        "name":  "MOSAURUS",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\omgwow_060e871e.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/omgwow.mp3",
+                                         "audioName":  "oh my god, wow!",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_mosa500",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_mosa500",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778813969768",
+                        "name":  "GRAN MAJA 5",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\dun-dun-dun-sound-effect-brass_8nFBccR_313b7ae3.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/dun-dun-dun-sound-effect-brass_8nFBccR.mp3",
+                                         "audioName":  "dun dun dunnnnnnnn",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_granmaja500:5",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_granmaja500",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  5,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778814911434",
+                        "name":  "NIMO",
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  1,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/tf_nemesis.mp3",
+                                         "audioName":  "Sad Violin (the meme one)",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "G:\\like.png",
+                                         "pictureName":  "Like",
+                                         "alertText":  "{username}",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_nimo10",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_nimo10",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1778814913565",
+                        "name":  "DAGING",
+                        "whatHappens":  [
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/tf_nemesis.mp3",
+                                         "audioName":  "Sad Violin (the meme one)",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "G:\\follow feed n grow.png",
+                                         "pictureName":  "Like",
+                                         "alertText":  "{username} GAME : FEED AND GROW",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_daging",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "daging",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1779432285809",
+                        "name":  "TELE",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  1,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\goku-teleport-sound_dd5e8de7.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/goku-teleport-sound.mp3",
+                                         "audioName":  "Goku teleport sound",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6722/tele",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "tele",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1779597427557",
+                        "name":  "LELE",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  1,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\correct_8271d47d.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/correct.mp3",
+                                         "audioName":  "Correct Answer GameShow",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_catfish150",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_catfish150",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1779597562363",
+                        "name":  "PAUS",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  2,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\whale-js_167e5fd4.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/whale-js.mp3",
+                                         "audioName":  "Whale JS",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_sperm150",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_sperm150",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1780072230742",
+                        "name":  "RANDOM FISH LEVEL 300",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\mbg-mas-bahlil-ganteng_55031233.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/mbg-mas-bahlil-ganteng.mp3",
+                                         "audioName":  "Mbg (mas bahlil ganteng)",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_random_all",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_random_all",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1780072405716",
+                        "name":  "KALAJENGKING",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  8,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\danger-alarm-sound-effect-meme_557bc768.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/danger-alarm-sound-effect-meme.mp3",
+                                         "audioName":  "danger alarm sound effect meme",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_kalajengking300",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_kalajengking300",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1780072485504",
+                        "name":  "MANTIS",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  8,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\booyah-free-fire_ecfea49f.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/booyah-free-fire.mp3",
+                                         "audioName":  "booyah free fire",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_mantis",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_mantis50",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1780107516962",
+                        "name":  "ARAPAIMA 150",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  3,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\anime-wow-sound-effect_4d8db85f.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/anime-wow-sound-effect.mp3",
+                                         "audioName":  "Anime Wow",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_arapaima150",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_arapaima150",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1780983877797",
+                        "name":  "MEGALODON 500 2",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\cena_62abd0b4.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/cena.mp3",
+                                         "audioName":  "John Cena entrance",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_mega500:2",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_mega500",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  2,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1780984020272",
+                        "name":  "EVIL CRAB",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\romanceeeeeeeeeeeeee_67a03afb.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/romanceeeeeeeeeeeeee.mp3",
+                                         "audioName":  "romanceeeeeeeeeeeeee",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_evilcrab300",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_evilcrab300",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1786284782206",
+                        "name":  "GRAN MAJA 1000 5",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\dun-dun-dun-sound-effect-brass_8nFBccR_313b7ae3.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/dun-dun-dun-sound-effect-brass_8nFBccR.mp3",
+                                         "audioName":  "dun dun dunnnnnnnn",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_granmaja700:5",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_granmaja700",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  5,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1786838636027",
+                        "name":  "SLEEP",
+                        "whatHappens":  [
+                                            "show_picture",
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  10,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  24,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\snore-mimimimimimi_940b8025.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/snore-mimimimimimi.mp3",
+                                         "audioName":  "*Snore* mimimimimimi",
+                                         "videoPath":  "F:\\vecteezy_sleep-zzz-symbol-on-green-screen-background_74478369.mp4",
+                                         "videoName":  "Vecteezy Sleep Zzz Symbol On Green Screen Background",
+                                         "picturePath":  "G:\\tidur zzz.gif",
+                                         "pictureName":  "Tidur Zzz",
+                                         "alertText":  "{username}",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/sleepfish",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "sleepfish",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1787824148967",
+                        "name":  "PIRANHA",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  0,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  24,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\vine-boom_cbc532d7.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/vine-boom.mp3",
+                                         "audioName":  "VINE BOOM SOUND",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "{username}",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_piranha10",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_piranha10",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1789479816310",
+                        "name":  "HIU PALU",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  0,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  24,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "F:\\wav tikfinity\\aduhh-upin-ipin.mp3",
+                                         "audioUrl":  "",
+                                         "audioName":  "aduhh-upin-ipin.mp3",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "{username}",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_hammerhead50",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_hammerhead50",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1789480011977",
+                        "name":  "ALLIGATOR",
+                        "whatHappens":  [
+                                            "show_picture",
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  0,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  24,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "F:\\wav tikfinity\\faaah.mp3",
+                                         "audioUrl":  "",
+                                         "audioName":  "faaah.mp3",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "{username}",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_aligator150",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_aligator150",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1789480367556",
+                        "name":  "MEGALODON 150",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\cena_62abd0b4.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/cena.mp3",
+                                         "audioName":  "John Cena entrance",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_mega150",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_mega150",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1789480689415",
+                        "name":  "ORCA 300",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  2,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\rizz-sound-effect_48eb08b3.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/rizz-sound-effect.mp3",
+                                         "audioName":  "rizz sound effect",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_orca300",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_orca300",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1789480727867",
+                        "name":  "ARAPAIMA 300",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  3,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\anime-wow-sound-effect_4d8db85f.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/anime-wow-sound-effect.mp3",
+                                         "audioName":  "Anime Wow",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_arapaima300",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_arapaima300",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1789629302868",
+                        "name":  "GANTI IKAN",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  1,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  18,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\random-button_68ff0d54.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/random-button.mp3",
+                                         "audioName":  "Random button",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "{username}",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/gantiikan",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "gantiikan",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1789978440042",
+                        "name":  "GREAT MECHA",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\dun-dun-dun-sound-effect-brass_8nFBccR_313b7ae3.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/dun-dun-dun-sound-effect-brass_8nFBccR.mp3",
+                                         "audioName":  "dun dun dunnnnnnnn",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_mecha700",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_mecha700",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    },
+                    {
+                        "id":  "1791358562548",
+                        "name":  "GRAN MAJA",
+                        "whatHappens":  [
+                                            "play_audio",
+                                            "trigger_mbg_action"
+                                        ],
+                        "duration":  5,
+                        "rewards":  {
+                                        "addPoints":  false,
+                                        "removePoints":  false
+                                    },
+                        "enabled":  true,
+                        "settings":  {
+                                         "autoDuration":  true,
+                                         "volume":  100,
+                                         "overlayScreen":  "1",
+                                         "globalCooldown":  0,
+                                         "userCooldown":  0,
+                                         "fade":  true,
+                                         "repeat":  true,
+                                         "skip":  false,
+                                         "audioPath":  "C:\\Users\\malvin\\AppData\\Roaming\\tamsfinity\\media\\dun-dun-dun-sound-effect-brass_8nFBccR_313b7ae3.mp3",
+                                         "audioUrl":  "https://www.myinstants.com/media/sounds/dun-dun-dun-sound-effect-brass_8nFBccR.mp3",
+                                         "audioName":  "dun dun dunnnnnnnn",
+                                         "videoPath":  "",
+                                         "videoName":  "",
+                                         "picturePath":  "",
+                                         "pictureName":  "",
+                                         "alertText":  "",
+                                         "keystrokeSequence":  "",
+                                         "keystrokeCtrl":  false,
+                                         "keystrokeAlt":  false,
+                                         "keystrokeShift":  false,
+                                         "keystrokeGameCompat":  false,
+                                         "keystrokeDuration":  100,
+                                         "keystrokeRepeat":  1,
+                                         "webhookUrl":  "http://127.0.0.1:6799/spawn_granmaja900:1",
+                                         "mbgGame":  "feedgrowfish",
+                                         "mbgCommand":  "spawn_granmaja900",
+                                         "mbgUrl":  "http://127.0.0.1:6722",
+                                         "mbgCount":  1,
+                                         "mbgDuration":  30,
+                                         "minecraftCommand":  "",
+                                         "ttsText":  "",
+                                         "ttsEngine":  "browser",
+                                         "ttsVoice":  "",
+                                         "ttsLanguage":  "",
+                                         "ttsSpeed":  50,
+                                         "ttsPitch":  50
+                                     }
+                    }
+                ],
+    "events":  [
+                   {
+                       "id":  "1778812671377",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778810093554"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5655",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778812697729",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1779597427557"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "8913",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778812711423",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778812904855"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "15063",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778812838966",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778812824301"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5333",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778812954256",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778812569948"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "6064",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778812956080",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778813102291"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "7934",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778812968649",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778810226736"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5779",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778813233030",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778813102291"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "19443",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778813506908",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1779597562363"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5879",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778813592453",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778813245288"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5780",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778813878252",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778813831990"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5586",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778814025270",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1780983877797"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "7168",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778814094756",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778813969768"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "11046",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778814125338",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1786284782206"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "6820",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778814954211",
+                       "what":  "likes",
+                       "triggerAll":  [
+                                          "1778814913565"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  200,
+                       "minCoins":  10,
+                       "specificGift":  "",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1778814964972",
+                       "what":  "follow",
+                       "triggerAll":  [
+                                          "1778814911434"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1779597724226",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1789629302868"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5658",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1779597745676",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778812904855"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "9947",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1779778992126",
+                       "what":  "donation_sociabuzz",
+                       "triggerAll":  [
+                                          "1778813969768"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "11046",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  100000
+                   },
+                   {
+                       "id":  "1779778998163",
+                       "what":  "donation_sociabuzz",
+                       "triggerAll":  [
+                                          "1778813894325"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "7168",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  50000
+                   },
+                   {
+                       "id":  "1779778999276",
+                       "what":  "donation_sociabuzz",
+                       "triggerAll":  [
+                                          "1780983877797"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5599",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  20000
+                   },
+                   {
+                       "id":  "1779779046942",
+                       "what":  "donation_sociabuzz",
+                       "triggerAll":  [
+                                          "1780984020272"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5585",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1779936152745",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778812540238"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5269",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1779936193524",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1789480689415"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "6097",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1780107381694",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778813609841"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5660",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1780107410640",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1780072230742"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5566",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1780107427649",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778813894325"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "6267",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1780984091427",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1780984020272"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5585",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1786801806644",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1786675779379"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "9948",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1786872682205",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1786838636027"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "19448",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1787824186436",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1787824148967"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "13651",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1789480072915",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1789480011977"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "9947",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1789480340801",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1780107516962"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "1137734",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1789480866421",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778812845219"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "6427",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1789480881043",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1780072405716"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5659",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1789481046022",
+                       "what":  "donation_sociabuzz",
+                       "triggerAll":  [
+                                          "1786284782206"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "11046",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  200000
+                   },
+                   {
+                       "id":  "1789481196958",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1778812601082"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5978",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1789634308737",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1789480367556"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "626064",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   },
+                   {
+                       "id":  "1793183623530",
+                       "what":  "specific_gift",
+                       "triggerAll":  [
+                                          "1793172441962"
+                                      ],
+                       "triggerRandom":  [
+
+                                         ],
+                       "minLikes":  1000,
+                       "minCoins":  10,
+                       "specificGift":  "5778",
+                       "specificComment":  "",
+                       "minSaweria":  10000,
+                       "minSociabuzz":  10000
+                   }
+               ],
+    "goals":  {
+                  "likes":  {
+                                "curr":  0,
+                                "goal":  10000,
+                                "nextMilestone":  10000,
+                                "baseGoal":  10000,
+                                "title":  "2 IKAN ORCA LV 150",
+                                "action":  "1778812974752",
+                                "style":  1,
+                                "showTitle":  true,
+                                "isParallelogram":  false,
+                                "fontColor":  "#ffffff",
+                                "percColor":  "#ffffff",
+                                "progColor":  "#4eb0ff",
+                                "remColor":  "#222222",
+                                "font":  "Inter",
+                                "fontSize":  18,
+                                "lineSpacing":  1.2,
+                                "letterSpacing":  0.5,
+                                "variation":  "default",
+                                "whenReached":  "increase",
+                                "bgColor":  "rgba(0, 0, 0, 0.4)",
+                                "textEffect":  "none",
+                                "hasGlow":  false
+                            },
+                  "shares":  {
+                                 "curr":  0,
+                                 "goal":  100,
+                                 "nextMilestone":  100,
+                                 "baseGoal":  100,
+                                 "title":  "Share Goal",
+                                 "action":  "",
+                                 "style":  1,
+                                 "showTitle":  true,
+                                 "isParallelogram":  false,
+                                 "fontColor":  "#ffffff",
+                                 "percColor":  "#ffffff",
+                                 "progColor":  "#4eb0ff",
+                                 "remColor":  "#222222",
+                                 "font":  "Inter",
+                                 "fontSize":  18,
+                                 "lineSpacing":  1.2,
+                                 "letterSpacing":  0.5,
+                                 "variation":  "default"
+                             },
+                  "join":  {
+                               "curr":  0,
+                               "goal":  50,
+                               "nextMilestone":  50,
+                               "baseGoal":  50,
+                               "title":  "Join Goal",
+                               "action":  "",
+                               "style":  1,
+                               "showTitle":  true,
+                               "isParallelogram":  false,
+                               "fontColor":  "#ffffff",
+                               "percColor":  "#ffffff",
+                               "progColor":  "#4eb0ff",
+                               "remColor":  "#222222",
+                               "font":  "Inter",
+                               "fontSize":  18,
+                               "lineSpacing":  1.2,
+                               "letterSpacing":  0.5,
+                               "variation":  "default"
+                           },
+                  "follows":  {
+                                  "curr":  0,
+                                  "goal":  10,
+                                  "nextMilestone":  10,
+                                  "baseGoal":  10,
+                                  "title":  "Follow Goal",
+                                  "action":  "",
+                                  "style":  1,
+                                  "showTitle":  true,
+                                  "isParallelogram":  false,
+                                  "fontColor":  "#ffffff",
+                                  "percColor":  "#ffffff",
+                                  "progColor":  "#4eb0ff",
+                                  "remColor":  "#222222",
+                                  "font":  "Inter",
+                                  "fontSize":  18,
+                                  "lineSpacing":  1.2,
+                                  "letterSpacing":  0.5,
+                                  "variation":  "default"
+                              },
+                  "coins":  {
+                                "curr":  0,
+                                "goal":  100,
+                                "nextMilestone":  100,
+                                "baseGoal":  100,
+                                "title":  "Coins Goal",
+                                "action":  "",
+                                "style":  1,
+                                "showTitle":  true,
+                                "isParallelogram":  false,
+                                "fontColor":  "#ffffff",
+                                "percColor":  "#ffffff",
+                                "progColor":  "#4eb0ff",
+                                "remColor":  "#222222",
+                                "font":  "Inter",
+                                "fontSize":  18,
+                                "lineSpacing":  1.2,
+                                "letterSpacing":  0.5,
+                                "variation":  "default"
+                            },
+                  "gift_count":  {
+                                     "curr":  0,
+                                     "goal":  50,
+                                     "nextMilestone":  50,
+                                     "baseGoal":  50,
+                                     "title":  "Gifts Count",
+                                     "action":  "",
+                                     "style":  1,
+                                     "showTitle":  true,
+                                     "isParallelogram":  false,
+                                     "fontColor":  "#ffffff",
+                                     "percColor":  "#ffffff",
+                                     "progColor":  "#4eb0ff",
+                                     "remColor":  "#222222",
+                                     "font":  "Inter",
+                                     "fontSize":  18,
+                                     "lineSpacing":  1.2,
+                                     "letterSpacing":  0.5,
+                                     "variation":  "default"
+                                 },
+                  "unique_gifters":  {
+                                         "curr":  0,
+                                         "goal":  10,
+                                         "nextMilestone":  10,
+                                         "baseGoal":  10,
+                                         "title":  "Unique Gifters",
+                                         "action":  "",
+                                         "style":  1,
+                                         "showTitle":  true,
+                                         "isParallelogram":  false,
+                                         "fontColor":  "#ffffff",
+                                         "percColor":  "#ffffff",
+                                         "progColor":  "#4eb0ff",
+                                         "remColor":  "#222222",
+                                         "font":  "Inter",
+                                         "fontSize":  18,
+                                         "lineSpacing":  1.2,
+                                         "letterSpacing":  0.5,
+                                         "variation":  "default"
+                                     },
+                  "subs":  {
+                               "curr":  0,
+                               "goal":  5,
+                               "nextMilestone":  5,
+                               "baseGoal":  5,
+                               "title":  "Subscribers",
+                               "action":  "",
+                               "style":  1,
+                               "showTitle":  true,
+                               "isParallelogram":  false,
+                               "fontColor":  "#ffffff",
+                               "percColor":  "#ffffff",
+                               "progColor":  "#4eb0ff",
+                               "remColor":  "#222222",
+                               "font":  "Inter",
+                               "fontSize":  18,
+                               "lineSpacing":  1.2,
+                               "letterSpacing":  0.5,
+                               "variation":  "default"
+                           }
+              },
+    "ttsSettings":  {
+                        "enabled":  false,
+                        "language":  "",
+                        "engine":  "google",
+                        "voice":  "id",
+                        "randomVoice":  false,
+                        "speed":  50,
+                        "pitch":  50,
+                        "volume":  100,
+                        "allowedUsers":  {
+                                             "all":  false,
+                                             "followers":  false,
+                                             "subscribers":  true,
+                                             "moderators":  true,
+                                             "team":  false,
+                                             "gifters":  true,
+                                             "list":  false
+                                         },
+                        "readType":  "any",
+                        "commandText":  "!tts",
+                        "wordFilter":  {
+                                           "enabled":  true,
+                                           "words":  "ANJING. BANGSAT."
+                                       },
+                        "filterEmoji":  true,
+                        "spamProtection":  {
+                                               "ignoreDuplicates":  true,
+                                               "userCooldown":  5,
+                                               "globalCooldown":  2,
+                                               "maxCharacters":  100
+                                           },
+                        "specialUsers":  [
+
+                                         ]
+                    },
+    "soundAlerts":  {
+                        "alerts":  [
+                                       {
+                                           "id":  1794847618111,
+                                           "enabled":  true,
+                                           "trigger":  "gift_6820",
+                                           "soundPath":  "",
+                                           "shortcut":  "",
+                                           "volume":  100
+                                       }
+                                   ],
+                        "settings":  {
+                                         "enabled":  false,
+                                         "playSimultaneously":  true,
+                                         "firstEmoteOnly":  true,
+                                         "maxQueue":  100
+                                     }
+                    },
+    "overlaySettings":  {
+                            "font":  "Outfit",
+                            "fontSize":  50,
+                            "fontLineSpacing":  50,
+                            "fontLetterSpacing":  65,
+                            "effects":  {
+                                            "wave":  true,
+                                            "move":  true,
+                                            "3d":  true,
+                                            "wiggle":  true,
+                                            "shadow":  true
+                                        },
+                            "border":  {
+                                           "enabled":  true,
+                                           "color":  "#242424"
+                                       },
+                            "username":  {
+                                             "enabled":  true,
+                                             "color":  "#ff0a0a"
+                                         }
+                        },
+    "chatbot":  {
+                    "enabled":  true,
+                    "onJoinGreeting":  true,
+                    "greetingTemplate":  "Selamat datang, {user}!",
+                    "requireFanBadge":  true,
+                    "minGifterLevel":  2,
+                    "giftThankYou":  true,
+                    "giftTemplate":  "Terima kasih untuk {gift}-nya kak {user}!",
+                    "sultanGreeting":  true,
+                    "sultanTemplate":  "Hormat! Sultan {user} (Lv {level}) telah mendarat! 👑🚀",
+                    "sultanMinLevel":  25,
+                    "autoTimerIntervalMs":  900000,
+                    "autoTimerMessage":  "Jangan lupa tap tap layar ya!",
+                    "commands":  [
+
+                                 ]
+                },
+    "lastUpdatedAt":  1794923989296,
+    "_lastSyncHash":  "8ac12e3c58a68bbc124a048088597d48"
+}

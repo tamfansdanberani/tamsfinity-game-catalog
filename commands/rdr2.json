@@ -1,0 +1,192 @@
+[
+  {
+    "value": "godmode",
+    "label": "🛡️ Mode Kebal Berdurasi (Godmode)",
+    "color": "#facc15"
+  },
+  {
+    "value": "kickflip",
+    "label": "🤸 Kickflip Ragdoll (Chaos)",
+    "color": "#c084fc"
+  },
+  {
+    "value": "ignite_player",
+    "label": "🔥 Bakar Arthur / Ignite (Chaos)",
+    "color": "#f97316"
+  },
+  {
+    "value": "earthquake",
+    "label": "🌋 Gempa Bumi Dahsyat / Earthquake (Chaos)",
+    "color": "#fb923c"
+  },
+  {
+    "value": "spawn_unarmed",
+    "label": "⚪ 1. Caveman (Tangan Kosong)",
+    "color": "#ffffff"
+  },
+  {
+    "value": "spawn_saloon_brawler",
+    "label": "⚪ 2. Saloon Brawler (Tangan Kosong)",
+    "color": "#ffffff"
+  },
+  {
+    "value": "spawn_prisoner",
+    "label": "⚪ 3. Prisoner Napi (Tangan Kosong)",
+    "color": "#ffffff"
+  },
+  {
+    "value": "spawn_dock_worker",
+    "label": "⚪ 4. Dock Worker (Tangan Kosong)",
+    "color": "#ffffff"
+  },
+  {
+    "value": "spawn_miner",
+    "label": "⚪ 5. Annesburg Miner (Tangan Kosong)",
+    "color": "#ffffff"
+  },
+  {
+    "value": "spawn_outlaw",
+    "label": "🔴 Outlaw Gunslinger (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_odriscoll",
+    "label": "🔴 O'Driscoll Gang (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_lemoyne_raider",
+    "label": "🔴 Lemoyne Raider (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_murfree_brood",
+    "label": "🔴 Murfree Brood (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_skinner_brothers",
+    "label": "🔴 Skinner Brothers (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_del_lobo",
+    "label": "🔴 Del Lobo Gang (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_bounty_hunter",
+    "label": "🔴 Bounty Hunter (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_sheriff",
+    "label": "🔴 Sheriff Lawman (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_pinkerton",
+    "label": "🔴 Pinkerton Agent (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_us_army",
+    "label": "🔴 US Army Soldier (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_bronte_mafia",
+    "label": "🔴 Bronte Mafia Goon (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_cornwall_guard",
+    "label": "🔴 Cornwall Guard (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_night_folk",
+    "label": "🔴 Night Folk (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_micah_goon",
+    "label": "🔴 Micah's Goon (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_braithwaites",
+    "label": "🔴 Braithwaite Gang (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_colm_odriscoll",
+    "label": "🔴 Colm O'Driscoll (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_grays",
+    "label": "🔴 Gray Family Gunman (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_army_of_fear",
+    "label": "🔴 Undead Zombie (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_cultist",
+    "label": "🔴 Chelonian Cultist (Musuh)",
+    "color": "#f87171"
+  },
+  {
+    "value": "spawn_bear",
+    "label": "🟢 Grizzly Bear (Binatang)",
+    "color": "#4ade80"
+  },
+  {
+    "value": "spawn_bear_black",
+    "label": "🟢 Black Bear (Binatang)",
+    "color": "#4ade80"
+  },
+  {
+    "value": "spawn_wolf",
+    "label": "🟢 Gray Wolf (Binatang)",
+    "color": "#4ade80"
+  },
+  {
+    "value": "spawn_cougar",
+    "label": "🟢 Cougar (Binatang)",
+    "color": "#4ade80"
+  },
+  {
+    "value": "spawn_panther",
+    "label": "🟢 Panther (Binatang)",
+    "color": "#4ade80"
+  },
+  {
+    "value": "spawn_alligator",
+    "label": "🟢 Alligator (Binatang)",
+    "color": "#4ade80"
+  },
+  {
+    "value": "spawn_coyote",
+    "label": "🟢 Coyote (Binatang)",
+    "color": "#4ade80"
+  },
+  {
+    "value": "spawn_fox",
+    "label": "🟢 Red Fox (Binatang)",
+    "color": "#4ade80"
+  },
+  {
+    "value": "spawn_bull",
+    "label": "🟢 Angry Bull (Binatang)",
+    "color": "#4ade80"
+  },
+  {
+    "value": "spawn_elk",
+    "label": "🟢 Rocky Mountain Elk (Binatang)",
+    "color": "#4ade80"
+  }
+]

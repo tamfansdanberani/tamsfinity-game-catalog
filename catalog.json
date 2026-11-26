@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T17:50:26.174Z",
+  "updatedAt": "2026-11-26T18:00:03.898Z",
   "games": [
     {
       "slug": "mbg",
@@ -73,7 +73,7 @@
         "enabled": true,
         "profileName": "MBGxTamsfinity",
         "title": "MBG · Tamsfinity Edition",
-        "badge": "19 Actions & 25 Events",
+        "badge": "18 Actions & 25 Events",
         "icon": "sports_esports",
         "accentColor": "#00d2ff",
         "description": "Preset resmi game Malvin Gaming (MBG): Ambulans, Roket, Truk Pertamina, Helikopter, Bus Tayo, hingga gift sultan dan saweria.",

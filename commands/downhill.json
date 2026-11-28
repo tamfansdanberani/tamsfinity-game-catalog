@@ -1,0 +1,23 @@
+[
+  { "value": "speed_up", "label": "⚡ SPEED UP 2X", "color": "#22c55e", "group": "Buff" },
+  { "value": "turbo", "label": "🔥 RED BOOST", "color": "#f97316", "group": "Buff" },
+  { "value": "auto_finish", "label": "🏁 10M TO FINISH", "color": "#facc15", "group": "Buff" },
+  { "value": "brake", "label": "🛑 BRAKE", "color": "#f87171", "group": "Gangguan" },
+  { "value": "slow_motion", "label": "🐌 SLOW MOTION", "color": "#94a3b8", "group": "Gangguan" },
+  { "value": "throw_bottle", "label": "🍾 BOTTLE", "color": "#fb923c", "group": "Gangguan" },
+  { "value": "heavy_fall", "label": "⬇️ GRAVITY", "color": "#dc2626", "group": "Gangguan" },
+  { "value": "animal_push", "label": "🦌 PUSH BACKWARD", "color": "#ef4444", "group": "Gangguan" },
+  { "value": "animal_crash", "label": "💥 HOLLY DEER", "color": "#b91c1c", "group": "Gangguan" },
+  { "value": "spin_fly", "label": "🌪️ FLY AND SPIN", "color": "#c084fc", "group": "Chaos" },
+  { "value": "camera_360", "label": "🎥 360 CAM", "color": "#a78bfa", "group": "Chaos" },
+  { "value": "random_teleport", "label": "🌀 RANDOM TELEPORT", "color": "#38bdf8", "group": "Chaos" },
+  { "value": "prev_map", "label": "◀️ PREVIOUS MAP", "color": "#60a5fa", "group": "Map" },
+  { "value": "next_map", "label": "▶️ NEXT MAP", "color": "#60a5fa", "group": "Map" },
+  { "value": "random_map", "label": "🎲 RANDOM MAP", "color": "#818cf8", "group": "Map" },
+  { "value": "first_map", "label": "🗺️ RESET MAP 1", "color": "#f59e0b", "group": "Map" },
+  { "value": "swap_bike", "label": "🚲 REPLACE BIKE", "color": "#34d399", "group": "Karakter & Sepeda" },
+  { "value": "swap_rider", "label": "🧑 CHANGE CHARACTER", "color": "#ec4899", "group": "Karakter & Sepeda" },
+  { "value": "stop_all", "label": "⏹️ Stop Semua Efek", "color": "#cbd5e1", "group": "Kontrol" },
+  { "value": "restart_race", "label": "🔄 RESTART RACE", "color": "#fbbf24", "group": "Kontrol" },
+  { "value": "restart_game", "label": "💥 GAME RESET", "color": "#dc2626", "group": "Kontrol" }
+]

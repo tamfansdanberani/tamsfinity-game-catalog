@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T18:02:51.372Z",
+  "updatedAt": "2026-11-28T09:20:00.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -233,6 +233,79 @@
         "description": "Preset terlengkap: Spawn 69 spesies ikan & variasi level, gift daging proporsional, avatar gifter in-game, kontrol level, dan cheat ikan.",
         "descriptionEn": "Complete preset: spawn 69 fish species & level variations, proportional meat gifts, in-game gifter avatars, and level controls.",
         "templateUrl": "presets/fng.json"
+      }
+    },
+    {
+      "slug": "downhill",
+      "actionGameId": "downhill",
+      "presetKey": "downhill",
+      "enabled": true,
+      "order": 4,
+      "name": "Downhill Domination | Tamsfinity Edition",
+      "actionLabel": "Downhill Domination | Tamsfinity Edition",
+      "subtitle": "Downhill Domination PC Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive Downhill Domination PC for TikTok LIVE",
+      "version": "v0.7.13",
+      "badge": "Official Collab",
+      "themeColor": "#f97316",
+      "accentGradient": "linear-gradient(135deg, #f97316, #ea580c)",
+      "headerBackground": "linear-gradient(135deg, rgba(67, 20, 7, 0.88) 0%, rgba(28, 16, 10, 0.78) 50%, rgba(56, 24, 9, 0.88) 100%)",
+      "iconUrl": "assets/downhill-icon.jpg",
+      "bannerUrl": "assets/downhill-banner.jpg",
+      "description": "Balapan sepeda ekstrem Downhill Domination versi PC interaktif untuk TikTok LIVE! Penonton bisa kirim gift untuk SPEED UP 2X, RED BOOST, BRAKE, GRAVITY, PUSH BACKWARD (rusa 3D dorong 50m), HOLLY DEER (rusa 3D tabrak jatuh), FLY AND SPIN, BOTTLE, CHANGE CHARACTER + gaya spesial, hingga acak map.",
+      "descriptionEn": "Interactive Downhill Domination PC racing for TikTok LIVE! Viewers send gifts for SPEED UP 2X, RED BOOST, BRAKE, GRAVITY, PUSH BACKWARD (3D deer push), HOLLY DEER (3D deer crash), FLY AND SPIN, BOTTLE, CHANGE CHARACTER & special trick, and random maps.",
+      "features": [
+        "21 Aksi Interaktif TikTok LIVE",
+        "Avatar Gifter In-Game",
+        "Login Lisensi In-Game [F11]",
+        "HUD Posisi & Map [F12]",
+        "Spawn Rusa 3D (Push & Holly Deer)"
+      ],
+      "featuresEn": [
+        "21 Interactive TikTok LIVE Actions",
+        "In-Game Gifter Avatar",
+        "In-Game License Menu [F11]",
+        "In-Game Race HUD [F12]",
+        "3D Spawned Deer (Push & Holly Deer)"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "downhill",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi Downhill Anda. Akun ini digunakan saat login langsung di menu in-game <b>[F11]</b>.",
+        "successInstruction": "Buka game <b>Downhill Domination - Tamsfinity Edition.exe</b> lalu login dengan email & password akun Anda pada menu lisensi in-game <b>[F11]</b>.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 100000
+          }
+        ]
+      },
+      "downloadUrl": "https://www.mediafire.com/file/3gtkozaub71wfqc/Downhill-Domination-Tamsfinity-Edition.zip/file",
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6805",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spin_fly",
+        "avatarProxyFormat": "png",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/downhill.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "DownhillxTamsfinity",
+        "title": "Downhill Domination | Tamsfinity Edition",
+        "badge": "20 Actions & 20 Events",
+        "icon": "pedal_bike",
+        "accentColor": "#f97316",
+        "description": "Preset lengkap 20 Aksi & 20 Event Downhill Domination: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (Rusa 3D), HOLLY DEER (Rusa 3D), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Karakter Controls.",
+        "descriptionEn": "Complete 20 Actions & 20 Events Downhill Domination preset: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (3D Deer), HOLLY DEER (3D Deer), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Character Controls.",
+        "templateUrl": "presets/downhill.json"
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "name": "DownhillxTamsfinity",
-  "lastUpdatedAt": 1795810000000,
+  "lastUpdatedAt": 1795860537728,
   "actions": [
     {
       "id": "act_downhill_taptap",
@@ -28,8 +28,8 @@
       }
     },
     {
-      "id": "act_downhill_brake",
-      "name": "Downhill: BRAKE (1 Koin / Rose)",
+      "id": "act_downhill_rider",
+      "name": "Downhill: CHANGE CHARACTER (1 Koin / LIVE FEST 26)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
@@ -46,7 +46,7 @@
         "autoDuration": true,
         "repeat": true,
         "mbgGame": "downhill",
-        "mbgCommand": "brake",
+        "mbgCommand": "swap_rider",
         "mbgCount": 1,
         "mbgUrl": "http://127.0.0.1:6805",
         "mbgDuration": 5
@@ -54,11 +54,12 @@
     },
     {
       "id": "act_downhill_turbo",
-      "name": "Downhill: RED BOOST (1 Koin / GG)",
+      "name": "Downhill: RED BOOST (1 Koin / Rose)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
       "whatHappens": [
+        "play_audio",
         "trigger_mbg_action"
       ],
       "rewards": {
@@ -74,12 +75,16 @@
         "mbgCommand": "turbo",
         "mbgCount": 1,
         "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
+        "mbgDuration": 5,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/perfect-fart.mp3",
+        "audioName": "Fart Button"
       }
     },
     {
-      "id": "act_downhill_bottle",
-      "name": "Downhill: BOTTLE (5 Koin / Finger Heart)",
+      "id": "act_downhill_swap_bike",
+      "name": "Downhill: REPLACE BIKE (1 Koin / GG)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
@@ -96,10 +101,70 @@
         "autoDuration": true,
         "repeat": true,
         "mbgGame": "downhill",
-        "mbgCommand": "throw_bottle",
+        "mbgCommand": "swap_bike",
         "mbgCount": 1,
         "mbgUrl": "http://127.0.0.1:6805",
         "mbgDuration": 5
+      }
+    },
+    {
+      "id": "act_downhill_bottle",
+      "name": "Downhill: BOTTLE (5 Koin / Overreact)",
+      "enabled": true,
+      "duration": 5,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "play_audio",
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "downhill",
+        "mbgCommand": "throw_bottle",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6805",
+        "mbgDuration": 5,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/ahk.mp3",
+        "audioName": "AHK"
+      }
+    },
+    {
+      "id": "act_downhill_brake",
+      "name": "Downhill: BRAKE (5 Koin / Finger Heart)",
+      "enabled": true,
+      "duration": 5,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "play_audio",
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "downhill",
+        "mbgCommand": "brake",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6805",
+        "mbgDuration": 5,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/brakes-carhorn.mp3",
+        "audioName": "brakes-carhorn"
       }
     },
     {
@@ -109,6 +174,7 @@
       "duration": 8,
       "overlayScreen": "1",
       "whatHappens": [
+        "play_audio",
         "trigger_mbg_action"
       ],
       "rewards": {
@@ -124,37 +190,16 @@
         "mbgCommand": "spin_fly",
         "mbgCount": 1,
         "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 8
-      }
-    },
-    {
-      "id": "act_downhill_cam360",
-      "name": "Downhill: 360 CAM (20 Koin / Perfume)",
-      "enabled": true,
-      "duration": 8,
-      "overlayScreen": "1",
-      "whatHappens": [
-        "trigger_mbg_action"
-      ],
-      "rewards": {
-        "addPoints": false,
-        "removePoints": false
-      },
-      "settings": {
-        "overlayScreen": "1",
-        "volume": 100,
-        "autoDuration": true,
-        "repeat": true,
-        "mbgGame": "downhill",
-        "mbgCommand": "camera_360",
-        "mbgCount": 1,
-        "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 8
+        "mbgDuration": 8,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/tmpgc7jrj3g.mp3",
+        "audioName": "Alien confusion"
       }
     },
     {
       "id": "act_downhill_heavy_fall",
-      "name": "Downhill: GRAVITY (20 Koin / Traffic Cone)",
+      "name": "Downhill: GRAVITY (10 Koin / Journey Pass)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
@@ -179,7 +224,7 @@
     },
     {
       "id": "act_downhill_slowmo",
-      "name": "Downhill: SLOW MOTION (30 Koin / Doughnut)",
+      "name": "Downhill: SLOW MOTION (10 Koin / Slow motion)",
       "enabled": true,
       "duration": 10,
       "overlayScreen": "1",
@@ -203,12 +248,13 @@
       }
     },
     {
-      "id": "act_downhill_animal_push",
-      "name": "Downhill: PUSH BACKWARD (30 Koin / Capybara)",
+      "id": "act_downhill_cam360",
+      "name": "Downhill: 360 CAM (20 Koin / Perfume)",
       "enabled": true,
-      "duration": 5,
+      "duration": 8,
       "overlayScreen": "1",
       "whatHappens": [
+        "play_audio",
         "trigger_mbg_action"
       ],
       "rewards": {
@@ -221,140 +267,19 @@
         "autoDuration": true,
         "repeat": true,
         "mbgGame": "downhill",
-        "mbgCommand": "animal_push",
+        "mbgCommand": "camera_360",
         "mbgCount": 1,
         "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
-      }
-    },
-    {
-      "id": "act_downhill_random_teleport",
-      "name": "Downhill: RANDOM TELEPORT (70 Koin / Single Strike)",
-      "enabled": true,
-      "duration": 5,
-      "overlayScreen": "1",
-      "whatHappens": [
-        "trigger_mbg_action"
-      ],
-      "rewards": {
-        "addPoints": false,
-        "removePoints": false
-      },
-      "settings": {
-        "overlayScreen": "1",
-        "volume": 100,
-        "autoDuration": true,
-        "repeat": true,
-        "mbgGame": "downhill",
-        "mbgCommand": "random_teleport",
-        "mbgCount": 1,
-        "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
-      }
-    },
-    {
-      "id": "act_downhill_animal_crash",
-      "name": "Downhill: HOLLY DEER (99 Koin / Cursed Kick)",
-      "enabled": true,
-      "duration": 5,
-      "overlayScreen": "1",
-      "whatHappens": [
-        "trigger_mbg_action"
-      ],
-      "rewards": {
-        "addPoints": false,
-        "removePoints": false
-      },
-      "settings": {
-        "overlayScreen": "1",
-        "volume": 100,
-        "autoDuration": true,
-        "repeat": true,
-        "mbgGame": "downhill",
-        "mbgCommand": "animal_crash",
-        "mbgCount": 1,
-        "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
-      }
-    },
-    {
-      "id": "act_downhill_swap_bike",
-      "name": "Downhill: REPLACE BIKE (100 Koin / Confetti)",
-      "enabled": true,
-      "duration": 5,
-      "overlayScreen": "1",
-      "whatHappens": [
-        "trigger_mbg_action"
-      ],
-      "rewards": {
-        "addPoints": false,
-        "removePoints": false
-      },
-      "settings": {
-        "overlayScreen": "1",
-        "volume": 100,
-        "autoDuration": true,
-        "repeat": true,
-        "mbgGame": "downhill",
-        "mbgCommand": "swap_bike",
-        "mbgCount": 1,
-        "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
-      }
-    },
-    {
-      "id": "act_downhill_rider",
-      "name": "Downhill: CHANGE CHARACTER (199 Koin / Sunglasses)",
-      "enabled": true,
-      "duration": 5,
-      "overlayScreen": "1",
-      "whatHappens": [
-        "trigger_mbg_action"
-      ],
-      "rewards": {
-        "addPoints": false,
-        "removePoints": false
-      },
-      "settings": {
-        "overlayScreen": "1",
-        "volume": 100,
-        "autoDuration": true,
-        "repeat": true,
-        "mbgGame": "downhill",
-        "mbgCommand": "swap_rider",
-        "mbgCount": 1,
-        "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
-      }
-    },
-    {
-      "id": "act_downhill_prev_map",
-      "name": "Downhill: PREVIOUS MAP (199 Koin / Coffee Magic)",
-      "enabled": true,
-      "duration": 5,
-      "overlayScreen": "1",
-      "whatHappens": [
-        "trigger_mbg_action"
-      ],
-      "rewards": {
-        "addPoints": false,
-        "removePoints": false
-      },
-      "settings": {
-        "overlayScreen": "1",
-        "volume": 100,
-        "autoDuration": true,
-        "repeat": true,
-        "mbgGame": "downhill",
-        "mbgCommand": "prev_map",
-        "mbgCount": 1,
-        "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
+        "mbgDuration": 8,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/death-note-confusion-sound.mp3",
+        "audioName": "death note confusion sound"
       }
     },
     {
       "id": "act_downhill_next_map",
-      "name": "Downhill: NEXT MAP (199 Koin / Night Star)",
+      "name": "Downhill: NEXT MAP (20 Koin / No Comment)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
@@ -378,8 +303,38 @@
       }
     },
     {
+      "id": "act_downhill_animal_push",
+      "name": "Downhill: PUSH BACKWARD (20 Koin / Rage Mode)",
+      "enabled": true,
+      "duration": 5,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "play_audio",
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "downhill",
+        "mbgCommand": "animal_push",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6805",
+        "mbgDuration": 5,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/99-nights-in-the-forest-deer-running.mp3",
+        "audioName": "99 Nights In The Forest - Deer Running"
+      }
+    },
+    {
       "id": "act_downhill_random_map",
-      "name": "Downhill: RANDOM MAP (299 Koin / Corgi)",
+      "name": "Downhill: RANDOM MAP (20 Koin / LOL)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
@@ -403,8 +358,93 @@
       }
     },
     {
+      "id": "act_downhill_random_teleport",
+      "name": "Downhill: RANDOM TELEPORT (20 Koin / Huh?)",
+      "enabled": true,
+      "duration": 5,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "play_audio",
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "downhill",
+        "mbgCommand": "random_teleport",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6805",
+        "mbgDuration": 5,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/sonido-de-confusion-uh.mp3",
+        "audioName": "Sonido de confusión (Uh??????)"
+      }
+    },
+    {
+      "id": "act_downhill_animal_crash",
+      "name": "Downhill: HOLLY DEER (30 Koin / Doughnut)",
+      "enabled": true,
+      "duration": 5,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "play_audio",
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "downhill",
+        "mbgCommand": "animal_crash",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6805",
+        "mbgDuration": 5,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/deer-scream_mMZuXUi.mp3",
+        "audioName": "deer scream"
+      }
+    },
+    {
+      "id": "act_downhill_prev_map",
+      "name": "Downhill: PREVIOUS MAP (30 Koin / Bouquet Flower)",
+      "enabled": true,
+      "duration": 5,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "downhill",
+        "mbgCommand": "prev_map",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6805",
+        "mbgDuration": 5
+      }
+    },
+    {
       "id": "act_downhill_autofinish",
-      "name": "Downhill: 10M TO FINISH (500 Koin / Money Gun)",
+      "name": "Downhill: 10M TO FINISH (99 Koin / Hat and Mustache)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
@@ -429,11 +469,12 @@
     },
     {
       "id": "act_downhill_restart_race",
-      "name": "Downhill: RESTART RACE (500 Koin / VR Goggles)",
+      "name": "Downhill: RESTART RACE (100 Koin / Mishka Bear)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
       "whatHappens": [
+        "play_audio",
         "trigger_mbg_action"
       ],
       "rewards": {
@@ -449,16 +490,21 @@
         "mbgCommand": "restart_race",
         "mbgCount": 1,
         "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
+        "mbgDuration": 5,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/duck-laughing-at-you.mp3",
+        "audioName": "Duck Laughing At You"
       }
     },
     {
       "id": "act_downhill_first_map",
-      "name": "Downhill: RESET MAP 1 (500 Koin / Dragon Crown)",
+      "name": "Downhill: RESET MAP 1 (299 Koin / Corgi)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
       "whatHappens": [
+        "play_audio",
         "trigger_mbg_action"
       ],
       "rewards": {
@@ -474,16 +520,21 @@
         "mbgCommand": "first_map",
         "mbgCount": 1,
         "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
+        "mbgDuration": 5,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/ny-video-online-audio-converter.mp3",
+        "audioName": "HAha funny laugh"
       }
     },
     {
       "id": "act_downhill_restart_game",
-      "name": "Downhill: GAME RESET (1580 Koin / Shooting Stars)",
+      "name": "Downhill: GAME RESET (500 Koin / Money Gun)",
       "enabled": true,
       "duration": 5,
       "overlayScreen": "1",
       "whatHappens": [
+        "play_audio",
         "trigger_mbg_action"
       ],
       "rewards": {
@@ -499,7 +550,11 @@
         "mbgCommand": "restart_game",
         "mbgCount": 1,
         "mbgUrl": "http://127.0.0.1:6805",
-        "mbgDuration": 5
+        "mbgDuration": 5,
+        "fade": true,
+        "audioPath": "",
+        "audioUrl": "https://www.myinstants.com/media/sounds/cat-laugh-meme-1.mp3",
+        "audioName": "cat laugh meme 1"
       }
     }
   ],
@@ -514,30 +569,48 @@
       ]
     },
     {
-      "id": "ev_downhill_rose",
+      "id": "ev_downhill_sunglasses",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "5655",
+      "specificGift": "1444192",
       "triggerAll": [
-        "act_downhill_brake"
+        "act_downhill_rider"
       ]
     },
     {
       "id": "ev_downhill_gg",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "6064",
+      "specificGift": "5655",
       "triggerAll": [
         "act_downhill_turbo"
+      ]
+    },
+    {
+      "id": "ev_downhill_swap_bike",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "6064",
+      "triggerAll": [
+        "act_downhill_swap_bike"
       ]
     },
     {
       "id": "ev_downhill_fingerheart",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "5487",
+      "specificGift": "19447",
       "triggerAll": [
         "act_downhill_bottle"
+      ]
+    },
+    {
+      "id": "ev_downhill_rose",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5487",
+      "triggerAll": [
+        "act_downhill_brake"
       ]
     },
     {
@@ -550,6 +623,24 @@
       ]
     },
     {
+      "id": "ev_downhill_heavy_fall",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "15063",
+      "triggerAll": [
+        "act_downhill_heavy_fall"
+      ]
+    },
+    {
+      "id": "ev_downhill_doughnut",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "19448",
+      "triggerAll": [
+        "act_downhill_slowmo"
+      ]
+    },
+    {
       "id": "ev_downhill_perfume",
       "enabled": true,
       "what": "specific_gift",
@@ -559,37 +650,37 @@
       ]
     },
     {
-      "id": "ev_downhill_heavy_fall",
+      "id": "ev_downhill_next_map",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "59315",
+      "specificGift": "1473091",
       "triggerAll": [
-        "act_downhill_heavy_fall"
-      ]
-    },
-    {
-      "id": "ev_downhill_doughnut",
-      "enabled": true,
-      "what": "specific_gift",
-      "specificGift": "5879",
-      "triggerAll": [
-        "act_downhill_slowmo"
+        "act_downhill_next_map"
       ]
     },
     {
       "id": "ev_downhill_animal_push",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "14488",
+      "specificGift": "1473095",
       "triggerAll": [
         "act_downhill_animal_push"
+      ]
+    },
+    {
+      "id": "ev_downhill_corgi",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "1473098",
+      "triggerAll": [
+        "act_downhill_random_map"
       ]
     },
     {
       "id": "ev_downhill_random_teleport",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "127088",
+      "specificGift": "1473093",
       "triggerAll": [
         "act_downhill_random_teleport"
       ]
@@ -598,61 +689,25 @@
       "id": "ev_downhill_animal_crash",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "127090",
+      "specificGift": "5879",
       "triggerAll": [
         "act_downhill_animal_crash"
-      ]
-    },
-    {
-      "id": "ev_downhill_swap_bike",
-      "enabled": true,
-      "what": "specific_gift",
-      "specificGift": "5585",
-      "triggerAll": [
-        "act_downhill_swap_bike"
-      ]
-    },
-    {
-      "id": "ev_downhill_sunglasses",
-      "enabled": true,
-      "what": "specific_gift",
-      "specificGift": "5509",
-      "triggerAll": [
-        "act_downhill_rider"
       ]
     },
     {
       "id": "ev_downhill_prev_map",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "11177",
+      "specificGift": "5780",
       "triggerAll": [
         "act_downhill_prev_map"
-      ]
-    },
-    {
-      "id": "ev_downhill_next_map",
-      "enabled": true,
-      "what": "specific_gift",
-      "specificGift": "13166",
-      "triggerAll": [
-        "act_downhill_next_map"
-      ]
-    },
-    {
-      "id": "ev_downhill_corgi",
-      "enabled": true,
-      "what": "specific_gift",
-      "specificGift": "6267",
-      "triggerAll": [
-        "act_downhill_random_map"
       ]
     },
     {
       "id": "ev_downhill_moneygun",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "7168",
+      "specificGift": "6427",
       "triggerAll": [
         "act_downhill_autofinish"
       ]
@@ -661,7 +716,7 @@
       "id": "ev_downhill_restart_race",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "10667",
+      "specificGift": "5566",
       "triggerAll": [
         "act_downhill_restart_race"
       ]
@@ -670,7 +725,7 @@
       "id": "ev_downhill_first_map",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "13072",
+      "specificGift": "6267",
       "triggerAll": [
         "act_downhill_first_map"
       ]
@@ -679,7 +734,7 @@
       "id": "ev_downhill_restart_game",
       "enabled": true,
       "what": "specific_gift",
-      "specificGift": "13461",
+      "specificGift": "7168",
       "triggerAll": [
         "act_downhill_restart_game"
       ]

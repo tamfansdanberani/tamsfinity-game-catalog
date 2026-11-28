@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T10:08:57.000Z",
+  "updatedAt": "2026-11-28T11:35:00.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -286,7 +286,7 @@
           }
         ]
       },
-      "downloadUrl": "https://www.mediafire.com/file/3gtkozaub71wfqc/Downhill-Domination-Tamsfinity-Edition.zip/file",
+      "downloadUrl": "https://www.mediafire.com/file/4k0q1cn86cjyl7k/Downhill-Domination-Tamsfinity-Edition.zip/file",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6805",
         "urlStyle": "query_spawn",

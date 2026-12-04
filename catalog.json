@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T11:35:00.000Z",
+  "updatedAt": "2026-12-04T03:45:35.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -306,6 +306,69 @@
         "description": "Preset lengkap 20 Aksi & 20 Event Downhill Domination: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (Rusa 3D), HOLLY DEER (Rusa 3D), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Karakter Controls.",
         "descriptionEn": "Complete 20 Actions & 20 Events Downhill Domination preset: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (3D Deer), HOLLY DEER (3D Deer), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Character Controls.",
         "templateUrl": "presets/downhill.json"
+      }
+    },
+    {
+      "slug": "the-classrooms",
+      "actionGameId": "the-classrooms",
+      "presetKey": "the-classrooms",
+      "enabled": true,
+      "order": 6,
+      "name": "The Classrooms | Tamsfinity Edition",
+      "actionLabel": "The Classrooms (Sekolah Indonesia)",
+      "subtitle": "Horor Sekolah Indonesia & 6 Monster Custom",
+      "subtitleEn": "Indonesian School Horror & 6 Custom Monsters",
+      "version": "V23",
+      "badge": "Official Collab",
+      "themeColor": "#a855f7",
+      "accentGradient": "linear-gradient(135deg, #9333ea, #6b21a8)",
+      "headerBackground": "linear-gradient(135deg, rgba(24, 12, 42, 0.90) 0%, rgba(15, 23, 42, 0.80) 50%, rgba(36, 14, 52, 0.90) 100%)",
+      "iconUrl": "assets/classrooms-icon.jpg",
+      "bannerUrl": "assets/classrooms-banner.jpg",
+      "description": "Game horor The Classrooms V23 edisi Tamsfinity dengan map Story Sekolah Indonesia dan 6 monster horor custom (Poci, Kuyang, Buto Ijo, Tuyul/Grimble, Dreadfur Beast, Undead Emerald Empress) serta Custom Mode & Keybind Spawn.",
+      "descriptionEn": "The Classrooms V23 Tamsfinity Edition featuring the Indonesian School Story map, 6 custom horror monsters (Poci, Kuyang, Buto Ijo, Tuyul/Grimble, Dreadfur Beast, Undead Emerald Empress), plus Custom Mode & Keybind Spawn.",
+      "features": [
+        "Story: Sekolah Indonesia",
+        "6 Monster Horor Custom",
+        "Custom Mode & Keybind Spawn",
+        "Lisensi 1 PC & Heartbeat"
+      ],
+      "featuresEn": [
+        "Story: Indonesian School",
+        "6 Custom Horror Monsters",
+        "Custom Mode & Keybind Spawn",
+        "1-PC License & Heartbeat"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "the-classrooms",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi The Classrooms Anda. Akun ini digunakan saat login langsung di aplikasi <b>MAIN.exe</b> (1 Lisensi = 1 PC).",
+        "successInstruction": "Download & ekstrak game lalu jalankan <b>MAIN.exe</b> dan login menggunakan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "https://drive.google.com/file/d/1Dz7JEY7rwp6Iturayv2_ho5Qs5NACmin/view?usp=sharing",
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6807",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commands": [],
+      "preset": {
+        "enabled": false
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-04T03:45:35.000Z",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-06T07:17:48.378Z",
   "games": [
     {
       "slug": "mbg",
@@ -57,7 +57,9 @@
             "subEn": "Pay once, keep forever",
             "defaultPrice": 300000
           }
-        ]
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
       },
       "downloadUrl": "https://www.mediafire.com/file/ln5f21tpf7bhi1s/MBG_Tamsfinity_Game_Customer.zip/file",
       "webhook": {
@@ -211,7 +213,9 @@
             "subEn": "Full access for 30 days",
             "defaultPrice": 150000
           }
-        ]
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
       },
       "downloadUrl": "https://www.mediafire.com/file/j824rs4twlyb5aq/FeedGrowFish_Tamsfinity_Mod.zip/file",
       "webhook": {
@@ -284,7 +288,9 @@
             "subEn": "Full access for 30 days",
             "defaultPrice": 100000
           }
-        ]
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
       },
       "downloadUrl": "https://www.mediafire.com/file/4k0q1cn86cjyl7k/Downhill-Domination-Tamsfinity-Edition.zip/file",
       "webhook": {
@@ -355,7 +361,9 @@
             "subEn": "Full access for 30 days",
             "defaultPrice": 150000
           }
-        ]
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
       },
       "downloadUrl": "https://drive.google.com/file/d/1Dz7JEY7rwp6Iturayv2_ho5Qs5NACmin/view?usp=sharing",
       "webhook": {
@@ -369,6 +377,49 @@
       "commands": [],
       "preset": {
         "enabled": false
+      }
+    }
+  ],
+  "bundles": [
+    {
+      "slug": "malvin-pass",
+      "enabled": true,
+      "order": 1,
+      "name": "Malvin x Tamsfinity",
+      "nameEn": "Malvin x Tamsfinity",
+      "subtitle": "All-Access Pass · Semua Game Malvin Gaming",
+      "subtitleEn": "All-Access Pass · All Malvin Gaming Games",
+      "badge": "ALL-ACCESS PASS",
+      "themeColor": "#00d2ff",
+      "accentGradient": "linear-gradient(135deg, #00d2ff, #0070f3)",
+      "headerBackground": "linear-gradient(135deg, #0b1a30 0%, #1e1338 50%, #0d2836 100%)",
+      "iconUrl": "assets/mbg-icon.png",
+      "bannerUrl": "",
+      "description": "1 langganan bulanan untuk mengakses seluruh game interaktif kolaborasi Malvin Gaming x Tamsfinity. Cukup 1 akun (email & password) untuk login di semua game dalam daftar!",
+      "descriptionEn": "1 monthly subscription to access all Malvin Gaming x Tamsfinity interactive games. Use a single account (email & password) across all included games!",
+      "includedGames": [
+        "mbg",
+        "fng",
+        "downhill",
+        "the-classrooms"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "malvin-pass",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda. Akun ini digunakan untuk login di semua game dalam paket ini.",
+        "successInstruction": "Buka game <b>Malvin x Tamsfinity</b> yang Anda unduh, lalu login menggunakan email & password akun Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "ALL GAMES",
+            "tagEn": "ALL GAMES",
+            "sub": "Akses semua game Malvin 30 hari",
+            "subEn": "Access all Malvin games for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
       }
     }
   ]

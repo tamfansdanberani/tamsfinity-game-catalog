@@ -100,17 +100,17 @@
       "headerBackground": "linear-gradient(135deg, rgba(69, 10, 10, 0.85) 0%, rgba(28, 12, 12, 0.75) 50%, rgba(46, 8, 8, 0.85) 100%)",
       "iconUrl": "assets/rdr2-icon.jpg",
       "bannerUrl": "assets/rdr2-banner.jpg",
-      "description": "Mod interaktif RDR2 eksklusif TikTok LIVE! Penonton mengirim gift untuk spawn 25+ jenis penjahat, beruang grizzly, ragdoll kickflip, gempa bumi, dan kustomisasi darah Arthur via menu in-game F7.",
-      "descriptionEn": "Exclusive RDR2 interactive mod for TikTok LIVE! Viewers send gifts to spawn 25+ outlaws, grizzly bears, kickflip ragdolls, earthquakes, and customize Arthur stats via F7 in-game menu.",
+      "description": "Mod interaktif RDR2 eksklusif TikTok LIVE! Penonton mengirim gift untuk spawn 25+ jenis penjahat, beruang grizzly, ragdoll kickflip, gempa bumi, chaos doomsday, blackhole penyedot, dan kustomisasi darah Arthur via menu in-game F7.",
+      "descriptionEn": "Exclusive RDR2 interactive mod for TikTok LIVE! Viewers send gifts to spawn 25+ outlaws, grizzly bears, kickflip ragdolls, earthquakes, doomsday chaos, blackhole vortex, and customize Arthur stats via F7 in-game menu.",
       "features": [
         "25+ Karakter & Predator",
-        "Ragdoll & Gempa Bumi",
+        "Ragdoll, Gempa, Doomsday & Blackhole",
         "In-Game F7 Menu & HUD",
         "Full Interaktif TikTok"
       ],
       "featuresEn": [
         "25+ Characters & Predators",
-        "Ragdoll & Earthquake Chaos",
+        "Ragdoll, Earthquake, Doomsday & Blackhole",
         "In-Game F7 Menu & HUD",
         "Full TikTok Interactivity"
       ],
@@ -129,16 +129,6 @@
             "sub": "Akses penuh 30 hari",
             "subEn": "Full access for 30 days",
             "defaultPrice": 50000
-          },
-          {
-            "id": "lifetime",
-            "name": "Permanen",
-            "nameEn": "Lifetime",
-            "tag": "BEST VALUE",
-            "tagEn": "BEST VALUE",
-            "sub": "Sekali bayar selamanya",
-            "subEn": "Pay once, keep forever",
-            "defaultPrice": 300000
           }
         ]
       },

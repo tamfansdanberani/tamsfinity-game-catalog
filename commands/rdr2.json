@@ -20,6 +20,16 @@
     "color": "#fb923c"
   },
   {
+    "value": "doomsday",
+    "label": "☄️ Chaos Doomsday / Hujan Meteor & Petir (Chaos)",
+    "color": "#ef4444"
+  },
+  {
+    "value": "blackhole",
+    "label": "🕳️ Blackhole / Lubang Hitam Penyedot (Chaos)",
+    "color": "#a855f7"
+  },
+  {
     "value": "spawn_unarmed",
     "label": "⚪ 1. Caveman (Tangan Kosong)",
     "color": "#ffffff"

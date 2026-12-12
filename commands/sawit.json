@@ -1,0 +1,98 @@
+[
+  {
+    "value": "motorbike",
+    "label": "🏍️ Pemanen Motor (Tim Baik)",
+    "color": "#4ade80",
+    "group": "Tim Baik (Panen)"
+  },
+  {
+    "value": "planter",
+    "label": "🌱 Regu Penanam (Tim Baik)",
+    "color": "#22c55e",
+    "group": "Tim Baik (Panen)"
+  },
+  {
+    "value": "harvest",
+    "label": "🪓 Pemanen Dodos (Tim Baik)",
+    "color": "#86efac",
+    "group": "Tim Baik (Panen)"
+  },
+  {
+    "value": "cart",
+    "label": "🐂 Gerobak Sapi (Tim Baik)",
+    "color": "#a3e635",
+    "group": "Tim Baik (Panen)"
+  },
+  {
+    "value": "phoenix",
+    "label": "🔥 Phoenix (Tim Baik)",
+    "color": "#fbbf24",
+    "group": "Tim Baik (Panen)"
+  },
+  {
+    "value": "tornado",
+    "label": "🌪️ Puting Beliung (Tim Baik)",
+    "color": "#38bdf8",
+    "group": "Tim Baik (Panen)"
+  },
+  {
+    "value": "lightning",
+    "label": "⚡ Petir (Tim Jahat)",
+    "color": "#facc15",
+    "group": "Tim Jahat (Rusuh)"
+  },
+  {
+    "value": "fire",
+    "label": "🔥 Kebakaran (Tim Jahat)",
+    "color": "#f97316",
+    "group": "Tim Jahat (Rusuh)"
+  },
+  {
+    "value": "meteor",
+    "label": "☄️ Meteor (Tim Jahat)",
+    "color": "#ef4444",
+    "group": "Tim Jahat (Rusuh)"
+  },
+  {
+    "value": "rhino",
+    "label": "🦏 Badak (Tim Jahat)",
+    "color": "#f87171",
+    "group": "Tim Jahat (Rusuh)"
+  },
+  {
+    "value": "rocket",
+    "label": "🚀 Roket S500AA (Tim Jahat)",
+    "color": "#fb7185",
+    "group": "Tim Jahat (Rusuh)"
+  },
+  {
+    "value": "monkey",
+    "label": "🐒 Monyet (Tim Jahat)",
+    "color": "#eab308",
+    "group": "Tim Jahat (Rusuh)"
+  },
+  {
+    "value": "ufo",
+    "label": "🛸 UFO (Tim Jahat)",
+    "color": "#c084fc",
+    "group": "Tim Jahat (Rusuh)"
+  },
+  {
+    "value": "blackhole",
+    "label": "🕳️ Black Hole (Tim Jahat)",
+    "color": "#a855f7",
+    "group": "Tim Jahat (Rusuh)"
+  },
+  {
+    "value": "win",
+    "label": "🏆 WIN Langsung",
+    "color": "#facc15",
+    "group": "Kontrol Ronde"
+  },
+  {
+    "value": "reset",
+    "label": "🔄 Reset Ronde",
+    "color": "#cbd5e1",
+    "group": "Kontrol Ronde"
+  }
+]

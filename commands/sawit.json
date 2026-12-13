@@ -90,6 +90,12 @@
     "group": "Kontrol Ronde"
   },
   {
+    "value": "lose",
+    "label": "💀 LOSE Langsung (Auto Lose)",
+    "color": "#ef4444",
+    "group": "Kontrol Ronde"
+  },
+  {
     "value": "reset",
     "label": "🔄 Reset Ronde",
     "color": "#cbd5e1",

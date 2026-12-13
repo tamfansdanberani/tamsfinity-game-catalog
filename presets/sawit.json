@@ -1,7 +1,7 @@
 {
-  "_tamsfinityVersion": "1.5.5",
+  "_tamsfinityVersion": "1.5.7",
   "name": "SawitxTamsfinity",
-  "lastUpdatedAt": 1797040567682,
+  "lastUpdatedAt": 1797129360824,
   "actions": [
     {
       "id": "1796078641744",
@@ -94,7 +94,7 @@
         "mbgGame": "sawit",
         "mbgCommand": "motorbike",
         "mbgUrl": "http://127.0.0.1:6809",
-        "mbgCount": 10,
+        "mbgCount": 1,
         "mbgDuration": 30,
         "minecraftCommand": "",
         "ttsText": "",
@@ -102,7 +102,9 @@
         "ttsVoice": "",
         "ttsLanguage": "",
         "ttsSpeed": 50,
-        "ttsPitch": 50
+        "ttsPitch": 50,
+        "spinWheelCount": 1,
+        "spinWheelMode": "free"
       }
     },
     {
@@ -667,6 +669,57 @@
       }
     },
     {
+      "id": "1797150000001",
+      "name": "LOSE Langsung",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "duration": 1,
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "globalCooldown": 0,
+        "userCooldown": 0,
+        "fade": true,
+        "repeat": true,
+        "skip": false,
+        "audioPath": "",
+        "audioUrl": "",
+        "audioName": "",
+        "videoPath": "",
+        "videoName": "",
+        "picturePath": "",
+        "pictureName": "",
+        "alertText": "",
+        "keystrokeSequence": "",
+        "keystrokeCtrl": false,
+        "keystrokeAlt": false,
+        "keystrokeShift": false,
+        "keystrokeGameCompat": true,
+        "keystrokeDuration": 30,
+        "keystrokeRepeat": 1,
+        "webhookUrl": "",
+        "mbgGame": "sawit",
+        "mbgCommand": "lose",
+        "mbgUrl": "http://127.0.0.1:6809",
+        "mbgCount": 1,
+        "mbgDuration": 30,
+        "minecraftCommand": "",
+        "ttsText": "",
+        "ttsEngine": "browser",
+        "ttsVoice": "",
+        "ttsLanguage": "",
+        "ttsSpeed": 50,
+        "ttsPitch": 50
+      }
+    },
+    {
       "id": "1796569244812",
       "name": "Reset Ronde",
       "whatHappens": [
@@ -757,7 +810,7 @@
         "mbgGame": "sawit",
         "mbgCommand": "monkey",
         "mbgUrl": "http://127.0.0.1:6809",
-        "mbgCount": 10,
+        "mbgCount": 1,
         "mbgDuration": 30,
         "minecraftCommand": "",
         "ttsText": "",
@@ -765,7 +818,9 @@
         "ttsVoice": "",
         "ttsLanguage": "",
         "ttsSpeed": 50,
-        "ttsPitch": 50
+        "ttsPitch": 50,
+        "spinWheelCount": 1,
+        "spinWheelMode": "free"
       }
     },
     {
@@ -1122,12 +1177,15 @@
     "enabled": false,
     "onJoinGreeting": false,
     "greetingTemplate": "Selamat datang, {user}!",
+    "requireFanBadge": false,
+    "minGifterLevel": 0,
     "giftThankYou": false,
     "giftTemplate": "Terima kasih untuk {gift}-nya kak {user}!",
-    "minGifterLevel": 0,
-    "requireFanBadge": false,
-    "commands": [],
+    "sultanGreeting": false,
+    "sultanTemplate": "Hormat! Sultan {user} (Lv {level}) telah mendarat! 👑🚀",
+    "sultanMinLevel": 25,
     "autoTimerIntervalMs": 900000,
-    "autoTimerMessage": "Jangan lupa tap tap layar ya!"
+    "autoTimerMessage": "Jangan lupa tap tap layar ya!",
+    "commands": []
   }
 }

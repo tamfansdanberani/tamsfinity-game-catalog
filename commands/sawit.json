@@ -30,6 +30,12 @@
     "group": "Tim Baik (Panen)"
   },
   {
+    "value": "monkey",
+    "label": "🐒 Monyet (Tim Baik)",
+    "color": "#84cc16",
+    "group": "Tim Baik (Panen)"
+  },
+  {
     "value": "tornado",
     "label": "🌪️ Puting Beliung (Tim Baik)",
     "color": "#38bdf8",
@@ -63,12 +69,6 @@
     "value": "rocket",
     "label": "🚀 Roket S500AA (Tim Jahat)",
     "color": "#fb7185",
-    "group": "Tim Jahat (Rusuh)"
-  },
-  {
-    "value": "monkey",
-    "label": "🐒 Monyet (Tim Jahat)",
-    "color": "#eab308",
     "group": "Tim Jahat (Rusuh)"
   },
   {

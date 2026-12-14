@@ -1,11 +1,11 @@
 {
   "_tamsfinityVersion": "1.5.7",
   "name": "SawitxTamsfinity",
-  "lastUpdatedAt": 1797129360824,
+  "lastUpdatedAt": 1797232329000,
   "actions": [
     {
       "id": "1796078641744",
-      "name": "Roket Rudal",
+      "name": "Roket Rudal (Tim Jahat)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -56,7 +56,7 @@
     },
     {
       "id": "1796078737168",
-      "name": "Pemanen Motor",
+      "name": "Pemanen Motor (Tim Baik)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -109,7 +109,7 @@
     },
     {
       "id": "1796078797645",
-      "name": "Gerobak Sapi",
+      "name": "Gerobak Sapi (Tim Baik)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -160,7 +160,7 @@
     },
     {
       "id": "1796078847106",
-      "name": "Regu Penanam",
+      "name": "Regu Penanam (Tim Baik)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -211,7 +211,7 @@
     },
     {
       "id": "1796078882213",
-      "name": "Puting Beliung",
+      "name": "Puting Beliung (Tim Baik)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -262,7 +262,7 @@
     },
     {
       "id": "1796078925078",
-      "name": "Kebakaran hutan",
+      "name": "Kebakaran Hutan (Tim Jahat)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -313,7 +313,7 @@
     },
     {
       "id": "1796078952791",
-      "name": "UFO",
+      "name": "UFO (Tim Jahat)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -364,7 +364,7 @@
     },
     {
       "id": "1796078972538",
-      "name": "Meteor",
+      "name": "Meteor (Tim Jahat)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -415,7 +415,7 @@
     },
     {
       "id": "1796079004187",
-      "name": "Phoenix",
+      "name": "Phoenix (Tim Baik)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -466,7 +466,7 @@
     },
     {
       "id": "1796079030773",
-      "name": "Badak",
+      "name": "Badak (Tim Jahat)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -517,7 +517,7 @@
     },
     {
       "id": "1796079057504",
-      "name": "Petir",
+      "name": "Petir (Tim Jahat)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -568,7 +568,7 @@
     },
     {
       "id": "1796079057901",
-      "name": "Pemanen Dodos",
+      "name": "Pemanen Dodos (Tim Baik)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -772,7 +772,7 @@
     },
     {
       "id": "1796605319325",
-      "name": "Monyet",
+      "name": "Monyet (Tim Baik)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -825,7 +825,7 @@
     },
     {
       "id": "1796605366677",
-      "name": "Blackhole",
+      "name": "Black Hole (Tim Jahat)",
       "whatHappens": [
         "trigger_mbg_action"
       ],

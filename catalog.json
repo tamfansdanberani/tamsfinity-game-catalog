@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-06T07:17:48.378Z",
+  "updatedAt": "2026-12-16T06:30:00.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -379,23 +379,23 @@
       "actionLabel": "Sawit Simulator (Malvin Gaming)",
       "subtitle": "Simulasi Kebun Sawit Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Palm Oil Plantation Simulator for TikTok LIVE",
-      "version": "v3",
+      "version": "v4",
       "badge": "Official Collab",
       "themeColor": "#22c55e",
       "accentGradient": "linear-gradient(135deg, #22c55e, #15803d)",
       "headerBackground": "linear-gradient(135deg, rgba(14, 41, 24, 0.90) 0%, rgba(15, 23, 42, 0.85) 50%, rgba(20, 62, 34, 0.90) 100%)",
       "iconUrl": "assets/sawit-icon.png",
       "bannerUrl": "assets/sawit-banner.jpg",
-      "description": "Game simulasi kebun sawit interaktif untuk TikTok LIVE! Penonton mengirim gift untuk memanggil Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, hingga serangan Badak, Meteor, Roket S500AA, UFO, dan Black Hole.",
-      "descriptionEn": "Interactive palm oil plantation simulator for TikTok LIVE! Viewers send gifts to summon Motorbike Crews, Planters, Ox Carts, Phoenix, or unleash Rhinos, Meteors, S500AA Rockets, UFOs, and Black Holes.",
+      "description": "Game simulasi kebun sawit interaktif untuk TikTok LIVE! Penonton mengirim gift untuk memanggil Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, Traktor Bahlil, Gergaji Mesin, hingga serangan Badak, Meteor, Roket S500AA, UFO, Black Hole, dan Laser Satelit.",
+      "descriptionEn": "Interactive palm oil plantation simulator for TikTok LIVE! Viewers send gifts to summon Motorbike Crews, Planters, Ox Carts, Phoenix, Tractor, Chainsaw, or unleash Rhinos, Meteors, S500AA Rockets, UFOs, Black Holes, and Satellite Laser.",
       "features": [
-        "17 Aksi Interaktif TikTok LIVE",
+        "20 Aksi Interaktif TikTok LIVE",
         "Avatar & Nama Gifter In-Game",
         "Login Lisensi Malvin x Tamsfinity [F11]",
         "Koneksi Langsung ke Tamsfinity Browser"
       ],
       "featuresEn": [
-        "17 Interactive TikTok LIVE Actions",
+        "20 Interactive TikTok LIVE Actions",
         "In-Game Gifter Avatars & Names",
         "Malvin x Tamsfinity License Login [F11]",
         "Direct Tamsfinity Browser Integration"
@@ -434,11 +434,11 @@
         "enabled": true,
         "profileName": "SawitxTamsfinity",
         "title": "Sawit Simulator · Tamsfinity Edition",
-        "badge": "17 Actions · 13 Events",
+        "badge": "20 Actions · 13 Events",
         "icon": "park",
         "accentColor": "#22c55e",
-        "description": "Preset resmi Sawit Simulator (Malvin Gaming): Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, Badak, Meteor, Roket S500AA, UFO, dan Black Hole.",
-        "descriptionEn": "Official Sawit Simulator (Malvin Gaming) preset: Motorbike Crew, Planters, Ox Cart, Phoenix, Rhino, Meteor, S500AA Rocket, UFO, and Black Hole.",
+        "description": "Preset resmi Sawit Simulator (Malvin Gaming): Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, Traktor Bahlil, Gergaji Mesin, Badak, Meteor, Roket S500AA, UFO, Black Hole, dan Laser Satelit.",
+        "descriptionEn": "Official Sawit Simulator (Malvin Gaming) preset: Motorbike Crew, Planters, Ox Cart, Phoenix, Tractor, Chainsaw, Rhino, Meteor, S500AA Rocket, UFO, Black Hole, and Satellite Laser.",
         "templateUrl": "presets/sawit.json"
       }
     }

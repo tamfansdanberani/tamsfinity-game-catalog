@@ -42,6 +42,18 @@
     "group": "Tim Baik (Panen)"
   },
   {
+    "value": "tractor",
+    "label": "🚜 Traktor Bahlil (Tim Baik)",
+    "color": "#16a34a",
+    "group": "Tim Baik (Panen)"
+  },
+  {
+    "value": "chainsaw",
+    "label": "🪚 Gergaji Mesin (Tim Baik)",
+    "color": "#10b981",
+    "group": "Tim Baik (Panen)"
+  },
+  {
     "value": "lightning",
     "label": "⚡ Petir (Tim Jahat)",
     "color": "#facc15",
@@ -81,6 +93,12 @@
     "value": "blackhole",
     "label": "🕳️ Black Hole (Tim Jahat)",
     "color": "#a855f7",
+    "group": "Tim Jahat (Rusuh)"
+  },
+  {
+    "value": "laser_satelit",
+    "label": "🛰️ Laser Satelit (Tim Jahat)",
+    "color": "#ec4899",
     "group": "Tim Jahat (Rusuh)"
   },
   {

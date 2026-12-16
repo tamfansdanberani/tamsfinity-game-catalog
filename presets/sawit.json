@@ -1,7 +1,7 @@
 {
   "_tamsfinityVersion": "1.5.7",
   "name": "SawitxTamsfinity",
-  "lastUpdatedAt": 1797400000000,
+  "lastUpdatedAt": 1797406200000,
   "actions": [
     {
       "id": "1796078641744",
@@ -1143,10 +1143,11 @@
     {
       "id": "1796080040071",
       "what": "specific_gift",
-      "triggerAll": [
-        "1796078737168"
+      "triggerAll": [],
+      "triggerRandom": [
+        "1796078737168",
+        "1797400000001"
       ],
-      "triggerRandom": [],
       "minLikes": 1000,
       "minCoins": 10,
       "specificGift": "5879",
@@ -1304,6 +1305,50 @@
       "minLikes": 1000,
       "minCoins": 10,
       "specificGift": "7168",
+      "specificEmote": "",
+      "specificComment": "",
+      "minSaweria": 10000,
+      "minSociabuzz": 10000,
+      "minTako": 10000,
+      "topGifterMaxRank": 10,
+      "topGifterPeriod": "all",
+      "specificUsernames": "",
+      "specificUserCooldownSec": 60,
+      "targetUserEnabled": false,
+      "targetUsernames": ""
+    },
+    {
+      "id": "1797406000001",
+      "what": "specific_gift",
+      "triggerAll": [
+        "1797400000003"
+      ],
+      "triggerRandom": [],
+      "minLikes": 1000,
+      "minCoins": 10,
+      "specificGift": "5566",
+      "specificEmote": "",
+      "specificComment": "",
+      "minSaweria": 10000,
+      "minSociabuzz": 10000,
+      "minTako": 10000,
+      "topGifterMaxRank": 10,
+      "topGifterPeriod": "all",
+      "specificUsernames": "",
+      "specificUserCooldownSec": 60,
+      "targetUserEnabled": false,
+      "targetUsernames": ""
+    },
+    {
+      "id": "1797406000002",
+      "what": "specific_gift",
+      "triggerAll": [
+        "1797400000002"
+      ],
+      "triggerRandom": [],
+      "minLikes": 1000,
+      "minCoins": 10,
+      "specificGift": "9947",
       "specificEmote": "",
       "specificComment": "",
       "minSaweria": 10000,

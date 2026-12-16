@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T06:30:00.000Z",
+  "updatedAt": "2026-12-16T07:30:00.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -434,7 +434,7 @@
         "enabled": true,
         "profileName": "SawitxTamsfinity",
         "title": "Sawit Simulator · Tamsfinity Edition",
-        "badge": "20 Actions · 13 Events",
+        "badge": "20 Actions · 15 Events",
         "icon": "park",
         "accentColor": "#22c55e",
         "description": "Preset resmi Sawit Simulator (Malvin Gaming): Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, Traktor Bahlil, Gergaji Mesin, Badak, Meteor, Roket S500AA, UFO, Black Hole, dan Laser Satelit.",

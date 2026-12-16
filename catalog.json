@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T07:30:00.000Z",
+  "updatedAt": "2026-12-16T15:00:00.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -8,11 +8,11 @@
       "presetKey": "mbg",
       "enabled": true,
       "order": 1,
-      "name": "MBG x Tamsfinity",
+      "name": "MBG v2 x Tamsfinity",
       "actionLabel": "MBG (Malvin Gaming)",
       "subtitle": "Game Balap & Dorong Mobil Interaktif",
       "subtitleEn": "Interactive Car Racing & Pushing Game",
-      "version": "v2.88.9",
+      "version": "v2.0",
       "badge": "Official Collab",
       "themeColor": "#00d2ff",
       "accentGradient": "linear-gradient(135deg, #00d2ff, #0070f3)",
@@ -22,12 +22,12 @@
       "description": "Game interaktif balapan paling populer di TikTok LIVE! Penonton mengirim gift untuk menerbangkan roket, ambulans, goku, luffy, dan mendorong mobil player sampai garis finish.",
       "descriptionEn": "The most popular interactive racing game on TikTok LIVE! Viewers send gifts to launch rockets, ambulances, Goku, Luffy, and push players toward the finish line.",
       "features": [
-        "26 Variasi Gift Live",
+        "34 Variasi Gift Live",
         "5 Peta & Boss Khusus",
         "Webhook Auto-Sync"
       ],
       "featuresEn": [
-        "26 Live Gift Variations",
+        "34 Live Gift Variations",
         "5 Special Maps & Bosses",
         "Webhook Auto-Sync"
       ],
@@ -74,12 +74,12 @@
       "preset": {
         "enabled": true,
         "profileName": "MBGxTamsfinity",
-        "title": "MBG · Tamsfinity Edition",
-        "badge": "18 Actions & 25 Events",
+        "title": "MBG v2 · Tamsfinity Edition",
+        "badge": "37 Actions & 39 Events",
         "icon": "sports_esports",
         "accentColor": "#00d2ff",
-        "description": "Preset resmi game Malvin Gaming (MBG): Ambulans, Roket, Truk Pertamina, Helikopter, Bus Tayo, hingga gift sultan dan saweria.",
-        "descriptionEn": "Official Malvin Gaming (MBG) preset: Ambulance, Rocket, Pertamina Truck, Helicopter, Bus, plus sultan gifts and Saweria.",
+        "description": "Preset resmi terbaru MBG: 37 aksi lengkap termasuk Godzilla, Kong, Gojo, Naruto, Garuda Emas, Banteng, Pukulan Vertikal, Tendangan Swallow, hingga semua truk & boss.",
+        "descriptionEn": "Latest official MBG preset: 37 full actions including Godzilla, Kong, Gojo, Naruto, Garuda Emas, Banteng, Vertical Punch, Swallow Kick, plus all trucks & bosses.",
         "templateUrl": "presets/mbg.json"
       }
     },

@@ -104,6 +104,38 @@
     "label": "Gatotkaca"
   },
   {
+    "value": "spawn_godzilla",
+    "label": "Godzilla"
+  },
+  {
+    "value": "spawn_kong",
+    "label": "Kong"
+  },
+  {
+    "value": "spawn_gojo",
+    "label": "Gojo"
+  },
+  {
+    "value": "spawn_naruto",
+    "label": "Naruto"
+  },
+  {
+    "value": "spawn_garuda",
+    "label": "Garuda Emas"
+  },
+  {
+    "value": "spawn_banteng",
+    "label": "Banteng"
+  },
+  {
+    "value": "spawn_verticalpunch",
+    "label": "Pukulan Vertikal"
+  },
+  {
+    "value": "spawn_swallowkick",
+    "label": "Tendangan Swallow"
+  },
+  {
     "value": "spin",
     "label": "Spin Roda"
   },

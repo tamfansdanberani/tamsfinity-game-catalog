@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T15:00:00.000Z",
+  "updatedAt": "2026-12-17T11:40:00.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -379,7 +379,7 @@
       "actionLabel": "Sawit Simulator (Malvin Gaming)",
       "subtitle": "Simulasi Kebun Sawit Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Palm Oil Plantation Simulator for TikTok LIVE",
-      "version": "v4",
+      "version": "v4.1",
       "badge": "Official Collab",
       "themeColor": "#22c55e",
       "accentGradient": "linear-gradient(135deg, #22c55e, #15803d)",

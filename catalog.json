@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T05:41:15.508Z",
+  "updatedAt": "2026-12-18T06:46:02.020Z",
   "games": [
     {
       "slug": "mbg",
@@ -508,7 +508,7 @@
         "enabled": true,
         "profileName": "GTAVxTamsfinity",
         "title": "GTA V · Tamsfinity Edition",
-        "badge": "76 Actions · 13 Events",
+        "badge": "39 Actions · 46 Events",
         "icon": "directions_car",
         "accentColor": "#f59e0b",
         "description": "Preset resmi GTA V Exclusive: Sapi, Badut, Salto, Ranger, Bodyguard, Anti-Gravitasi, Griefer Jesus, Kandang, Tornado, Meteor, Airstrike, Black Hole, dan Pyro Barbar.",

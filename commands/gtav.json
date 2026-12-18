@@ -87,115 +87,55 @@
     "value": "spawn_vehicle",
     "label": "🚗 Buat Kendaraan (Custom)",
     "color": "#38bdf8",
-    "group": "Kendaraan & KOTH"
+    "group": "Kendaraan"
   },
   {
     "value": "spawn_random_motorcycle",
     "label": "🏍️ Motor Acak",
     "color": "#60a5fa",
-    "group": "Kendaraan & KOTH"
+    "group": "Kendaraan"
   },
   {
     "value": "replacemotor",
     "label": "🛵 Ganti Motor",
     "color": "#22d3ee",
-    "group": "Kendaraan & KOTH"
+    "group": "Kendaraan"
   },
   {
     "value": "spawn_bus",
     "label": "🚌 Spawn Bus",
     "color": "#facc15",
-    "group": "Kendaraan & KOTH"
+    "group": "Kendaraan"
   },
   {
     "value": "spawn_airbus",
     "label": "✈️ Spawn Airbus",
     "color": "#818cf8",
-    "group": "Kendaraan & KOTH"
+    "group": "Kendaraan"
   },
   {
     "value": "spawn_luxor",
     "label": "🛩️ Pesawat Luxor",
     "color": "#fbbf24",
-    "group": "Kendaraan & KOTH"
+    "group": "Kendaraan"
   },
   {
     "value": "spawn_freight",
     "label": "🚂 Kereta Barang",
     "color": "#fb923c",
-    "group": "Kendaraan & KOTH"
+    "group": "Kendaraan"
   },
   {
     "value": "spawn_heli",
     "label": "🚁 Helikopter Valkyrie",
     "color": "#f87171",
-    "group": "Kendaraan & KOTH"
+    "group": "Kendaraan"
   },
   {
     "value": "spawn_tank",
     "label": "🛡️ Tank Black Ops",
     "color": "#dc2626",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_bus",
-    "label": "🚌 KOTH Bus",
-    "color": "#facc15",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_faggio",
-    "label": "🛵 KOTH Faggio",
-    "color": "#4ade80",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_titan",
-    "label": "✈️ KOTH Titan",
-    "color": "#38bdf8",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_tug",
-    "label": "🚢 KOTH Tug",
-    "color": "#60a5fa",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_tank",
-    "label": "🛡️ KOTH Tank",
-    "color": "#ef4444",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_forklift",
-    "label": "🏗️ KOTH Forklift",
-    "color": "#fbbf24",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_buzzard",
-    "label": "🚁 KOTH Buzzard",
-    "color": "#f97316",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_bulldozer",
-    "label": "🚜 KOTH Bulldozer",
-    "color": "#f59e0b",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_dump",
-    "label": "🚛 KOTH Dump",
-    "color": "#eab308",
-    "group": "Kendaraan & KOTH"
-  },
-  {
-    "value": "spawn_koth_seashark",
-    "label": "🚤 KOTH Seashark",
-    "color": "#22d3ee",
-    "group": "Kendaraan & KOTH"
+    "group": "Kendaraan"
   },
   {
     "value": "tornado",

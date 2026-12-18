@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T06:46:02.020Z",
+  "updatedAt": "2026-12-18T07:26:45.945Z",
   "games": [
     {
       "slug": "mbg",
@@ -459,16 +459,16 @@
       "headerBackground": "linear-gradient(135deg, rgba(45, 28, 8, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(56, 34, 10, 0.90) 100%)",
       "iconUrl": "assets/gtav-icon.png",
       "bannerUrl": "",
-      "description": "Mod interaktif GTA V Story Mode eksklusif Tamsfinity! Penonton TikTok LIVE dapat mengirim gift untuk memicu 75+ aksi chaos seperti Badut, Ranger, Bodyguard, Griefer Jesus, Tornado, Meteor, Airstrike, Black Hole, hingga kendaraan KOTH dengan avatar & nama gifter.",
-      "descriptionEn": "Exclusive GTA V Story Mode interactive mod for TikTok LIVE! Viewers send gifts to trigger 75+ chaos actions including Clowns, Rangers, Bodyguards, Griefer Jesus, Tornado, Meteor, Airstrike, Black Hole, and KOTH vehicles with viewer avatars.",
+      "description": "Mod interaktif GTA V Story Mode eksklusif Tamsfinity! Penonton TikTok LIVE dapat mengirim gift untuk memicu 66 aksi chaos seperti Badut, Ranger, Bodyguard, Griefer Jesus, Tornado, Meteor, Airstrike, hingga Black Hole dengan avatar & nama gifter.",
+      "descriptionEn": "Exclusive GTA V Story Mode interactive mod for TikTok LIVE! Viewers send gifts to trigger 66 chaos actions including Clowns, Rangers, Bodyguards, Griefer Jesus, Tornado, Meteor, Airstrike, and Black Hole with viewer avatars.",
       "features": [
-        "75+ Aksi Chaos & KOTH",
+        "66 Aksi Chaos & Prank",
         "Avatar & Nama Gifter In-Game",
         "Login Lisensi In-Game [F11]",
         "Webhook HMAC-SHA256 Eksklusif"
       ],
       "featuresEn": [
-        "75+ Chaos & KOTH Actions",
+        "66 Chaos & Prank Actions",
         "In-Game Gifter Avatars & Names",
         "In-Game License Login [F11]",
         "Exclusive HMAC-SHA256 Webhook"

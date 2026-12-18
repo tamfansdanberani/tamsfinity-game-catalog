@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T11:40:00.000Z",
+  "updatedAt": "2026-12-18T05:41:15.508Z",
   "games": [
     {
       "slug": "mbg",
@@ -441,6 +441,80 @@
         "descriptionEn": "Official Sawit Simulator (Malvin Gaming) preset: Motorbike Crew, Planters, Ox Cart, Phoenix, Tractor, Chainsaw, Rhino, Meteor, S500AA Rocket, UFO, Black Hole, and Satellite Laser.",
         "templateUrl": "presets/sawit.json"
       }
+    },
+    {
+      "slug": "gtav",
+      "actionGameId": "gtav",
+      "presetKey": "gtav",
+      "enabled": true,
+      "order": 8,
+      "name": "GTA V x Tamsfinity",
+      "actionLabel": "GTA V Interactive (Malvin Gaming)",
+      "subtitle": "Grand Theft Auto V Interactive Live Mod · Coming Soon",
+      "subtitleEn": "Grand Theft Auto V Interactive Live Mod · Coming Soon",
+      "version": "Coming Soon",
+      "badge": "Official Collab",
+      "themeColor": "#f59e0b",
+      "accentGradient": "linear-gradient(135deg, #f59e0b, #d97706)",
+      "headerBackground": "linear-gradient(135deg, rgba(45, 28, 8, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(56, 34, 10, 0.90) 100%)",
+      "iconUrl": "assets/gtav-icon.png",
+      "bannerUrl": "",
+      "description": "Mod interaktif GTA V Story Mode eksklusif Tamsfinity! Penonton TikTok LIVE dapat mengirim gift untuk memicu 75+ aksi chaos seperti Badut, Ranger, Bodyguard, Griefer Jesus, Tornado, Meteor, Airstrike, Black Hole, hingga kendaraan KOTH dengan avatar & nama gifter.",
+      "descriptionEn": "Exclusive GTA V Story Mode interactive mod for TikTok LIVE! Viewers send gifts to trigger 75+ chaos actions including Clowns, Rangers, Bodyguards, Griefer Jesus, Tornado, Meteor, Airstrike, Black Hole, and KOTH vehicles with viewer avatars.",
+      "features": [
+        "75+ Aksi Chaos & KOTH",
+        "Avatar & Nama Gifter In-Game",
+        "Login Lisensi In-Game [F11]",
+        "Webhook HMAC-SHA256 Eksklusif"
+      ],
+      "featuresEn": [
+        "75+ Chaos & KOTH Actions",
+        "In-Game Gifter Avatars & Names",
+        "In-Game License Login [F11]",
+        "Exclusive HMAC-SHA256 Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "gtav",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login melalui <b>GTAVWebhook-Control.exe</b> atau menekan <b>F11</b> di dalam GTA V.",
+        "successInstruction": "Buka <b>GTA V Story Mode</b> lalu tekan <b>F11</b> atau login lewat <b>GTAVWebhook-Control.exe</b> dengan akun <b>Malvin x Tamsfinity</b> Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "",
+      "downloadComingSoon": true,
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6721",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn_ranger",
+        "avatarProxyFormat": "png",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/gtav.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "GTAVxTamsfinity",
+        "title": "GTA V · Tamsfinity Edition",
+        "badge": "76 Actions · 13 Events",
+        "icon": "directions_car",
+        "accentColor": "#f59e0b",
+        "description": "Preset resmi GTA V Exclusive: Sapi, Badut, Salto, Ranger, Bodyguard, Anti-Gravitasi, Griefer Jesus, Kandang, Tornado, Meteor, Airstrike, Black Hole, dan Pyro Barbar.",
+        "descriptionEn": "Official GTA V Exclusive preset: Cow, Clown, Salto, Ranger, Bodyguard, Launch Vehicles, Griefer Jesus, Cage, Tornado, Meteor, Airstrike, Black Hole, and Pyro Barbar.",
+        "templateUrl": "presets/gtav.json"
+      }
     }
   ],
   "bundles": [
@@ -465,7 +539,8 @@
         "fng",
         "downhill",
         "the-classrooms",
-        "sawit"
+        "sawit",
+        "gtav"
       ],
       "license": {
         "mode": "gamedev",

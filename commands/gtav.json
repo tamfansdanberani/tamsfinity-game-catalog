@@ -1,0 +1,458 @@
+[
+  {
+    "value": "spawn_cow",
+    "label": "🐄 Spawn Sapi",
+    "color": "#86efac",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_ranger",
+    "label": "🤠 Spawn Ranger",
+    "color": "#facc15",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_clown",
+    "label": "🤡 Spawn Badut",
+    "color": "#fb7185",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_clown_attackers",
+    "label": "🤡🔪 Badut Penyerang",
+    "color": "#f43f5e",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_bodyguard",
+    "label": "🕶️ Spawn Bodyguard",
+    "color": "#38bdf8",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_juggernaut",
+    "label": "🛡️ Spawn Juggernaut",
+    "color": "#f97316",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_alien",
+    "label": "👽 Spawn Alien",
+    "color": "#a855f7",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_companion_chimp",
+    "label": "🐒 Simpanse Pendamping",
+    "color": "#4ade80",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_angry_chimp",
+    "label": "🦍 Simpanse Marah",
+    "color": "#ef4444",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_grieferjesus2",
+    "label": "✝️ Griefer Jesus",
+    "color": "#dc2626",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_attackers",
+    "label": "🔫 Penyerang",
+    "color": "#f87171",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_attackers_and_shoot",
+    "label": "💥 Penyerang Langsung Menembak",
+    "color": "#ef4444",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "attackers_start_shooting",
+    "label": "🎯 Penyerang Mulai Menembak",
+    "color": "#fb923c",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "remove_attackers",
+    "label": "🧹 Hapus Penyerang",
+    "color": "#94a3b8",
+    "group": "Musuh & NPC"
+  },
+  {
+    "value": "spawn_vehicle",
+    "label": "🚗 Buat Kendaraan (Custom)",
+    "color": "#38bdf8",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_random_motorcycle",
+    "label": "🏍️ Motor Acak",
+    "color": "#60a5fa",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "replacemotor",
+    "label": "🛵 Ganti Motor",
+    "color": "#22d3ee",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_bus",
+    "label": "🚌 Spawn Bus",
+    "color": "#facc15",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_airbus",
+    "label": "✈️ Spawn Airbus",
+    "color": "#818cf8",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_luxor",
+    "label": "🛩️ Pesawat Luxor",
+    "color": "#fbbf24",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_freight",
+    "label": "🚂 Kereta Barang",
+    "color": "#fb923c",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_heli",
+    "label": "🚁 Helikopter Valkyrie",
+    "color": "#f87171",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_tank",
+    "label": "🛡️ Tank Black Ops",
+    "color": "#dc2626",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_bus",
+    "label": "🚌 KOTH Bus",
+    "color": "#facc15",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_faggio",
+    "label": "🛵 KOTH Faggio",
+    "color": "#4ade80",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_titan",
+    "label": "✈️ KOTH Titan",
+    "color": "#38bdf8",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_tug",
+    "label": "🚢 KOTH Tug",
+    "color": "#60a5fa",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_tank",
+    "label": "🛡️ KOTH Tank",
+    "color": "#ef4444",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_forklift",
+    "label": "🏗️ KOTH Forklift",
+    "color": "#fbbf24",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_buzzard",
+    "label": "🚁 KOTH Buzzard",
+    "color": "#f97316",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_bulldozer",
+    "label": "🚜 KOTH Bulldozer",
+    "color": "#f59e0b",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_dump",
+    "label": "🚛 KOTH Dump",
+    "color": "#eab308",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "spawn_koth_seashark",
+    "label": "🚤 KOTH Seashark",
+    "color": "#22d3ee",
+    "group": "Kendaraan & KOTH"
+  },
+  {
+    "value": "tornado",
+    "label": "🌪️ Tornado",
+    "color": "#38bdf8",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "meteor",
+    "label": "☄️ Meteor",
+    "color": "#ef4444",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "airstrike",
+    "label": "💣 Serangan Udara (Airstrike)",
+    "color": "#dc2626",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "blackhole",
+    "label": "🕳️ Black Hole",
+    "color": "#a855f7",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "spawn_rocket",
+    "label": "🚀 Roket",
+    "color": "#fb7185",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "pyro_barbar",
+    "label": "🔥 Pyro Barbar",
+    "color": "#f97316",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "marquis_barbar",
+    "label": "⛵ Marquis Barbar",
+    "color": "#38bdf8",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "magnet",
+    "label": "🧲 Magnet",
+    "color": "#c084fc",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "spawn_pan_magnet",
+    "label": "🍳 Panci Magnet",
+    "color": "#fbbf24",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "spawn_orange",
+    "label": "🍊 Bola Jeruk Raksasa",
+    "color": "#fb923c",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "spawn_vending",
+    "label": "🥤 Mesin Penjual Otomatis",
+    "color": "#60a5fa",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "launch_up",
+    "label": "🚀 Anti-Gravitasi Kendaraan",
+    "color": "#a855f7",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "launch_all_vehicles",
+    "label": "🛸 Anti-Gravitasi Kendaraan (Alias)",
+    "color": "#a855f7",
+    "group": "Chaos & Bencana"
+  },
+  {
+    "value": "cage",
+    "label": "🔒 Jebakan Kandang",
+    "color": "#f59e0b",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "prison",
+    "label": "⛓️ Prison Survival",
+    "color": "#f97316",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "milbes",
+    "label": "🪖 Teleport Milbes",
+    "color": "#ef4444",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "pulau",
+    "label": "🏝️ Teleport ke Pulau",
+    "color": "#34d399",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "gunung",
+    "label": "⛰️ Teleport ke Gunung",
+    "color": "#4ade80",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "telerandom",
+    "label": "🎲 Teleport Acak",
+    "color": "#38bdf8",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "telewin",
+    "label": "🏆 Teleport Kemenangan",
+    "color": "#facc15",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "salto",
+    "label": "🤸 Salto",
+    "color": "#f472b6",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "putar",
+    "label": "🌀 Putar & Terbang",
+    "color": "#c084fc",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "uturn",
+    "label": "↩️ Putar Balik",
+    "color": "#fbbf24",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "skydive",
+    "label": "🪂 Terjun Bebas (Skydive)",
+    "color": "#38bdf8",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "disable_umbrella",
+    "label": "🚫 Blokir Parasut",
+    "color": "#f87171",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "leave_car",
+    "label": "🚪 Paksa Keluar Kendaraan",
+    "color": "#fb923c",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "delete_vehicle",
+    "label": "🗑️ Hapus Kendaraan Saat Ini",
+    "color": "#94a3b8",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "explode_vehicle",
+    "label": "💥 Ledakkan Kendaraan",
+    "color": "#dc2626",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "suicide",
+    "label": "💀 Bunuh Diri",
+    "color": "#ef4444",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "kill",
+    "label": "☠️ Matikan Pemain",
+    "color": "#dc2626",
+    "group": "Teleport & Prank"
+  },
+  {
+    "value": "police",
+    "label": "🚨 Polisi Bintang Lima",
+    "color": "#60a5fa",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "max_wanted",
+    "label": "⭐ Level Buronan Maksimum",
+    "color": "#facc15",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "increase_wanted",
+    "label": "⬆️ Naikkan Level Buronan",
+    "color": "#fb923c",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "decrease_wanted",
+    "label": "⬇️ Turunkan Level Buronan",
+    "color": "#4ade80",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "increase_health",
+    "label": "❤️ Tambah Nyawa",
+    "color": "#22c55e",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "repair_current_vehicle",
+    "label": "🔧 Perbaiki Kendaraan",
+    "color": "#34d399",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "remove_spawned_vehicles",
+    "label": "🧹 Hapus Kendaraan Spawn",
+    "color": "#94a3b8",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "give_weapon",
+    "label": "🔫 Beri Senjata",
+    "color": "#facc15",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "set_max_weapon_ammo",
+    "label": "🔋 Atur Amunisi",
+    "color": "#38bdf8",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "add_money",
+    "label": "💵 Tambah Uang",
+    "color": "#4ade80",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "set_money",
+    "label": "💰 Atur Uang",
+    "color": "#22c55e",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "set_time",
+    "label": "🕒 Atur Jam",
+    "color": "#cbd5e1",
+    "group": "Player & Utility"
+  },
+  {
+    "value": "set_weather",
+    "label": "🌦️ Atur Cuaca",
+    "color": "#60a5fa",
+    "group": "Player & Utility"
+  }
+]

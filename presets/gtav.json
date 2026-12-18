@@ -1,0 +1,257 @@
+{
+  "_tamsfinityVersion": "1.5.7",
+  "name": "GTAVxTamsfinity",
+  "lastUpdatedAt": 1797406200000,
+  "actions": [
+    {
+      "id": "act_gtav_taptap",
+      "name": "GTA V: Spawn Sapi (100 Likes / Tap-Tap)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "spawn_cow",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 30
+      }
+    },
+    {
+      "id": "act_gtav_clown",
+      "name": "GTA V: Spawn Badut (1 Koin / Mawar)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "spawn_clown",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 30
+      }
+    },
+    {
+      "id": "act_gtav_salto",
+      "name": "GTA V: Salto (5 Koin / Finger Heart)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "salto",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 4
+      }
+    },
+    {
+      "id": "act_gtav_ranger",
+      "name": "GTA V: Spawn Ranger (10 Koin / Rosa)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "spawn_ranger",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 30
+      }
+    },
+    {
+      "id": "act_gtav_bodyguard",
+      "name": "GTA V: Spawn Bodyguard (30 Koin / Doughnut)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "spawn_bodyguard",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 30
+      }
+    },
+    {
+      "id": "act_gtav_launch",
+      "name": "GTA V: Anti-Gravitasi Kendaraan (99 Koin / Paper Crane)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "launch_up",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 10
+      }
+    },
+    {
+      "id": "act_gtav_griefer",
+      "name": "GTA V: Griefer Jesus (100 Koin / Confetti)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "spawn_grieferjesus2",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 30
+      }
+    },
+    {
+      "id": "act_gtav_cage",
+      "name": "GTA V: Jebakan Kandang (199 Koin / Sunglasses)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "cage",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 20
+      }
+    },
+    {
+      "id": "act_gtav_tornado",
+      "name": "GTA V: Tornado (299 Koin / Corgi)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "tornado",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 60
+      }
+    },
+    {
+      "id": "act_gtav_meteor",
+      "name": "GTA V: Meteor (500 Koin / Money Gun)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "meteor",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 60
+      }
+    },
+    {
+      "id": "act_gtav_airstrike",
+      "name": "GTA V: Serangan Udara (699 Koin / Swan)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "airstrike",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 60
+      }
+    },
+    {
+      "id": "act_gtav_blackhole",
+      "name": "GTA V: Black Hole (1000 Koin / Galaxy)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "blackhole",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 120
+      }
+    },
+    {
+      "id": "act_gtav_pyro",
+      "name": "GTA V: Pyro Barbar (Gift Sultan)",
+      "whatHappens": ["trigger_mbg_action"],
+      "duration": 1,
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "repeat": true,
+        "mbgGame": "gtav",
+        "mbgCommand": "pyro_barbar",
+        "mbgUrl": "http://127.0.0.1:6721",
+        "mbgCount": 1,
+        "mbgDuration": 60
+      }
+    }
+  ],
+  "events": [
+    { "id": "ev_gtav_taptap", "enabled": true, "what": "likes", "minLikes": 100, "triggerAll": ["act_gtav_taptap"] },
+    { "id": "ev_gtav_rose", "enabled": true, "what": "specific_gift", "specificGift": "5655", "triggerAll": ["act_gtav_clown"] },
+    { "id": "ev_gtav_fingerheart", "enabled": true, "what": "specific_gift", "specificGift": "5487", "triggerAll": ["act_gtav_salto"] },
+    { "id": "ev_gtav_rosa", "enabled": true, "what": "specific_gift", "specificGift": "8913", "triggerAll": ["act_gtav_ranger"] },
+    { "id": "ev_gtav_doughnut", "enabled": true, "what": "specific_gift", "specificGift": "5879", "triggerAll": ["act_gtav_bodyguard"] },
+    { "id": "ev_gtav_papercrane", "enabled": true, "what": "specific_gift", "specificGift": "5585", "triggerAll": ["act_gtav_launch"] },
+    { "id": "ev_gtav_confetti", "enabled": true, "what": "specific_gift", "specificGift": "5760", "triggerAll": ["act_gtav_griefer"] },
+    { "id": "ev_gtav_sunglasses", "enabled": true, "what": "specific_gift", "specificGift": "5509", "triggerAll": ["act_gtav_cage"] },
+    { "id": "ev_gtav_corgi", "enabled": true, "what": "specific_gift", "specificGift": "6267", "triggerAll": ["act_gtav_tornado"] },
+    { "id": "ev_gtav_moneygun", "enabled": true, "what": "specific_gift", "specificGift": "7168", "triggerAll": ["act_gtav_meteor"] },
+    { "id": "ev_gtav_swan", "enabled": true, "what": "specific_gift", "specificGift": "6052", "triggerAll": ["act_gtav_airstrike"] },
+    { "id": "ev_gtav_galaxy", "enabled": true, "what": "specific_gift", "specificGift": "5827", "triggerAll": ["act_gtav_blackhole"] },
+    { "id": "ev_gtav_boss", "enabled": true, "what": "min_coins", "minCoins": 2000, "triggerAll": ["act_gtav_pyro"] }
+  ]
+}
+

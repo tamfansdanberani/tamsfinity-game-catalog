@@ -132,7 +132,7 @@
           }
         ]
       },
-      "downloadUrl": "https://www.mediafire.com/file/yynusrnv0u4uquf/RDR2_Tamsfinity_Mod.zip/file",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rdr2-v1.0.0/RDR2_Tamsfinity_Mod_Customer.zip",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6802",
         "urlStyle": "query_spawn",
@@ -154,6 +154,55 @@
         "description": "Preset Red Dead Redemption 2: Spawn outlaw bersenjata, kickflip ragdoll, earthquake chaos, heal instan, hingga buff godmode kebal.",
         "descriptionEn": "Red Dead Redemption 2 preset: spawn armed outlaws, kickflip ragdoll, earthquake chaos, instant heal, and timed godmode.",
         "templateUrl": "presets/rdr2.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "game_mod",
+        "githubRepo": "",
+        "assetName": "RDR2_Tamsfinity_Mod_Customer.zip",
+        "targetExe": "RDR2.exe",
+        "processNames": [
+          "RDR2.exe"
+        ],
+        "launchExe": "",
+        "launchLabel": "Buka Aplikasi",
+        "launchLabelEn": "Open App",
+        "detect": {
+          "steamAppIds": [
+            "1174180"
+          ],
+          "steamFolderNames": [
+            "Red Dead Redemption 2"
+          ],
+          "epicKeywords": [
+            "reddeadredemption2",
+            "red dead redemption 2"
+          ],
+          "registryKeys": [
+            "HKLM\\SOFTWARE\\WOW6432Node\\Rockstar Games\\Red Dead Redemption 2",
+            "HKLM\\SOFTWARE\\Rockstar Games\\Red Dead Redemption 2"
+          ],
+          "registryValue": "InstallFolder",
+          "commonPaths": [
+            "Epic Games\\RedDeadRedemption2",
+            "Program Files\\Rockstar Games\\Red Dead Redemption 2",
+            "Program Files (x86)\\Steam\\steamapps\\common\\Red Dead Redemption 2",
+            "Games\\Red Dead Redemption 2"
+          ]
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "dinput8.dll",
+          "ScriptHookRDR2.dll",
+          "ScriptHookRDR2DotNet.dll",
+          "ScriptHookRDRDotNet.asi",
+          "ScriptHookRDRDotNet.ini",
+          "ScriptHookRDRNetAPI.dll"
+        ],
+        "customObjects": null,
+        "notes": "",
+        "notesEn": ""
       }
     },
     {
@@ -302,6 +351,89 @@
         "description": "Preset lengkap 20 Aksi & 20 Event Downhill Domination: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (Rusa 3D), HOLLY DEER (Rusa 3D), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Karakter Controls.",
         "descriptionEn": "Complete 20 Actions & 20 Events Downhill Domination preset: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (3D Deer), HOLLY DEER (3D Deer), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Character Controls.",
         "templateUrl": "presets/downhill.json"
+      }
+    },
+    {
+      "slug": "re9",
+      "actionGameId": "re9",
+      "presetKey": "re9",
+      "enabled": true,
+      "order": 5,
+      "name": "Resident Evil 9 (Requiem) | Tamsfinity Edition",
+      "actionLabel": "Resident Evil 9 (Requiem) | Tamsfinity Edition",
+      "subtitle": "Resident Evil 9 Requiem Interaktif TikTok LIVE · Coming Soon",
+      "subtitleEn": "Interactive Resident Evil 9 Requiem for TikTok LIVE · Coming Soon",
+      "version": "Coming Soon",
+      "badge": "Coming Soon",
+      "themeColor": "#dc2626",
+      "accentGradient": "linear-gradient(135deg, #dc2626, #991b1b)",
+      "headerBackground": "linear-gradient(135deg, rgba(69, 10, 10, 0.90) 0%, rgba(24, 14, 16, 0.80) 50%, rgba(56, 12, 14, 0.90) 100%)",
+      "iconUrl": "assets/re9-icon.jpg",
+      "bannerUrl": "assets/re9-banner.jpg",
+      "description": "Spawn Zombie, Mega Horde (hingga 30x+), Licker Beta 2, The Girl, Tyrant T-501 & Victor Gideon di SEMUA area Resident Evil 9 (Requiem) via Gift TikTok LIVE!",
+      "descriptionEn": "Spawn Zombies, Mega Hordes (up to 30x+), Licker Beta 2, The Girl, Tyrant T-501 & Victor Gideon in ANY area of Resident Evil 9 (Requiem) via TikTok LIVE Gifts!",
+      "features": [
+        "16 Jenis Musuh Global (Random Varian & Semua Area)",
+        "Spawn Massal Di Luar Batas Pool (Horde/Overflow)",
+        "Login Lisensi In-Game [F5]",
+        "HUD Global Spawner & Pool Monitor"
+      ],
+      "featuresEn": [
+        "16 Global Enemy Triggers (Randomized Variants, Any Area)",
+        "Beyond-Pool Mass Spawning (Horde/Overflow)",
+        "In-Game License Menu [F5]",
+        "Clean Global Spawner & Pool HUD"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "re9",
+        "bundleSlug": "",
+        "hideStandaloneCard": false,
+        "_hideStandaloneCardExplicit": false,
+        "freeLabel": "Gratis / Free Mod",
+        "freeLabelEn": "Free Mod",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi Resident Evil 9 Anda. Akun ini digunakan saat login langsung di menu in-game <b>[F5]</b>.",
+        "successInstruction": "Buka game <b>Resident Evil 9 (Requiem)</b> lalu tekan <b>[F5]</b> untuk login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "",
+      "downloadComingSoon": true,
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6806",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn_zombie",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "installer": {
+        "enabled": false
+      },
+      "commandsUrl": "commands/re9.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "RE9xTamsfinity",
+        "title": "Resident Evil 9 (Requiem) | Tamsfinity Edition",
+        "badge": "8 Actions & 10 Events",
+        "icon": "skull",
+        "accentColor": "#dc2626",
+        "description": "Preset TikTok LIVE Resident Evil 9 (Requiem): 100 Likes/Rose (Zombie), Finger Heart (Singer), Rosa (Licker), Perfume (The Chef), Doughnut (Blister Borne), Mishka (The Chunk), Money Gun (Super Tyrant) & Galaxy (Victor Gideon).",
+        "descriptionEn": "TikTok LIVE Resident Evil 9 (Requiem) preset: 100 Likes/Rose (Zombie), Finger Heart (Singer), Rosa (Licker), Perfume (The Chef), Doughnut (Blister Borne), Mishka (The Chunk), Money Gun (Super Tyrant) & Galaxy (Victor Gideon).",
+        "templateUrl": "presets/re9.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "re9"
       }
     },
     {

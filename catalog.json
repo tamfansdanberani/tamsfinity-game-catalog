@@ -593,16 +593,16 @@
           "packs": [
             {
               "id": "kandang-malvin",
-              "name": "Kandang Malvin Gaming",
-              "nameEn": "Malvin Gaming Cage",
-              "description": "Banner Malvin Gaming 4 sisi dua muka pada prop kandang (prop_dog_cage_02.ydr).",
-              "descriptionEn": "4-sided double-faced Malvin Gaming banner on cage prop (prop_dog_cage_02.ydr).",
-              "version": "v1.0.0",
+              "name": "Kandang Malvin x Tamsfinity",
+              "nameEn": "Malvin x Tamsfinity Cage",
+              "description": "Banner Malvin Gaming (Depan & Belakang) & Tamsfinity Neon (Kiri & Kanan) dua muka pada prop kandang (prop_dog_cage_02.ydr).",
+              "descriptionEn": "Double-sided Malvin Gaming (Front & Back) & Tamsfinity Neon (Left & Right) banners on cage prop (prop_dog_cage_02.ydr).",
+              "version": "v1.1.0",
               "files": [
                 "prop_dog_cage_02.ydr"
               ],
-              "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-objects-v1.0.0/GTAV_Kandang_Malvin_Gaming.zip",
-              "sha256": "1b718b8e90626202f76736d256e24aea74a429f35f8dc64978da06db2ef1586e",
+              "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-objects-v1.1.0/GTAV_Kandang_Malvin_Gaming.zip",
+              "sha256": "b9b25e56940b2296af277c82b7163d0f1ef515df49b0f2c7a2fb7d8cacdea8ca",
               "autoInstallWithMod": true
             }
           ]

@@ -556,10 +556,57 @@
           "ScriptHookVDotNet.ini",
           "ScriptHookVDotNet3.dll",
           "HeapAdjuster.asi",
-          "HeapAdjuster.ini"
+          "HeapAdjuster.ini",
+          "vfs.dll",
+          "version.dll",
+          "EasyHookPatch.dll",
+          "Microsoft.Extensions.FileSystemGlobbing.dll",
+          "ModManager.Core.dll",
+          "ModManager.NativeInterop.dll",
+          "NLog.dll",
+          "lml/mods.xml"
         ],
-        "notes": "Sudah termasuk ScriptHookV, ScriptHookVDotNet v3, dan HeapAdjuster (langsung siap pakai 1-klik).",
-        "notesEn": "Includes ScriptHookV, ScriptHookVDotNet v3, and HeapAdjuster (ready to play in 1 click)."
+        "notes": "Sudah termasuk ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, LML, dan Kandang Malvin Gaming (prop_dog_cage_02.ydr) otomatis 1-klik.",
+        "notesEn": "Includes ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, LML, and Malvin Gaming Cage (prop_dog_cage_02.ydr) automatically in 1 click.",
+        "customObjects": {
+          "enabled": true,
+          "engine": "lml",
+          "modFolderName": "tamsfinity_custom_objects",
+          "modDisplayName": "Tamsfinity Custom Objects",
+          "streamSubdir": "stream",
+          "loaderFiles": [
+            "vfs.dll",
+            "version.dll"
+          ],
+          "loaderDownloadUrl": "https://www.lcpdfr.com/downloads/gta5mods/misc/25437-lennys-mod-loader/",
+          "supportedExtensions": [
+            ".ydr",
+            ".ytd",
+            ".yft",
+            ".ybn",
+            ".ydd",
+            ".ymap",
+            ".ytyp",
+            ".oiv",
+            ".zip"
+          ],
+          "packs": [
+            {
+              "id": "kandang-malvin",
+              "name": "Kandang Malvin Gaming",
+              "nameEn": "Malvin Gaming Cage",
+              "description": "Banner Malvin Gaming 4 sisi dua muka pada prop kandang (prop_dog_cage_02.ydr).",
+              "descriptionEn": "4-sided double-faced Malvin Gaming banner on cage prop (prop_dog_cage_02.ydr).",
+              "version": "v1.0.0",
+              "files": [
+                "prop_dog_cage_02.ydr"
+              ],
+              "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-game-catalog/releases/download/gtav-objects-v1.0.0/GTAV_Kandang_Malvin_Gaming.zip",
+              "sha256": "70bdb78485652d2db4392da85801d061f673556e1faa49ac9cf39713445be2a6",
+              "autoInstallWithMod": true
+            }
+          ]
+        }
       },
       "webhook": {
         "defaultHost": "http://127.0.0.1:6721",

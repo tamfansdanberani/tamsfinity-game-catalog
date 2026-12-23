@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T12:59:09.477Z",
+  "updatedAt": "2026-12-23T13:02:16.926Z",
   "games": [
     {
       "slug": "mbg",
@@ -589,7 +589,7 @@
       "themeColor": "#f59e0b",
       "accentGradient": "linear-gradient(135deg, #f59e0b, #d97706)",
       "headerBackground": "linear-gradient(135deg, rgba(45, 28, 8, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(56, 34, 10, 0.90) 100%)",
-      "iconUrl": "assets/gtav-icon.png",
+      "iconUrl": "assets/gtav-icon-v2.png",
       "bannerUrl": "assets/gtav-banner.jpg",
       "description": "Mod interaktif GTA V Story Mode eksklusif Tamsfinity! Penonton TikTok LIVE dapat mengirim gift untuk memicu 66 aksi chaos seperti Badut, Ranger, Bodyguard, Griefer Jesus, Tornado, Meteor, Airstrike, hingga Black Hole dengan avatar & nama gifter.",
       "descriptionEn": "Exclusive GTA V Story Mode interactive mod for TikTok LIVE! Viewers send gifts to trigger 66 chaos actions including Clowns, Rangers, Bodyguards, Griefer Jesus, Tornado, Meteor, Airstrike, and Black Hole with viewer avatars.",

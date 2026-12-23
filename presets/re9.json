@@ -1,0 +1,199 @@
+{
+  "name": "RE9xTamsfinity",
+  "lastUpdatedAt": 1796142646651,
+  "actions": [
+    {
+      "id": "act_re9_zombie",
+      "name": "RE9: 1x ZOMBIE (100 Likes / Rose)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re9",
+        "mbgCommand": "spawn_zombie",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6806",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re9_singer",
+      "name": "RE9: 1x SINGER (5 Koin / Finger Heart)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re9",
+        "mbgCommand": "spawn_zombie_singer",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6806",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re9_licker",
+      "name": "RE9: 1x LICKER (10 Koin / Rosa)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re9",
+        "mbgCommand": "spawn_licker",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6806",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re9_chef",
+      "name": "RE9: 1x THE CHEF (20 Koin / Perfume)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re9",
+        "mbgCommand": "spawn_chef",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6806",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re9_blister",
+      "name": "RE9: 1x BLISTER BORNE (30 Koin / Doughnut)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re9",
+        "mbgCommand": "spawn_blister",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6806",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re9_chunk",
+      "name": "RE9: 1x THE CHUNK (100 Koin / Mishka Bear)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re9",
+        "mbgCommand": "spawn_chunk",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6806",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re9_super_tyrant",
+      "name": "RE9: 1x SUPER TYRANT (500 Koin / Money Gun)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re9",
+        "mbgCommand": "spawn_super_tyrant",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6806",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re9_gideon",
+      "name": "RE9: 1x VICTOR GIDEON (1000 Koin / Galaxy)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re9",
+        "mbgCommand": "spawn_victor",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6806",
+        "mbgDuration": 3
+      }
+    }
+  ],
+  "events": [
+    { "id": "ev_re9_likes100", "enabled": true, "what": "likes", "minLikes": 100, "triggerAll": ["act_re9_zombie"] },
+    { "id": "ev_re9_rose", "enabled": true, "what": "specific_gift", "specificGift": "5655", "triggerAll": ["act_re9_zombie"] },
+    { "id": "ev_re9_fingerheart", "enabled": true, "what": "specific_gift", "specificGift": "5487", "triggerAll": ["act_re9_singer"] },
+    { "id": "ev_re9_rosa", "enabled": true, "what": "specific_gift", "specificGift": "8913", "triggerAll": ["act_re9_licker"] },
+    { "id": "ev_re9_perfume", "enabled": true, "what": "specific_gift", "specificGift": "5658", "triggerAll": ["act_re9_chef"] },
+    { "id": "ev_re9_doughnut", "enabled": true, "what": "specific_gift", "specificGift": "5879", "triggerAll": ["act_re9_blister"] },
+    { "id": "ev_re9_mishka_1", "enabled": true, "what": "specific_gift", "specificGift": "5566", "triggerAll": ["act_re9_chunk"] },
+    { "id": "ev_re9_mishka_2", "enabled": true, "what": "specific_gift", "specificGift": "5582", "triggerAll": ["act_re9_chunk"] },
+    { "id": "ev_re9_moneygun", "enabled": true, "what": "specific_gift", "specificGift": "7168", "triggerAll": ["act_re9_super_tyrant"] },
+    { "id": "ev_re9_galaxy", "enabled": true, "what": "specific_gift", "specificGift": "11046", "triggerAll": ["act_re9_gideon"] }
+  ],
+  "chatbot": {
+    "enabled": false,
+    "onJoinGreeting": false,
+    "greetingTemplate": "Selamat datang, {user}!",
+    "giftThankYou": false,
+    "giftTemplate": "Terima kasih untuk {gift}-nya kak {user}!",
+    "minGifterLevel": 0,
+    "requireFanBadge": false,
+    "commands": [],
+    "autoTimerIntervalMs": 900000,
+    "autoTimerMessage": "Jangan lupa tap tap layar ya!"
+  },
+  "soundAlerts": {
+    "alerts": [],
+    "settings": {
+      "enabled": true,
+      "playSimultaneously": true,
+      "firstEmoteOnly": true,
+      "maxQueue": 100
+    }
+  }
+}

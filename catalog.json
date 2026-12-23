@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T07:26:45.945Z",
+  "updatedAt": "2026-12-23T12:59:09.477Z",
   "games": [
     {
       "slug": "mbg",
@@ -590,7 +590,7 @@
       "accentGradient": "linear-gradient(135deg, #f59e0b, #d97706)",
       "headerBackground": "linear-gradient(135deg, rgba(45, 28, 8, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(56, 34, 10, 0.90) 100%)",
       "iconUrl": "assets/gtav-icon.png",
-      "bannerUrl": "",
+      "bannerUrl": "assets/gtav-banner.jpg",
       "description": "Mod interaktif GTA V Story Mode eksklusif Tamsfinity! Penonton TikTok LIVE dapat mengirim gift untuk memicu 66 aksi chaos seperti Badut, Ranger, Bodyguard, Griefer Jesus, Tornado, Meteor, Airstrike, hingga Black Hole dengan avatar & nama gifter.",
       "descriptionEn": "Exclusive GTA V Story Mode interactive mod for TikTok LIVE! Viewers send gifts to trigger 66 chaos actions including Clowns, Rangers, Bodyguards, Griefer Jesus, Tornado, Meteor, Airstrike, and Black Hole with viewer avatars.",
       "features": [
@@ -760,6 +760,83 @@
         "descriptionEn": "Official GTA V Exclusive preset: Cow, Clown, Salto, Ranger, Bodyguard, Launch Vehicles, Griefer Jesus, Cage, Tornado, Meteor, Airstrike, Black Hole, and Pyro Barbar.",
         "templateUrl": "presets/gtav.json"
       }
+    },
+    {
+      "slug": "sdtbjr",
+      "actionGameId": "sdtbjr",
+      "presetKey": "sdtbjr",
+      "enabled": true,
+      "order": 9,
+      "name": "Sedot Banjir | Tamsfinity Edition",
+      "actionLabel": "Sedot Banjir (Malvin Gaming)",
+      "subtitle": "Simulasi Kapal Penyedot Banjir Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive Flood Pumping Ship Simulator for TikTok LIVE",
+      "version": "Build29",
+      "badge": "Official Collab",
+      "themeColor": "#0ea5e9",
+      "accentGradient": "linear-gradient(135deg, #0ea5e9, #0369a1)",
+      "headerBackground": "linear-gradient(135deg, rgba(12, 42, 64, 0.90) 0%, rgba(15, 23, 42, 0.85) 50%, rgba(14, 58, 92, 0.90) 100%)",
+      "iconUrl": "assets/sdtbjr-icon.png",
+      "bannerUrl": "assets/sdtbjr-banner.jpg",
+      "description": "Operasikan kapal SB-01 untuk menyedot banjir di Desa Sukamaju bersama penonton TikTok LIVE! Penonton dapat mengirim gift untuk menyedot air, memanggil UFO penyedot & pompa portabel, memicu hujan deras & tsunami, hingga memutar gacha pengali relik.",
+      "descriptionEn": "Operate ship SB-01 to drain the flood in Sukamaju Village with TikTok LIVE viewers! Viewers can send gifts to drain water, summon rescue UFOs & portable pumps, trigger heavy rain & tsunamis, and spin relic multipliers.",
+      "features": [
+        "17 Aksi Interaktif TikTok LIVE",
+        "Avatar & Nama Gifter In-Game",
+        "Login Lisensi Malvin x Tamsfinity [F11]",
+        "Webhook HMAC-SHA256 Resmi Tamsfinity"
+      ],
+      "featuresEn": [
+        "17 Interactive TikTok LIVE Actions",
+        "In-Game Gifter Avatars & Names",
+        "Malvin x Tamsfinity License Login [F11]",
+        "Official Tamsfinity HMAC-SHA256 Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "sdtbjr",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Sedot Banjir.",
+        "successInstruction": "Buka game <b>SedotBanjir.exe</b> dan login menggunakan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "",
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6821",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "tsunami",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/sdtbjr.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "SedotBanjirxTamsfinity",
+        "title": "Sedot Banjir · Tamsfinity Edition",
+        "badge": "18 Actions · 15 Events",
+        "icon": "water",
+        "accentColor": "#0ea5e9",
+        "description": "Preset resmi Sedot Banjir (Malvin Gaming): Sedot Air, Pompa Portabel, Pusaran Penyedot, UFO Penyedot, Tambah Air, Ember Air, Hujan Deras, Tsunami, Gacha Pengali Relik, dan Kontrol Ronde.",
+        "descriptionEn": "Official Sedot Banjir (Malvin Gaming) preset: Drain Water, Portable Pump, Drain Vortex, Rescue UFO, Add Water, Water Bucket, Heavy Rain, Tsunami, Relic Multiplier Gacha, and Round Controls.",
+        "templateUrl": "presets/sdtbjr.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "sdtbjr"
+      },
+      "downloadComingSoon": false
     }
   ],
   "bundles": [
@@ -785,7 +862,8 @@
         "downhill",
         "the-classrooms",
         "sawit",
-        "gtav"
+        "gtav",
+        "sdtbjr"
       ],
       "license": {
         "mode": "gamedev",

@@ -1,0 +1,104 @@
+[
+  {
+    "value": "drain",
+    "label": "💧 Sedot Air (Tim Baik)",
+    "color": "#4ade80",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "portable_pump",
+    "label": "⛽ Pompa Portabel (Tim Baik)",
+    "color": "#22c55e",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "drain_vortex",
+    "label": "🌀 Pusaran Penyedot (Tim Baik)",
+    "color": "#38bdf8",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "ufo",
+    "label": "🛸 UFO Penyedot (Tim Baik)",
+    "color": "#2dd4bf",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "pump_on",
+    "label": "🟢 Pompa ON",
+    "color": "#86efac",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "pump",
+    "label": "⚙️ Putar Pompa",
+    "color": "#a3e635",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "flood",
+    "label": "🌊 Tambah Air (Tim Jahat)",
+    "color": "#f97316",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "bucket",
+    "label": "🪣 Ember Air (Tim Jahat)",
+    "color": "#fb923c",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "rain",
+    "label": "🌧️ Hujan Deras (Tim Jahat)",
+    "color": "#ef4444",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "tsunami",
+    "label": "🌊 Tsunami (Tim Jahat)",
+    "color": "#dc2626",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "pump_off",
+    "label": "🔴 Pompa OFF",
+    "color": "#f87171",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "gacha",
+    "label": "🎰 Gacha Pengali Relik",
+    "color": "#c084fc",
+    "group": "Gacha & Kontrol Ronde"
+  },
+  {
+    "value": "win_plus",
+    "label": "🏆 WINS +1",
+    "color": "#facc15",
+    "group": "Gacha & Kontrol Ronde"
+  },
+  {
+    "value": "win_minus",
+    "label": "📉 WINS -1",
+    "color": "#fb7185",
+    "group": "Gacha & Kontrol Ronde"
+  },
+  {
+    "value": "win",
+    "label": "🥇 Menang Instan",
+    "color": "#fbbf24",
+    "group": "Gacha & Kontrol Ronde"
+  },
+  {
+    "value": "lose",
+    "label": "💀 Kalah Instan",
+    "color": "#ef4444",
+    "group": "Gacha & Kontrol Ronde"
+  },
+  {
+    "value": "restart",
+    "label": "🔄 Ulang Ronde",
+    "color": "#cbd5e1",
+    "group": "Gacha & Kontrol Ronde"
+  }
+]

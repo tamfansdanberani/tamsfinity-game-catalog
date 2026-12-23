@@ -1,0 +1,98 @@
+[
+  {
+    "value": "spawn_zombie",
+    "label": "🧟 ZOMBIE",
+    "color": "#4ade80",
+    "group": "Zombie"
+  },
+  {
+    "value": "spawn_chef",
+    "label": "🔪 ZOMBIE CHEF",
+    "color": "#fb923c",
+    "group": "Zombie"
+  },
+  {
+    "value": "spawn_zombie_singer",
+    "label": "🎤 ZOMBIE SINGER",
+    "color": "#f472b6",
+    "group": "Zombie"
+  },
+  {
+    "value": "spawn_zombie_bsaa",
+    "label": "🪖 BSAA ZOMBIE",
+    "color": "#60a5fa",
+    "group": "Zombie"
+  },
+  {
+    "value": "spawn_zombie_ark",
+    "label": "🛡️ ARK ZOMBIE",
+    "color": "#38bdf8",
+    "group": "Zombie"
+  },
+  {
+    "value": "spawn_chainsaw",
+    "label": "🪚 CHAINSAW ZOMBIE",
+    "color": "#f97316",
+    "group": "Zombie"
+  },
+  {
+    "value": "spawn_blister",
+    "label": "💥 BLISTER BORNE",
+    "color": "#fb923c",
+    "group": "Zombie"
+  },
+  {
+    "value": "spawn_zombie_elite",
+    "label": "⚔️ ZOMBIE ELITE",
+    "color": "#a3e635",
+    "group": "Zombie"
+  },
+  {
+    "value": "spawn_licker",
+    "label": "👅 LICKER BETA 2",
+    "color": "#f43f5e",
+    "group": "Special B.O.W"
+  },
+  {
+    "value": "spawn_spider",
+    "label": "🕷️ TITAN SPINNER",
+    "color": "#a855f7",
+    "group": "Special B.O.W"
+  },
+  {
+    "value": "spawn_commander",
+    "label": "⭐ COMMANDER",
+    "color": "#34d399",
+    "group": "Special B.O.W"
+  },
+  {
+    "value": "spawn_chunk",
+    "label": "🗿 THE CHUNK",
+    "color": "#fb7185",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_girl",
+    "label": "👻 THE GIRL",
+    "color": "#f472b6",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_tyrant",
+    "label": "👁️ TYRANT T-501",
+    "color": "#e11d48",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_super_tyrant",
+    "label": "👑 SUPER TYRANT",
+    "color": "#dc2626",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_victor",
+    "label": "🧬 VICTOR GIDEON",
+    "color": "#c084fc",
+    "group": "Boss"
+  }
+]

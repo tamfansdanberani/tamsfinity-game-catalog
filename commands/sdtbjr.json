@@ -18,7 +18,19 @@
     "group": "Tim Baik (Sedot Banjir)"
   },
   {
-    "value": "ufo",
+    "value": "blackhole",
+    "label": "🕳️ Blackhole Penyedot (Tim Baik)",
+    "color": "#0ea5e9",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "naga",
+    "label": "🐉 Naga Air (Tim Baik)",
+    "color": "#14b8a6",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "drone",
     "label": "🛸 UFO Penyedot (Tim Baik)",
     "color": "#2dd4bf",
     "group": "Tim Baik (Sedot Banjir)"
@@ -57,6 +69,18 @@
     "value": "tsunami",
     "label": "🌊 Tsunami (Tim Jahat)",
     "color": "#dc2626",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "meteor",
+    "label": "☄️ Meteor Banjir (Tim Jahat)",
+    "color": "#f97316",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "portal",
+    "label": "🌌 Portal Langit (Tim Jahat)",
+    "color": "#a855f7",
     "group": "Tim Jahat (Tambah Banjir)"
   },
   {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T06:15:00.000Z",
+  "updatedAt": "2026-12-25T07:12:00.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -584,7 +584,7 @@
       "actionLabel": "GTA V Interactive (Malvin Gaming)",
       "subtitle": "Grand Theft Auto V Interactive Live Mod",
       "subtitleEn": "Grand Theft Auto V Interactive Live Mod",
-      "version": "v1.1.2",
+      "version": "v1.1.3",
       "badge": "Official Collab",
       "themeColor": "#f59e0b",
       "accentGradient": "linear-gradient(135deg, #f59e0b, #d97706)",
@@ -625,7 +625,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-v1.1.2/GTAV_Tamsfinity_Mod_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-v1.1.3/GTAV_Tamsfinity_Mod_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,

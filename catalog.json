@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T10:15:38.360Z",
+  "updatedAt": "2026-12-25T10:27:53.253Z",
   "games": [
     {
       "slug": "mbg",
@@ -829,7 +829,7 @@
         "enabled": true,
         "profileName": "SedotBanjirxTamsfinity",
         "title": "Sedot Banjir · Tamsfinity Edition",
-        "badge": "22 Actions · 15 Events",
+        "badge": "16 Actions · 16 Events",
         "icon": "water",
         "accentColor": "#0ea5e9",
         "description": "Preset resmi Sedot Banjir (Malvin Gaming): Sedot Air, Pompa Portabel, Pusaran Penyedot, Blackhole Penyedot, Naga Air, UFO Penyedot, Tambah Air, Ember Air, Hujan Deras, Tsunami, Meteor Banjir, Portal Langit, Gacha Pengali Relik, dan Kontrol Ronde.",

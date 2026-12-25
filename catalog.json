@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T13:02:16.926Z",
+  "updatedAt": "2026-12-25T06:15:00.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -584,7 +584,7 @@
       "actionLabel": "GTA V Interactive (Malvin Gaming)",
       "subtitle": "Grand Theft Auto V Interactive Live Mod",
       "subtitleEn": "Grand Theft Auto V Interactive Live Mod",
-      "version": "v1.1.1",
+      "version": "v1.1.2",
       "badge": "Official Collab",
       "themeColor": "#f59e0b",
       "accentGradient": "linear-gradient(135deg, #f59e0b, #d97706)",
@@ -625,7 +625,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-v1.1.1/GTAV_Tamsfinity_Mod_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-v1.1.2/GTAV_Tamsfinity_Mod_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,
@@ -696,10 +696,12 @@
           "ModManager.Core.dll",
           "ModManager.NativeInterop.dll",
           "NLog.dll",
-          "lml/mods.xml"
+          "lml/mods.xml",
+          "vitality.ini",
+          "scripts/wincounter.ini"
         ],
-        "notes": "Sudah termasuk ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, LML, dan Kandang Malvin Gaming (prop_dog_cage_02.ydr) otomatis 1-klik.",
-        "notesEn": "Includes ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, LML, and Malvin Gaming Cage (prop_dog_cage_02.ydr) automatically in 1 click.",
+        "notes": "Sudah termasuk ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, Vitality, Win Counter, LML, dan Kandang Malvin Gaming (prop_dog_cage_02.ydr) otomatis 1-klik.",
+        "notesEn": "Includes ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, Vitality, Win Counter, LML, and Malvin Gaming Cage (prop_dog_cage_02.ydr) automatically in 1 click.",
         "customObjects": {
           "enabled": true,
           "engine": "lml",

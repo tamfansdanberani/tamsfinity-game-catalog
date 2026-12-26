@@ -361,10 +361,10 @@
       "order": 5,
       "name": "Resident Evil 9 (Requiem) | Tamsfinity Edition",
       "actionLabel": "Resident Evil 9 (Requiem) | Tamsfinity Edition",
-      "subtitle": "Resident Evil 9 Requiem Interaktif TikTok LIVE · Coming Soon",
-      "subtitleEn": "Interactive Resident Evil 9 Requiem for TikTok LIVE · Coming Soon",
-      "version": "Coming Soon",
-      "badge": "Coming Soon",
+      "subtitle": "Resident Evil 9 Requiem Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive Resident Evil 9 Requiem for TikTok LIVE",
+      "version": "v1.0.0",
+      "badge": "Official Mod",
       "themeColor": "#dc2626",
       "accentGradient": "linear-gradient(135deg, #dc2626, #991b1b)",
       "headerBackground": "linear-gradient(135deg, rgba(69, 10, 10, 0.90) 0%, rgba(24, 14, 16, 0.80) 50%, rgba(56, 12, 14, 0.90) 100%)",
@@ -407,8 +407,8 @@
           }
         ]
       },
-      "downloadUrl": "",
-      "downloadComingSoon": true,
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/re9-v1.0.0/RE9_Tamsfinity_Requiem_Customer.zip",
+      "downloadComingSoon": false,
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6806",
@@ -419,7 +419,39 @@
         "durationCommands": []
       },
       "installer": {
-        "enabled": false
+        "enabled": true,
+        "type": "game_mod",
+        "githubRepo": "",
+        "assetName": "RE9_Tamsfinity_Requiem_Customer.zip",
+        "targetExe": "re9.exe",
+        "processNames": [
+          "re9.exe"
+        ],
+        "detect": {
+          "steamAppIds": [
+            "3764200"
+          ],
+          "steamFolderNames": [
+            "RESIDENT EVIL requiem BIOHAZARD requiem",
+            "Resident Evil Requiem",
+            "RE9"
+          ],
+          "epicKeywords": [
+            "resident evil requiem"
+          ],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": [
+            "Program Files (x86)\\Steam\\steamapps\\common\\RESIDENT EVIL requiem BIOHAZARD requiem",
+            "Games\\Resident Evil Requiem"
+          ]
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "dinput8.dll"
+        ],
+        "notes": "Sudah termasuk REFramework (dinput8.dll), re2_fw_config.txt, 138 aset pool spawn, dan plugin Tamsfinity Requiem otomatis 1-klik.",
+        "notesEn": "Includes REFramework (dinput8.dll), re2_fw_config.txt, 138 spawn pool assets, and Tamsfinity Requiem plugin automatically in 1 click."
       },
       "commandsUrl": "commands/re9.json",
       "preset": {

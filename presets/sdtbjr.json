@@ -1285,9 +1285,9 @@
   ],
   "goals": {
     "likes": {
-      "curr": 129912,
+      "curr": 0,
       "goal": 10000,
-      "nextMilestone": 130000,
+      "nextMilestone": 10000,
       "baseGoal": 10000,
       "title": "Gacha Pengali",
       "whenReached": "increase",
@@ -1310,7 +1310,7 @@
       "variation": "default"
     },
     "shares": {
-      "curr": 12,
+      "curr": 0,
       "goal": 100,
       "nextMilestone": 100,
       "baseGoal": 100,
@@ -1335,9 +1335,9 @@
       "variation": "default"
     },
     "join": {
-      "curr": 332,
+      "curr": 0,
       "goal": 50,
-      "nextMilestone": 333,
+      "nextMilestone": 50,
       "baseGoal": 50,
       "title": "Join Goal",
       "whenReached": "increase",
@@ -1360,9 +1360,9 @@
       "variation": "default"
     },
     "follows": {
-      "curr": 58,
+      "curr": 0,
       "goal": 10,
-      "nextMilestone": 59,
+      "nextMilestone": 10,
       "baseGoal": 10,
       "title": "Follow Goal",
       "whenReached": "increase",
@@ -1385,9 +1385,9 @@
       "variation": "default"
     },
     "coins": {
-      "curr": 2327,
+      "curr": 0,
       "goal": 100,
-      "nextMilestone": 2328,
+      "nextMilestone": 100,
       "baseGoal": 100,
       "title": "Coins Goal",
       "whenReached": "increase",
@@ -1410,9 +1410,9 @@
       "variation": "default"
     },
     "gift_count": {
-      "curr": 161,
+      "curr": 0,
       "goal": 50,
-      "nextMilestone": 162,
+      "nextMilestone": 50,
       "baseGoal": 50,
       "title": "Gifts Count",
       "whenReached": "increase",
@@ -1435,9 +1435,9 @@
       "variation": "default"
     },
     "unique_gifters": {
-      "curr": 44,
+      "curr": 0,
       "goal": 10,
-      "nextMilestone": 45,
+      "nextMilestone": 10,
       "baseGoal": 10,
       "title": "Unique Gifters",
       "whenReached": "increase",

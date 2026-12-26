@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T08:05:25.000Z",
+  "updatedAt": "2026-12-26T08:47:13.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -1017,7 +1017,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v2.0/SedotBanjir_Tamsfinity_Customer_v2.0.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v3.1/SedotBanjir_Tamsfinity_Customer_v3.1.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6821",
@@ -1046,7 +1046,7 @@
         "enabled": true,
         "type": "standalone",
         "githubRepo": "",
-        "assetName": "SedotBanjir_Tamsfinity_Customer_v2.0.zip",
+        "assetName": "SedotBanjir_Tamsfinity_Customer_v3.1.zip",
         "targetExe": "",
         "processNames": [
           "SedotBanjir.exe"

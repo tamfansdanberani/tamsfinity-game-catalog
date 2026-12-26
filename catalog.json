@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T10:27:53.253Z",
+  "updatedAt": "2026-12-26T08:05:22.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -61,7 +61,7 @@
         "bundleSlug": "malvin-pass",
         "hideStandaloneCard": true
       },
-      "downloadUrl": "https://www.mediafire.com/file/ln5f21tpf7bhi1s/MBG_Tamsfinity_Game_Customer.zip/file",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/mbg-v2.0.0/MBG_v2_Tamsfinity_Customer.zip",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6801",
         "urlStyle": "path_count",
@@ -81,6 +81,34 @@
         "description": "Preset resmi terbaru MBG: 37 aksi lengkap termasuk Godzilla, Kong, Gojo, Naruto, Garuda Emas, Banteng, Pukulan Vertikal, Tendangan Swallow, hingga semua truk & boss.",
         "descriptionEn": "Latest official MBG preset: 37 full actions including Godzilla, Kong, Gojo, Naruto, Garuda Emas, Banteng, Vertical Punch, Swallow Kick, plus all trucks & bosses.",
         "templateUrl": "presets/mbg.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "MBG_v2_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "MBG.exe"
+        ],
+        "launchExe": "MBG.exe",
+        "launchLabel": "Mainkan MBG v2",
+        "launchLabelEn": "Play MBG v2",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "config.json"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Sesi login tersimpan aman di AppData dan update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Login session is stored safely in AppData and future updates automatically replace old files."
       }
     },
     {

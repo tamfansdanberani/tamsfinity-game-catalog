@@ -256,7 +256,7 @@
         "bundleSlug": "malvin-pass",
         "hideStandaloneCard": true
       },
-      "downloadUrl": "https://www.mediafire.com/file/j824rs4twlyb5aq/FeedGrowFish_Tamsfinity_Mod.zip/file",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/fng-v1.0.0/FeedGrowFish_Tamsfinity_Mod.zip",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6722",
         "urlStyle": "path_count",
@@ -276,6 +276,38 @@
         "description": "Preset terlengkap: Spawn 69 spesies ikan & variasi level, gift daging proporsional, avatar gifter in-game, kontrol level, dan cheat ikan.",
         "descriptionEn": "Complete preset: spawn 69 fish species & level variations, proportional meat gifts, in-game gifter avatars, and level controls.",
         "templateUrl": "presets/fng.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "FeedGrowFish_Tamsfinity_Mod.zip",
+        "targetExe": "",
+        "processNames": [
+          "Mulai-Game-Tamsfinity-x-MalvinGaming.exe",
+          "Feed and Grow.exe",
+          "game_engine.dat"
+        ],
+        "launchExe": "Mulai-Game-Tamsfinity-x-MalvinGaming.exe",
+        "launchLabel": "Mainkan Feed & Grow Fish",
+        "launchLabelEn": "Play Feed & Grow Fish",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "SavesDir",
+          "Settings",
+          "UserData"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Folder SavesDir, Settings, dan UserData tetap aman saat update.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. SavesDir, Settings, and UserData are preserved on updates."
       }
     },
     {
@@ -584,7 +616,7 @@
         "bundleSlug": "malvin-pass",
         "hideStandaloneCard": true
       },
-      "downloadUrl": "",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sawit-v4.1/SawitSimulator_Tamsfinity_Customer_v4.1.zip",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6809",
         "urlStyle": "query_spawn",
@@ -604,6 +636,32 @@
         "description": "Preset resmi Sawit Simulator (Malvin Gaming): Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, Traktor Bahlil, Gergaji Mesin, Badak, Meteor, Roket S500AA, UFO, Black Hole, dan Laser Satelit.",
         "descriptionEn": "Official Sawit Simulator (Malvin Gaming) preset: Motorbike Crew, Planters, Ox Cart, Phoenix, Tractor, Chainsaw, Rhino, Meteor, S500AA Rocket, UFO, Black Hole, and Satellite Laser.",
         "templateUrl": "presets/sawit.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "SawitSimulator_Tamsfinity_Customer_v4.1.zip",
+        "targetExe": "",
+        "processNames": [
+          "SawitSimulator.exe"
+        ],
+        "launchExe": "SawitSimulator.exe",
+        "launchLabel": "Mainkan Sawit Simulator",
+        "launchLabelEn": "Play Sawit Simulator",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
       }
     },
     {
@@ -931,7 +989,7 @@
           }
         ]
       },
-      "downloadUrl": "",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v2.0/SedotBanjir_Tamsfinity_Customer_v2.0.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6821",
@@ -955,7 +1013,32 @@
         "templateFallbackUrl": "",
         "localTemplateKey": "sdtbjr"
       },
-      "downloadComingSoon": false
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "SedotBanjir_Tamsfinity_Customer_v2.0.zip",
+        "targetExe": "",
+        "processNames": [
+          "SedotBanjir.exe"
+        ],
+        "launchExe": "SedotBanjir.exe",
+        "launchLabel": "Mainkan Sedot Banjir",
+        "launchLabelEn": "Play Sedot Banjir",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      }
     }
   ],
   "bundles": [

@@ -796,6 +796,91 @@
       }
     },
     {
+      "slug": "gta6",
+      "actionGameId": "gta6",
+      "presetKey": "gta6",
+      "enabled": true,
+      "order": 9,
+      "name": "GTA VI x Tamsfinity",
+      "actionLabel": "GTA VI Chaos & Interactive",
+      "subtitle": "Grand Theft Auto VI Chaos Interaktif TikTok LIVE · Coming Soon",
+      "subtitleEn": "Interactive Grand Theft Auto VI Chaos for TikTok LIVE · Coming Soon",
+      "version": "Coming Soon",
+      "badge": "Coming Soon",
+      "themeColor": "#ec4899",
+      "accentGradient": "linear-gradient(135deg, #ec4899, #8b5cf6)",
+      "headerBackground": "linear-gradient(135deg, rgba(80, 7, 36, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(59, 7, 100, 0.90) 100%)",
+      "iconUrl": "assets/gtav-icon-v2.png",
+      "bannerUrl": "assets/gtav-banner.jpg",
+      "description": "Mod interaktif & Chaos GTA VI Story Mode berbasis ViceHook! Pemicu lengkap ala Leonida & Vice City: Buaya Rawa & Mutan, Beruang Hitam, Geng Cash City, Kartel, SWAT, Coast Guard, Tornado 3D, Hujan Yacht Marquis & Black Hole 3D dengan Avatar Gifter Bulat.",
+      "descriptionEn": "Interactive & Chaos GTA VI Story Mode mod powered by ViceHook! Leonida & Vice City triggers: Swamp & Mutant Gators, Black Bears, Cash City Gang, Cartel, SWAT, Coast Guard, 3D Tornado, Marquis Yacht Rain & 3D Black Hole with circular gifter avatars.",
+      "features": [
+        "80+ Efek Chaos & Spawner 3D",
+        "Avatar Gifter Bulat + Floating Nametag",
+        "HUD Timer Bar In-Game",
+        "Webhook Lokal Port 6726"
+      ],
+      "featuresEn": [
+        "80+ Chaos & 3D Spawner Effects",
+        "Circular Gifter Avatars + Floating Tags",
+        "In-Game Timer HUD",
+        "Local Webhook Port 6726"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "gta6",
+        "bundleSlug": "",
+        "hideStandaloneCard": false,
+        "_hideStandaloneCardExplicit": false,
+        "freeLabel": "Gratis / Free Mod",
+        "freeLabelEn": "Free Mod",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi <b>GTA VI x Tamsfinity</b> Anda. Akun ini digunakan saat login langsung di dalam game.",
+        "successInstruction": "Buka game <b>Grand Theft Auto VI</b> lalu login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "",
+      "downloadComingSoon": true,
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6726",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn_gator",
+        "avatarProxyFormat": "png",
+        "durationCommands": [
+          "*"
+        ]
+      },
+      "installer": {
+        "enabled": false
+      },
+      "commandsUrl": "commands/gta6.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "GTA6xTamsfinity",
+        "title": "GTA VI · Tamsfinity Chaos",
+        "badge": "41 Actions · 41 Events",
+        "icon": "directions_car",
+        "accentColor": "#ec4899",
+        "description": "Preset lokal GTA VI Chaos: Buaya Rawa & Mutan, Beruang Hitam, Geng Cash City, Kartel, SWAT, Rhino Tank, Private Jet, Tornado 3D, Yacht Rain, Black Hole 3D, dan 5-Star Wanted.",
+        "descriptionEn": "Local GTA VI Chaos preset: Swamp & Mutant Gators, Black Bear, Cash City Gang, Cartel, SWAT, Rhino Tank, Private Jet, 3D Tornado, Yacht Rain, 3D Black Hole, and 5-Star Wanted.",
+        "templateUrl": "presets/gta6.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "gta6"
+      }
+    },
+    {
       "slug": "sdtbjr",
       "actionGameId": "sdtbjr",
       "presetKey": "sdtbjr",
@@ -805,7 +890,7 @@
       "actionLabel": "Sedot Banjir (Malvin Gaming)",
       "subtitle": "Simulasi Kapal Penyedot Banjir Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Flood Pumping Ship Simulator for TikTok LIVE",
-      "version": "v2.0",
+      "version": "v3.0",
       "badge": "Official Collab",
       "themeColor": "#0ea5e9",
       "accentGradient": "linear-gradient(135deg, #0ea5e9, #0369a1)",

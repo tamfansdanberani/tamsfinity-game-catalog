@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T15:59:51Z",
+  "updatedAt": "2026-12-26T08:47:13.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -1066,118 +1066,6 @@
         "preserveIfExists": [],
         "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
         "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
-      }
-    },
-    {
-      "slug": "l4d2",
-      "actionGameId": "l4d2",
-      "presetKey": "l4d2",
-      "enabled": true,
-      "order": 11,
-      "name": "Left 4 Dead 2 | Tamsfinity Edition",
-      "actionLabel": "Left 4 Dead 2 | Tamsfinity Edition",
-      "subtitle": "Interactive TikTok LIVE Mod (48 Chaos & Helper Actions)",
-      "subtitleEn": "Interactive TikTok LIVE Mod (48 Chaos & Helper Actions)",
-      "version": "v1.0.0",
-      "badge": "Official Mod",
-      "themeColor": "#ef4444",
-      "accentGradient": "linear-gradient(135deg, #dc2626, #991b1b)",
-      "headerBackground": "linear-gradient(135deg, rgba(69, 10, 10, 0.90) 0%, rgba(17, 24, 39, 0.85) 50%, rgba(56, 12, 14, 0.90) 100%)",
-      "iconUrl": "assets/l4d2-icon.jpg",
-      "bannerUrl": "assets/l4d2-banner.jpg",
-      "description": "Mod interaktif Left 4 Dead 2 eksklusif TikTok LIVE! 48 aksi chaos & helper: Tank, Double Tank, Witch Party, Special Squad, Mega Horde, Uncommon Zombies, Low Gravity, Turbo Speed, Freeze, Fire Ring, HUD Donor In-Game & 100% VAC-Safe (-insecure).",
-      "descriptionEn": "Exclusive Left 4 Dead 2 interactive mod for TikTok LIVE! 48 chaos & helper actions: Tank, Double Tank, Witch Party, Special Squad, Mega Horde, Uncommon Zombies, Low Gravity, Turbo Speed, Freeze, Fire Ring, In-Game Donor HUD & 100% VAC-Safe (-insecure).",
-      "features": [
-        "48 Aksi Chaos, Boss, Uncommon & Helper",
-        "HUD Donor & Timer In-Game + SFX",
-        "Login Lisensi In-Game [F11]",
-        "100% VAC-Safe (-insecure VDF Plugin)"
-      ],
-      "featuresEn": [
-        "48 Chaos, Boss, Uncommon & Helper Actions",
-        "In-Game Donor HUD, Timers & SFX",
-        "In-Game License Menu [F11]",
-        "100% VAC-Safe (-insecure VDF Plugin)"
-      ],
-      "license": {
-        "mode": "gamedev",
-        "gamedevSlug": "l4d2",
-        "bundleSlug": "",
-        "hideStandaloneCard": false,
-        "_hideStandaloneCardExplicit": false,
-        "freeLabel": "Gratis / Free Mod",
-        "freeLabelEn": "Free Mod",
-        "loginInstruction": "Masukkan <b>Email & Password</b> akun lisensi mod Left 4 Dead 2 Anda langsung di menu in-game <b>[F11]</b>.",
-        "successInstruction": "Jalankan <b>Left 4 Dead 2 (-insecure)</b> lalu tekan <b>[F11]</b> di dalam game untuk login.",
-        "tiers": [
-          {
-            "id": "30d",
-            "name": "Langganan 30 Hari",
-            "nameEn": "30-Day Subscription",
-            "tag": "BULANAN",
-            "tagEn": "MONTHLY",
-            "sub": "Akses penuh 30 hari",
-            "subEn": "Full access for 30 days",
-            "defaultPrice": 100000
-          }
-        ]
-      },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/l4d2-v1.0.0/L4D2_Tamsfinity_Mod_Customer.zip",
-      "downloadComingSoon": false,
-      "webhook": {
-        "enabled": true,
-        "defaultHost": "http://127.0.0.1:6804",
-        "urlStyle": "query_spawn",
-        "includeCountQuery": true,
-        "defaultCommand": "spawn_tank",
-        "avatarProxyFormat": "none",
-        "durationCommands": []
-      },
-      "installer": {
-        "enabled": true,
-        "type": "game_mod",
-        "githubRepo": "",
-        "assetName": "L4D2_Tamsfinity_Mod_Customer.zip",
-        "targetExe": "left4dead2.exe",
-        "processNames": [
-          "left4dead2.exe"
-        ],
-        "launchExe": "Mulai-L4D2-Tamsfinity.exe",
-        "launchLabel": "Mainkan L4D2 Mod (-insecure)",
-        "launchLabelEn": "Play L4D2 Mod (-insecure)",
-        "detect": {
-          "steamAppIds": [
-            "550"
-          ],
-          "steamFolderNames": [
-            "Left 4 Dead 2"
-          ],
-          "epicKeywords": [],
-          "registryKeys": [],
-          "registryValue": "",
-          "commonPaths": [
-            "Program Files (x86)\\Steam\\steamapps\\common\\Left 4 Dead 2",
-            "SteamLibrary\\steamapps\\common\\Left 4 Dead 2"
-          ]
-        },
-        "prerequisites": [],
-        "preserveIfExists": [],
-        "notes": "Otomatis memasang plugin VDF, VScript 48 aksi, dan launcher -insecure 100% VAC-safe.",
-        "notesEn": "Automatically installs VDF plugin, 48-action VScript, and 100% VAC-safe -insecure launcher."
-      },
-      "commandsUrl": "commands/l4d2.json",
-      "preset": {
-        "enabled": true,
-        "profileName": "L4D2xTamsfinity",
-        "title": "Left 4 Dead 2 | Tamsfinity Edition",
-        "badge": "8 Actions & 8 Events",
-        "icon": "skull",
-        "accentColor": "#ef4444",
-        "description": "Preset TikTok LIVE Left 4 Dead 2: 100 Likes (Panic Horde), Rose (Boomer), Finger Heart (Slap ke Langit), Rosa (Full Heal), Doughnut (Witch), Perfume (Special Squad), Money Gun (Tank Boss) & Galaxy (Double Tank).",
-        "descriptionEn": "TikTok LIVE Left 4 Dead 2 preset: 100 Likes (Panic Horde), Rose (Boomer), Finger Heart (Slap Sky), Rosa (Full Heal), Doughnut (Witch), Perfume (Special Squad), Money Gun (Tank Boss) & Galaxy (Double Tank).",
-        "templateUrl": "presets/l4d2.json",
-        "templateFallbackUrl": "",
-        "localTemplateKey": "l4d2"
       }
     }
   ],

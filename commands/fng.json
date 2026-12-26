@@ -48,6 +48,18 @@
     "group": "Gameplay"
   },
   {
+    "value": "daging_kecil",
+    "label": "🥩 Beri Makan / Daging Kecil",
+    "color": "#fca5a5",
+    "group": "Gameplay"
+  },
+  {
+    "value": "daging_besar",
+    "label": "🍖 Beri Makan / Daging Besar",
+    "color": "#dc2626",
+    "group": "Gameplay"
+  },
+  {
     "value": "scan_daging",
     "label": "🔍 Scan Daging Sekitar",
     "color": "#fb923c",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T08:47:13.000Z",
+  "updatedAt": "2026-12-26T16:30:25.281Z",
   "games": [
     {
       "slug": "mbg",
@@ -12,7 +12,7 @@
       "actionLabel": "MBG (Malvin Gaming)",
       "subtitle": "Game Balap & Dorong Mobil Interaktif",
       "subtitleEn": "Interactive Car Racing & Pushing Game",
-      "version": "v2.0",
+      "version": "v2.1.0",
       "badge": "Official Collab",
       "themeColor": "#00d2ff",
       "accentGradient": "linear-gradient(135deg, #00d2ff, #0070f3)",
@@ -61,7 +61,7 @@
         "bundleSlug": "malvin-pass",
         "hideStandaloneCard": true
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/mbg-v2.0.0/MBG_v2_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/mbg-v2.1.0/MBG_v2_Tamsfinity_Customer.zip",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6801",
         "urlStyle": "path_count",
@@ -121,7 +121,7 @@
       "actionLabel": "Red Dead Redemption 2 (Tams_Tamsfinity)",
       "subtitle": "Red Dead Redemption 2 Interactive Live Mod",
       "subtitleEn": "Red Dead Redemption 2 Interactive Live Mod",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "badge": "Official Mod",
       "themeColor": "#ef4444",
       "accentGradient": "linear-gradient(135deg, #dc2626, #b91c1c)",
@@ -160,7 +160,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rdr2-v1.0.0/RDR2_Tamsfinity_Mod_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rdr2-v1.1.0/RDR2_Tamsfinity_Mod_Customer.zip",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6802",
         "urlStyle": "query_spawn",
@@ -243,7 +243,7 @@
       "actionLabel": "Feed and Grow: Fish (Tamsfinity Edition)",
       "subtitle": "Official Mod & Spawner · Tamsfinity Edition",
       "subtitleEn": "Official Mod & Spawner · Tamsfinity Edition",
-      "version": "v1.0 Offline",
+      "version": "v1.1.0",
       "badge": "Official Collab",
       "themeColor": "#38bdf8",
       "accentGradient": "linear-gradient(135deg, #0284c7, #0369a1)",
@@ -284,7 +284,7 @@
         "bundleSlug": "malvin-pass",
         "hideStandaloneCard": true
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/fng-v1.0.0/FeedGrowFish_Tamsfinity_Mod.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/fng-v1.1.0/FeedGrowFish_Tamsfinity_Mod.zip",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6722",
         "urlStyle": "path_count",
@@ -348,7 +348,7 @@
       "actionLabel": "Downhill Domination | Tamsfinity Edition",
       "subtitle": "Downhill Domination PC Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Downhill Domination PC for TikTok LIVE",
-      "version": "v0.7.13",
+      "version": "v0.8.0",
       "badge": "Official Collab",
       "themeColor": "#f97316",
       "accentGradient": "linear-gradient(135deg, #f97316, #ea580c)",
@@ -391,7 +391,7 @@
         "bundleSlug": "malvin-pass",
         "hideStandaloneCard": true
       },
-      "downloadUrl": "https://www.mediafire.com/file/4k0q1cn86cjyl7k/Downhill-Domination-Tamsfinity-Edition.zip/file",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/downhill-v0.8.0/Downhill_Domination_Tamsfinity_Customer.zip",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6805",
         "urlStyle": "query_spawn",
@@ -411,6 +411,35 @@
         "description": "Preset lengkap 20 Aksi & 20 Event Downhill Domination: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (Rusa 3D), HOLLY DEER (Rusa 3D), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Karakter Controls.",
         "descriptionEn": "Complete 20 Actions & 20 Events Downhill Domination preset: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (3D Deer), HOLLY DEER (3D Deer), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Character Controls.",
         "templateUrl": "presets/downhill.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "Downhill_Domination_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "Downhill Domination - Tamsfinity Edition.exe",
+          "dhd64.exe"
+        ],
+        "launchExe": "Downhill Domination - Tamsfinity Edition.exe",
+        "launchLabel": "Mainkan Downhill Domination",
+        "launchLabelEn": "Play Downhill Domination",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "Profil-Semua-Terbuka/saves"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Save memory card tetap aman saat update.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Memory card saves are preserved on updates."
       }
     },
     {
@@ -423,7 +452,7 @@
       "actionLabel": "Resident Evil 9 (Requiem) | Tamsfinity Edition",
       "subtitle": "Resident Evil 9 Requiem Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Resident Evil 9 Requiem for TikTok LIVE",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "badge": "Official Mod",
       "themeColor": "#dc2626",
       "accentGradient": "linear-gradient(135deg, #dc2626, #991b1b)",
@@ -467,7 +496,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/re9-v1.0.0/RE9_Tamsfinity_Requiem_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/re9-v1.1.0/RE9_Tamsfinity_Requiem_Customer.zip",
       "downloadComingSoon": false,
       "webhook": {
         "enabled": true,
@@ -603,7 +632,7 @@
       "actionLabel": "Sawit Simulator (Malvin Gaming)",
       "subtitle": "Simulasi Kebun Sawit Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Palm Oil Plantation Simulator for TikTok LIVE",
-      "version": "v4.1",
+      "version": "v4.2",
       "badge": "Official Collab",
       "themeColor": "#22c55e",
       "accentGradient": "linear-gradient(135deg, #22c55e, #15803d)",
@@ -644,7 +673,7 @@
         "bundleSlug": "malvin-pass",
         "hideStandaloneCard": true
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sawit-v4.1/SawitSimulator_Tamsfinity_Customer_v4.1.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sawit-v4.2/SawitSimulator_Tamsfinity_Customer_v4.2.zip",
       "webhook": {
         "defaultHost": "http://127.0.0.1:6809",
         "urlStyle": "query_spawn",
@@ -670,7 +699,7 @@
         "enabled": true,
         "type": "standalone",
         "githubRepo": "",
-        "assetName": "SawitSimulator_Tamsfinity_Customer_v4.1.zip",
+        "assetName": "SawitSimulator_Tamsfinity_Customer_v4.2.zip",
         "targetExe": "",
         "processNames": [
           "SawitSimulator.exe"
@@ -702,7 +731,7 @@
       "actionLabel": "GTA V Interactive (Malvin Gaming)",
       "subtitle": "Grand Theft Auto V Interactive Live Mod",
       "subtitleEn": "Grand Theft Auto V Interactive Live Mod",
-      "version": "v1.1.3",
+      "version": "v1.2.0",
       "badge": "Official Collab",
       "themeColor": "#f59e0b",
       "accentGradient": "linear-gradient(135deg, #f59e0b, #d97706)",
@@ -743,7 +772,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-v1.1.3/GTAV_Tamsfinity_Mod_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-v1.2.0/GTAV_Tamsfinity_Mod_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,
@@ -976,7 +1005,7 @@
       "actionLabel": "Sedot Banjir (Malvin Gaming)",
       "subtitle": "Simulasi Kapal Penyedot Banjir Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Flood Pumping Ship Simulator for TikTok LIVE",
-      "version": "v3.1",
+      "version": "v3.2",
       "badge": "Official Collab",
       "themeColor": "#0ea5e9",
       "accentGradient": "linear-gradient(135deg, #0ea5e9, #0369a1)",
@@ -1017,7 +1046,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v3.1/SedotBanjir_Tamsfinity_Customer_v3.1.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v3.2/SedotBanjir_Tamsfinity_Customer_v3.2.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6821",
@@ -1046,7 +1075,7 @@
         "enabled": true,
         "type": "standalone",
         "githubRepo": "",
-        "assetName": "SedotBanjir_Tamsfinity_Customer_v3.1.zip",
+        "assetName": "SedotBanjir_Tamsfinity_Customer_v3.2.zip",
         "targetExe": "",
         "processNames": [
           "SedotBanjir.exe"
@@ -1064,6 +1093,117 @@
         },
         "prerequisites": [],
         "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      }
+    },
+    {
+      "slug": "arena-jagoan",
+      "actionGameId": "arena-jagoan",
+      "presetKey": "arena-jagoan",
+      "enabled": true,
+      "order": 10,
+      "name": "Arena Jagoan | Tamsfinity Original",
+      "actionLabel": "Arena Jagoan (Original Tamsfinity)",
+      "subtitle": "Duel 3D Juara Bertahan Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive 3D King-of-the-Ring for TikTok LIVE",
+      "version": "v0.3.1",
+      "badge": "Original",
+      "themeColor": "#ffc53d",
+      "accentGradient": "linear-gradient(135deg, #ffc53d, #e8413a)",
+      "headerBackground": "linear-gradient(135deg, rgba(58, 24, 66, 0.92) 0%, rgba(28, 16, 48, 0.88) 50%, rgba(120, 34, 40, 0.90) 100%)",
+      "iconUrl": "assets/arena-jagoan-icon.png",
+      "bannerUrl": "",
+      "description": "Game duel 3D orisinal Tamsfinity untuk TikTok LIVE! Penonton naik ring sebagai jagoan, gift menambah nyawa dan senjata, dan juara bertahan selama HP-nya tersisa.",
+      "descriptionEn": "Tamsfinity's original 3D duel game for TikTok LIVE! Viewers enter the ring as fighters, gifts add health and weapons, and the champion stays on while their HP lasts.",
+      "features": [
+        "Juara Bertahan 1 vs 1 Otomatis",
+        "12 Karakter 3D Orisinal + Sinematik Jurus",
+        "Audio & Musik Bebas Hak Cipta",
+        "3 Senjata, Perisai, Mode Sultan & Webhook HMAC"
+      ],
+      "featuresEn": [
+        "Automatic 1v1 King of the Ring",
+        "12 Original 3D Fighters + Ultimate Cinematics",
+        "Royalty-Free Procedural Audio & Music",
+        "3 Weapons, Shield, Sultan Mode & HMAC Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "arja",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi Arena Jagoan Anda.",
+        "successInstruction": "Buka <b>Arena Jagoan</b> lalu login dengan email & password akun Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/arja-v0.3.1/ArenaJagoan_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6811",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "ikut",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/arena-jagoan.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "arena-jagoan",
+        "profileName": "ArenaJagoanxTamsfinity",
+        "title": "Arena Jagoan · Tamsfinity Original",
+        "badge": "13 Actions & 15 Events",
+        "icon": "sports_mma",
+        "accentColor": "#ffc53d",
+        "description": "Preset resmi Arena Jagoan: ketik \"ikut\", tap, atau follow untuk ikut, gift untuk nyawa, senjata, perisai, Mode Sultan, dan Jurus Petir.",
+        "descriptionEn": "Official Arena Jagoan preset: comment \"join\", tap, or follow to join, gifts for health, weapons, shield, Sultan Mode, and Lightning.",
+        "templateUrl": "presets/arena-jagoan.json"
+      },
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "ArenaJagoan_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "ArenaJagoan.exe"
+        ],
+        "launchExe": "ArenaJagoan.exe",
+        "launchLabel": "Mainkan Arena Jagoan",
+        "launchLabelEn": "Play Arena Jagoan",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "config.json"
+        ],
         "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
         "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
       }

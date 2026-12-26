@@ -1,0 +1,86 @@
+[
+  {
+    "value": "ikut",
+    "label": "🥊 Ikut Bertarung",
+    "color": "#38bdf8",
+    "group": "Peserta"
+  },
+  {
+    "value": "tap",
+    "label": "👆 Tap-Tap (Ikut / Tambah HP)",
+    "color": "#38bdf8",
+    "group": "Peserta"
+  },
+  {
+    "value": "ganti_jagoan",
+    "label": "🔀 Ganti Jagoan",
+    "color": "#a3e635",
+    "group": "Peserta"
+  },
+  {
+    "value": "serobot",
+    "label": "⏫ Serobot Antrean (+100 HP)",
+    "color": "#a3e635",
+    "group": "Peserta"
+  },
+  {
+    "value": "nyawa_25",
+    "label": "❤️ Nyawa +25",
+    "color": "#22c55e",
+    "group": "Nyawa"
+  },
+  {
+    "value": "nyawa_325",
+    "label": "💚 Nyawa +325",
+    "color": "#22c55e",
+    "group": "Nyawa"
+  },
+  {
+    "value": "nyawa_1000",
+    "label": "💖 Nyawa +1000",
+    "color": "#22c55e",
+    "group": "Nyawa"
+  },
+  {
+    "value": "senjata_sendal",
+    "label": "🩴 Sendal Sakti",
+    "color": "#f97316",
+    "group": "Senjata"
+  },
+  {
+    "value": "senjata_wajan",
+    "label": "🍳 Wajan Baja",
+    "color": "#f97316",
+    "group": "Senjata"
+  },
+  {
+    "value": "senjata_palu",
+    "label": "🔨 Palu Emas",
+    "color": "#f59e0b",
+    "group": "Senjata"
+  },
+  {
+    "value": "perisai",
+    "label": "🛡️ Perisai 8 Detik",
+    "color": "#eab308",
+    "group": "Kekuatan"
+  },
+  {
+    "value": "mode_sultan",
+    "label": "👑 Mode Sultan (Raksasa, 2x)",
+    "color": "#facc15",
+    "group": "Kekuatan"
+  },
+  {
+    "value": "jurus_petir",
+    "label": "⚡ Jurus Petir (-1500 lawan)",
+    "color": "#ef4444",
+    "group": "Kekuatan"
+  },
+  {
+    "value": "reset_arena",
+    "label": "🔄 Reset Arena (Host)",
+    "color": "#94a3b8",
+    "group": "Host"
+  }
+]

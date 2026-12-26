@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T08:05:22.000Z",
+  "updatedAt": "2026-12-26T08:05:25.000Z",
   "games": [
     {
       "slug": "mbg",
@@ -896,8 +896,8 @@
       "themeColor": "#ec4899",
       "accentGradient": "linear-gradient(135deg, #ec4899, #8b5cf6)",
       "headerBackground": "linear-gradient(135deg, rgba(80, 7, 36, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(59, 7, 100, 0.90) 100%)",
-      "iconUrl": "assets/gtav-icon-v2.png",
-      "bannerUrl": "assets/gtav-banner.jpg",
+      "iconUrl": "assets/gta6-icon.jpg",
+      "bannerUrl": "assets/gta6-banner.jpg",
       "description": "Mod interaktif & Chaos GTA VI Story Mode berbasis ViceHook! Pemicu lengkap ala Leonida & Vice City: Buaya Rawa & Mutan, Beruang Hitam, Geng Cash City, Kartel, SWAT, Coast Guard, Tornado 3D, Hujan Yacht Marquis & Black Hole 3D dengan Avatar Gifter Bulat.",
       "descriptionEn": "Interactive & Chaos GTA VI Story Mode mod powered by ViceHook! Leonida & Vice City triggers: Swamp & Mutant Gators, Black Bears, Cash City Gang, Cartel, SWAT, Coast Guard, 3D Tornado, Marquis Yacht Rain & 3D Black Hole with circular gifter avatars.",
       "features": [

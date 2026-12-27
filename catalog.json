@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T06:59:35.039Z",
+  "updatedAt": "2026-12-27T14:21:11.963Z",
   "games": [
     {
       "slug": "mbg",
@@ -1319,7 +1319,7 @@
       "actionGameId": "re4",
       "presetKey": "re4",
       "enabled": true,
-      "order": 11,
+      "order": 6,
       "name": "Resident Evil 4 | Tamsfinity Edition",
       "actionLabel": "Resident Evil 4 | Tamsfinity Edition",
       "subtitle": "Resident Evil 4 Remake Interaktif TikTok LIVE",
@@ -1350,8 +1350,8 @@
       "license": {
         "mode": "gamedev",
         "gamedevSlug": "re4",
-        "bundleSlug": "malvin-pass",
-        "hideStandaloneCard": true,
+        "bundleSlug": "",
+        "hideStandaloneCard": false,
         "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi Resident Evil 4 Anda. Akun ini digunakan saat login langsung di menu in-game <b>[F5]</b>.",
         "successInstruction": "Buka game <b>Resident Evil 4</b> lalu tekan <b>[F5]</b> untuk login dengan email & password akun Tamsfinity Anda.",
         "tiers": [
@@ -1645,8 +1645,7 @@
         "sdtbjr",
         "trktmb",
         "rdr2",
-        "arena-jagoan",
-        "re4"
+        "arena-jagoan"
       ],
       "license": {
         "mode": "gamedev",

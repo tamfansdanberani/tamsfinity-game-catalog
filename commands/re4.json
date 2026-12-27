@@ -48,12 +48,6 @@
     "group": "Special Enemy"
   },
   {
-    "value": "spawn_super_salvador",
-    "label": "🔥 SUPER SALVADOR",
-    "color": "#ef4444",
-    "group": "Special Enemy"
-  },
-  {
     "value": "spawn_brute",
     "label": "🔨 BRUTE",
     "color": "#fb923c",
@@ -129,18 +123,6 @@
     "value": "spawn_saddler_final",
     "label": "👁️ SADDLER (FINAL)",
     "color": "#b91c1c",
-    "group": "Boss"
-  },
-  {
-    "value": "spawn_black_robe",
-    "label": "🦇 BLACK ROBE (PESANTA)",
-    "color": "#64748b",
-    "group": "Boss"
-  },
-  {
-    "value": "spawn_u3",
-    "label": "🦂 U-3 (FINAL FORM)",
-    "color": "#9333ea",
     "group": "Boss"
   },
   {

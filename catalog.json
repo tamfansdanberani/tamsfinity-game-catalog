@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T17:15:37.536Z",
+  "updatedAt": "2026-12-27T18:16:40.194Z",
   "games": [
     {
       "slug": "mbg",
@@ -1609,15 +1609,16 @@
         "enabled": true,
         "profileName": "RE4xTamsfinity",
         "title": "Resident Evil 4 | Tamsfinity Edition",
-        "badge": "8 Actions & 10 Events",
+        "badge": "12 Actions & 15 Events",
         "icon": "skull",
         "accentColor": "#dc2626",
-        "description": "Preset TikTok LIVE Resident Evil 4: 100 Likes/Rose (Ganado), Finger Heart (Colmillos), Rosa (Dr. Salvador), Perfume (Brute), Doughnut (Garrador), Mishka (Regenerador), Money Gun (El Gigante) & Galaxy (Saddler).",
-        "descriptionEn": "TikTok LIVE Resident Evil 4 preset: 100 Likes/Rose (Ganado), Finger Heart (Colmillos), Rosa (Dr. Salvador), Perfume (Brute), Doughnut (Garrador), Mishka (Regenerador), Money Gun (El Gigante) & Galaxy (Saddler).",
-        "templateUrl": "",
+        "description": "Preset TikTok LIVE Resident Evil 4 (Maks. 1000 Koin / Galaxy): 100 Likes/Rose (Ganado), Finger Heart (Colmillos), Rosa (Dr. Salvador), Perfume (Brute), Doughnut (Garrador), Paper Crane (Regenerador), Mishka/Confetti (Bitores Mendez), Sunglasses (Verdugo), Corgi (Krauser), Money Gun (El Gigante), Swan (Salazar) & Galaxy (Osmund Saddler).",
+        "descriptionEn": "TikTok LIVE Resident Evil 4 preset (Max 1000 Coins / Galaxy): 100 Likes/Rose (Ganado), Finger Heart (Colmillos), Rosa (Dr. Salvador), Perfume (Brute), Doughnut (Garrador), Paper Crane (Regenerador), Mishka/Confetti (Bitores Mendez), Sunglasses (Verdugo), Corgi (Krauser), Money Gun (El Gigante), Swan (Salazar) & Galaxy (Osmund Saddler).",
+        "templateUrl": "presets/re4.json",
         "templateFallbackUrl": "",
         "localTemplateKey": "re4"
-      }
+      },
+      "commandsUrl": "commands/re4.json"
     },
     {
       "slug": "panjatpinang",

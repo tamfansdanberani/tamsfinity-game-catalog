@@ -1,0 +1,284 @@
+{
+  "name": "RE4xTamsfinity",
+  "lastUpdatedAt": 1798395218000,
+  "actions": [
+    {
+      "id": "act_re4_ganado",
+      "name": "RE4: 1x GANADO (100 Likes / Rose)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_ganado",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_colmillos",
+      "name": "RE4: 1x COLMILLOS (5 Koin / Finger Heart)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_colmillos",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_salvador",
+      "name": "RE4: 1x DR. SALVADOR (10 Koin / Rosa)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_chainsaw",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_brute",
+      "name": "RE4: 1x BRUTE (20 Koin / Perfume)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_brute",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_garrador",
+      "name": "RE4: 1x GARRADOR (30 Koin / Doughnut)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_garrador",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_regenerador",
+      "name": "RE4: 1x REGENERADOR (99 Koin / Paper Crane)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_regenerador",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_mendez",
+      "name": "RE4: 1x BITORES MENDEZ (100 Koin / Mishka / Confetti)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_mendez",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_verdugo",
+      "name": "RE4: 1x VERDUGO (199 Koin / Sunglasses)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_verdugo",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_krauser",
+      "name": "RE4: 1x JACK KRAUSER (299 Koin / Corgi)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_krauser",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_gigante",
+      "name": "RE4: 1x EL GIGANTE (500 Koin / Money Gun)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_gigante",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_salazar",
+      "name": "RE4: 1x RAMON SALAZAR (699 Koin / Swan)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_salazar",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_re4_saddler",
+      "name": "RE4: 1x OSMUND SADDLER (1000 Koin / Galaxy)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": ["trigger_mbg_action"],
+      "rewards": { "addPoints": false, "removePoints": false },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "re4",
+        "mbgCommand": "spawn_saddler",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6812",
+        "mbgDuration": 3
+      }
+    }
+  ],
+  "events": [
+    { "id": "ev_re4_likes100", "enabled": true, "what": "likes", "minLikes": 100, "triggerAll": ["act_re4_ganado"] },
+    { "id": "ev_re4_rose", "enabled": true, "what": "specific_gift", "specificGift": "5655", "triggerAll": ["act_re4_ganado"] },
+    { "id": "ev_re4_fingerheart", "enabled": true, "what": "specific_gift", "specificGift": "5487", "triggerAll": ["act_re4_colmillos"] },
+    { "id": "ev_re4_rosa", "enabled": true, "what": "specific_gift", "specificGift": "8913", "triggerAll": ["act_re4_salvador"] },
+    { "id": "ev_re4_perfume", "enabled": true, "what": "specific_gift", "specificGift": "5658", "triggerAll": ["act_re4_brute"] },
+    { "id": "ev_re4_doughnut", "enabled": true, "what": "specific_gift", "specificGift": "5879", "triggerAll": ["act_re4_garrador"] },
+    { "id": "ev_re4_papercrane", "enabled": true, "what": "specific_gift", "specificGift": "5659", "triggerAll": ["act_re4_regenerador"] },
+    { "id": "ev_re4_mishka_1", "enabled": true, "what": "specific_gift", "specificGift": "5566", "triggerAll": ["act_re4_mendez"] },
+    { "id": "ev_re4_mishka_2", "enabled": true, "what": "specific_gift", "specificGift": "5582", "triggerAll": ["act_re4_mendez"] },
+    { "id": "ev_re4_confetti", "enabled": true, "what": "specific_gift", "specificGift": "5585", "triggerAll": ["act_re4_mendez"] },
+    { "id": "ev_re4_sunglasses", "enabled": true, "what": "specific_gift", "specificGift": "5509", "triggerAll": ["act_re4_verdugo"] },
+    { "id": "ev_re4_corgi", "enabled": true, "what": "specific_gift", "specificGift": "6267", "triggerAll": ["act_re4_krauser"] },
+    { "id": "ev_re4_moneygun", "enabled": true, "what": "specific_gift", "specificGift": "7168", "triggerAll": ["act_re4_gigante"] },
+    { "id": "ev_re4_swan", "enabled": true, "what": "specific_gift", "specificGift": "5897", "triggerAll": ["act_re4_salazar"] },
+    { "id": "ev_re4_galaxy", "enabled": true, "what": "specific_gift", "specificGift": "11046", "triggerAll": ["act_re4_saddler"] }
+  ],
+  "chatbot": {
+    "enabled": false,
+    "onJoinGreeting": false,
+    "greetingTemplate": "Selamat datang, {user}!",
+    "giftThankYou": false,
+    "giftTemplate": "Terima kasih untuk {gift}-nya kak {user}!",
+    "minGifterLevel": 0,
+    "requireFanBadge": false,
+    "commands": [],
+    "autoTimerIntervalMs": 900000,
+    "autoTimerMessage": "Jangan lupa tap tap layar ya!"
+  },
+  "soundAlerts": {
+    "alerts": [],
+    "settings": {
+      "enabled": true,
+      "playSimultaneously": true,
+      "firstEmoteOnly": true,
+      "maxQueue": 100
+    }
+  }
+}

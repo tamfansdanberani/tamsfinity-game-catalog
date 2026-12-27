@@ -1,0 +1,200 @@
+[
+  {
+    "value": "spawn_ganado",
+    "label": "🧟 GANADO (RANDOM)",
+    "color": "#4ade80",
+    "group": "Ganado"
+  },
+  {
+    "value": "spawn_villager",
+    "label": "👨 VILLAGER",
+    "color": "#4ade80",
+    "group": "Ganado"
+  },
+  {
+    "value": "spawn_zealot",
+    "label": "🕯️ ZEALOT",
+    "color": "#60a5fa",
+    "group": "Ganado"
+  },
+  {
+    "value": "spawn_soldier",
+    "label": "🪖 SOLDIER",
+    "color": "#86efac",
+    "group": "Ganado"
+  },
+  {
+    "value": "spawn_colmillos",
+    "label": "🐺 COLMILLOS",
+    "color": "#38bdf8",
+    "group": "Special Enemy"
+  },
+  {
+    "value": "spawn_novistador",
+    "label": "🦟 NOVISTADOR",
+    "color": "#a3e635",
+    "group": "Special Enemy"
+  },
+  {
+    "value": "spawn_plaga_spider",
+    "label": "🕷️ PLAGA SPIDER",
+    "color": "#84cc16",
+    "group": "Special Enemy"
+  },
+  {
+    "value": "spawn_chainsaw",
+    "label": "🪚 DR. SALVADOR",
+    "color": "#f97316",
+    "group": "Special Enemy"
+  },
+  {
+    "value": "spawn_super_salvador",
+    "label": "🔥 SUPER SALVADOR",
+    "color": "#ef4444",
+    "group": "Special Enemy"
+  },
+  {
+    "value": "spawn_brute",
+    "label": "🔨 BRUTE",
+    "color": "#fb923c",
+    "group": "Special Enemy"
+  },
+  {
+    "value": "spawn_garrador",
+    "label": "⚔️ GARRADOR",
+    "color": "#f43f5e",
+    "group": "Special Enemy"
+  },
+  {
+    "value": "spawn_armadura",
+    "label": "🛡️ ARMADURA",
+    "color": "#94a3b8",
+    "group": "Special Enemy"
+  },
+  {
+    "value": "spawn_regenerador",
+    "label": "🧬 REGENERADOR",
+    "color": "#a855f7",
+    "group": "Special Enemy"
+  },
+  {
+    "value": "spawn_gigante",
+    "label": "🗿 EL GIGANTE",
+    "color": "#fb7185",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_mendez",
+    "label": "🧥 BITORES MENDEZ",
+    "color": "#f472b6",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_mendez_boss",
+    "label": "🔥 MENDEZ (MUTATED)",
+    "color": "#e11d48",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_verdugo",
+    "label": "🦂 VERDUGO",
+    "color": "#c084fc",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_salazar",
+    "label": "👑 RAMON SALAZAR",
+    "color": "#ec4899",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_krauser",
+    "label": "🗡️ JACK KRAUSER",
+    "color": "#f59e0b",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_krauser_mutated",
+    "label": "🦇 KRAUSER (MUTATED)",
+    "color": "#dc2626",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_saddler",
+    "label": "👁️ OSMUND SADDLER",
+    "color": "#dc2626",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_saddler_final",
+    "label": "👁️ SADDLER (FINAL)",
+    "color": "#b91c1c",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_black_robe",
+    "label": "🦇 BLACK ROBE (PESANTA)",
+    "color": "#64748b",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_u3",
+    "label": "🦂 U-3 (FINAL FORM)",
+    "color": "#9333ea",
+    "group": "Boss"
+  },
+  {
+    "value": "spawn_random",
+    "label": "🎲 RANDOM ENEMY",
+    "color": "#22d3ee",
+    "group": "Special"
+  },
+  {
+    "value": "switch_leon",
+    "label": "🧑 PLAY AS LEON",
+    "color": "#38bdf8",
+    "group": "Character Swap"
+  },
+  {
+    "value": "switch_ashley",
+    "label": "👱‍♀️ PLAY AS ASHLEY",
+    "color": "#f472b6",
+    "group": "Character Swap"
+  },
+  {
+    "value": "switch_ada",
+    "label": "💃 PLAY AS ADA",
+    "color": "#ef4444",
+    "group": "Character Swap"
+  },
+  {
+    "value": "switch_wesker",
+    "label": "🕶️ PLAY AS WESKER",
+    "color": "#a855f7",
+    "group": "Character Swap"
+  },
+  {
+    "value": "switch_luis",
+    "label": "🧥 PLAY AS LUIS",
+    "color": "#f59e0b",
+    "group": "Character Swap"
+  },
+  {
+    "value": "switch_krauser",
+    "label": "🗡️ PLAY AS KRAUSER",
+    "color": "#fb923c",
+    "group": "Character Swap"
+  },
+  {
+    "value": "switch_hunk",
+    "label": "🎭 PLAY AS HUNK",
+    "color": "#94a3b8",
+    "group": "Character Swap"
+  },
+  {
+    "value": "switch_leon_merc",
+    "label": "🧑 PLAY AS LEON (MERC)",
+    "color": "#60a5fa",
+    "group": "Character Swap"
+  }
+]

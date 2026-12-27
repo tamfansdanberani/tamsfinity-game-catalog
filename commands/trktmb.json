@@ -1,0 +1,140 @@
+﻿[
+    {
+        "label":  "🔴 Hentakan – MERAH",
+        "color":  "#ef4444",
+        "group":  "Tim Merah",
+        "value":  "tarik_merah"
+    },
+    {
+        "label":  "🏃 Warga Ikut – MERAH",
+        "color":  "#f87171",
+        "group":  "Tim Merah",
+        "value":  "warga_merah"
+    },
+    {
+        "label":  "🍌 Lawan Terpeleset – MERAH",
+        "color":  "#fb7185",
+        "group":  "Tim Merah",
+        "value":  "licin_merah"
+    },
+    {
+        "label":  "🐃 Kerbau – MERAH",
+        "color":  "#dc2626",
+        "group":  "Tim Merah",
+        "value":  "kerbau_merah"
+    },
+    {
+        "label":  "🏘️ Sekampung – MERAH",
+        "color":  "#b91c1c",
+        "group":  "Tim Merah",
+        "value":  "sekampung_merah"
+    },
+    {
+        "label":  "👹 Raksasa – MERAH",
+        "color":  "#991b1b",
+        "group":  "Tim Merah",
+        "value":  "raksasa_merah"
+    },
+    {
+        "label":  "⚪ Hentakan – PUTIH",
+        "color":  "#e2e8f0",
+        "group":  "Tim Putih",
+        "value":  "tarik_putih"
+    },
+    {
+        "label":  "🏃 Warga Ikut – PUTIH",
+        "color":  "#cbd5e1",
+        "group":  "Tim Putih",
+        "value":  "warga_putih"
+    },
+    {
+        "label":  "🍌 Lawan Terpeleset – PUTIH",
+        "color":  "#94a3b8",
+        "group":  "Tim Putih",
+        "value":  "licin_putih"
+    },
+    {
+        "label":  "🐃 Kerbau – PUTIH",
+        "color":  "#f8fafc",
+        "group":  "Tim Putih",
+        "value":  "kerbau_putih"
+    },
+    {
+        "label":  "🏘️ Sekampung – PUTIH",
+        "color":  "#cbd5e1",
+        "group":  "Tim Putih",
+        "value":  "sekampung_putih"
+    },
+    {
+        "label":  "🗿 Raksasa – PUTIH",
+        "color":  "#ffffff",
+        "group":  "Tim Putih",
+        "value":  "raksasa_putih"
+    },
+    {
+        "label":  "🔴 Ikut Tim MERAH (Komentar)",
+        "color":  "#ef4444",
+        "group":  "Partisipasi \u0026 Dukungan",
+        "value":  "ikut_merah"
+    },
+    {
+        "label":  "⚪ Ikut Tim PUTIH (Komentar)",
+        "color":  "#e2e8f0",
+        "group":  "Partisipasi \u0026 Dukungan",
+        "value":  "ikut_putih"
+    },
+    {
+        "label":  "👏 Dukungan (Follow / Like)",
+        "color":  "#38bdf8",
+        "group":  "Partisipasi \u0026 Dukungan",
+        "value":  "dukung"
+    },
+    {
+        "label":  "🎰 Gacha Pengali",
+        "color":  "#c084fc",
+        "group":  "Gacha \u0026 Kontrol Ronde",
+        "value":  "gacha"
+    },
+    {
+        "label":  "🥇 Menang Instan – MERAH",
+        "color":  "#f87171",
+        "group":  "Gacha \u0026 Kontrol Ronde",
+        "value":  "win_merah"
+    },
+    {
+        "label":  "🥇 Menang Instan – PUTIH",
+        "color":  "#f1f5f9",
+        "group":  "Gacha \u0026 Kontrol Ronde",
+        "value":  "win_putih"
+    },
+    {
+        "label":  "🏆 MENANG + MERAH",
+        "color":  "#facc15",
+        "group":  "Gacha \u0026 Kontrol Ronde",
+        "value":  "skor_merah_plus"
+    },
+    {
+        "label":  "📉 MENANG − MERAH",
+        "color":  "#fb7185",
+        "group":  "Gacha \u0026 Kontrol Ronde",
+        "value":  "skor_merah_minus"
+    },
+    {
+        "label":  "🏆 MENANG + PUTIH",
+        "color":  "#fde047",
+        "group":  "Gacha \u0026 Kontrol Ronde",
+        "value":  "skor_putih_plus"
+    },
+    {
+        "label":  "📉 MENANG − PUTIH",
+        "color":  "#94a3b8",
+        "group":  "Gacha \u0026 Kontrol Ronde",
+        "value":  "skor_putih_minus"
+    },
+    {
+        "label":  "🔄 Ulang Ronde",
+        "color":  "#cbd5e1",
+        "group":  "Gacha \u0026 Kontrol Ronde",
+        "value":  "restart"
+    }
+]

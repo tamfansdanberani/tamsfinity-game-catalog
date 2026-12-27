@@ -1,1360 +1,1361 @@
 {
-    "schemaVersion":  2,
-    "updatedAt":  "2026-12-26T17:53:08.000Z",
-    "games":  [
-                  {
-                      "slug":  "mbg",
-                      "actionGameId":  "mbg",
-                      "presetKey":  "mbg",
-                      "enabled":  true,
-                      "order":  1,
-                      "name":  "MBG v2 x Tamsfinity",
-                      "actionLabel":  "MBG (Malvin Gaming)",
-                      "subtitle":  "Game Balap \u0026 Dorong Mobil Interaktif",
-                      "subtitleEn":  "Interactive Car Racing \u0026 Pushing Game",
-                      "version":  "v2.1.0",
-                      "badge":  "Official Collab",
-                      "themeColor":  "#00d2ff",
-                      "accentGradient":  "linear-gradient(135deg, #00d2ff, #0070f3)",
-                      "headerBackground":  "linear-gradient(135deg, #0b1a30 0%, #1e1338 50%, #0d2836 100%)",
-                      "iconUrl":  "assets/mbg-icon.png",
-                      "bannerUrl":  "",
-                      "description":  "Game interaktif balapan paling populer di TikTok LIVE! Penonton mengirim gift untuk menerbangkan roket, ambulans, goku, luffy, dan mendorong mobil player sampai garis finish.",
-                      "descriptionEn":  "The most popular interactive racing game on TikTok LIVE! Viewers send gifts to launch rockets, ambulances, Goku, Luffy, and push players toward the finish line.",
-                      "features":  [
-                                       "34 Variasi Gift Live",
-                                       "5 Peta \u0026 Boss Khusus",
-                                       "Webhook Auto-Sync"
-                                   ],
-                      "featuresEn":  [
-                                         "34 Live Gift Variations",
-                                         "5 Special Maps \u0026 Bosses",
-                                         "Webhook Auto-Sync"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "mbg",
-                                      "loginInstruction":  "Tentukan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun game Anda. Akun ini akan digunakan saat login langsung di dalam game MBG.",
-                                      "successInstruction":  "Buka game \u003cb\u003eMBG.exe\u003c/b\u003e, klik \u003cb\u003eLogin Lisensi\u003c/b\u003e, dan masukkan akun Anda.",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "30 Hari",
-                                                        "nameEn":  "30 Days",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  150000
-                                                    },
-                                                    {
-                                                        "id":  "lifetime",
-                                                        "name":  "Permanen",
-                                                        "nameEn":  "Lifetime",
-                                                        "tag":  "BEST VALUE",
-                                                        "tagEn":  "BEST VALUE",
-                                                        "sub":  "Sekali bayar selamanya",
-                                                        "subEn":  "Pay once, keep forever",
-                                                        "defaultPrice":  300000
-                                                    }
-                                                ],
-                                      "bundleSlug":  "malvin-pass",
-                                      "hideStandaloneCard":  true
-                                  },
-                      "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/mbg-v2.1.0/MBG_v2_Tamsfinity_Customer.zip",
-                      "webhook":  {
-                                      "defaultHost":  "http://127.0.0.1:6801",
-                                      "urlStyle":  "path_count",
-                                      "includeCountQuery":  false,
-                                      "defaultCommand":  "spawn_ambulance",
-                                      "avatarProxyFormat":  "none",
-                                      "durationCommands":  [
-
-                                                           ]
-                                  },
-                      "commandsUrl":  "commands/mbg.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "profileName":  "MBGxTamsfinity",
-                                     "title":  "MBG v2 · Tamsfinity Edition",
-                                     "badge":  "37 Actions \u0026 39 Events",
-                                     "icon":  "sports_esports",
-                                     "accentColor":  "#00d2ff",
-                                     "description":  "Preset resmi terbaru MBG: 37 aksi lengkap termasuk Godzilla, Kong, Gojo, Naruto, Garuda Emas, Banteng, Pukulan Vertikal, Tendangan Swallow, hingga semua truk \u0026 boss.",
-                                     "descriptionEn":  "Latest official MBG preset: 37 full actions including Godzilla, Kong, Gojo, Naruto, Garuda Emas, Banteng, Vertical Punch, Swallow Kick, plus all trucks \u0026 bosses.",
-                                     "templateUrl":  "presets/mbg.json"
-                                 },
-                      "downloadComingSoon":  false,
-                      "installer":  {
-                                        "enabled":  true,
-                                        "type":  "standalone",
-                                        "githubRepo":  "",
-                                        "assetName":  "MBG_v2_Tamsfinity_Customer.zip",
-                                        "targetExe":  "",
-                                        "processNames":  [
-                                                             "MBG.exe"
-                                                         ],
-                                        "launchExe":  "MBG.exe",
-                                        "launchLabel":  "Mainkan MBG v2",
-                                        "launchLabelEn":  "Play MBG v2",
-                                        "detect":  {
-                                                       "steamAppIds":  [
-
-                                                                       ],
-                                                       "steamFolderNames":  [
-
-                                                                            ],
-                                                       "epicKeywords":  [
-
-                                                                        ],
-                                                       "registryKeys":  [
-
-                                                                        ],
-                                                       "registryValue":  "",
-                                                       "commonPaths":  [
-
-                                                                       ]
-                                                   },
-                                        "prerequisites":  [
-
-                                                          ],
-                                        "preserveIfExists":  [
-                                                                 "config.json"
-                                                             ],
-                                        "notes":  "Otomatis terpasang di folder TamsfinityGames \u0026 langsung bisa dimainkan 1-klik. Sesi login tersimpan aman di AppData dan update terbaru otomatis menimpa file lama.",
-                                        "notesEn":  "Automatically installs into TamsfinityGames and launches in 1 click. Login session is stored safely in AppData and future updates automatically replace old files."
-                                    }
-                  },
-                  {
-                      "slug":  "rdr2",
-                      "actionGameId":  "rdr2",
-                      "presetKey":  "rdr2",
-                      "enabled":  true,
-                      "order":  2,
-                      "name":  "RDR2 x Tamsfinity",
-                      "actionLabel":  "Red Dead Redemption 2 (Tams_Tamsfinity)",
-                      "subtitle":  "Red Dead Redemption 2 Interactive Live Mod",
-                      "subtitleEn":  "Red Dead Redemption 2 Interactive Live Mod",
-                      "version":  "v1.1.0",
-                      "badge":  "Official Mod",
-                      "themeColor":  "#ef4444",
-                      "accentGradient":  "linear-gradient(135deg, #dc2626, #b91c1c)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(69, 10, 10, 0.85) 0%, rgba(28, 12, 12, 0.75) 50%, rgba(46, 8, 8, 0.85) 100%)",
-                      "iconUrl":  "assets/rdr2-icon.jpg",
-                      "bannerUrl":  "assets/rdr2-banner.jpg",
-                      "description":  "Mod interaktif RDR2 eksklusif TikTok LIVE! Penonton mengirim gift untuk spawn 25+ jenis penjahat, beruang grizzly, ragdoll kickflip, gempa bumi, chaos doomsday, blackhole penyedot, dan kustomisasi darah Arthur via menu in-game F7.",
-                      "descriptionEn":  "Exclusive RDR2 interactive mod for TikTok LIVE! Viewers send gifts to spawn 25+ outlaws, grizzly bears, kickflip ragdolls, earthquakes, doomsday chaos, blackhole vortex, and customize Arthur stats via F7 in-game menu.",
-                      "features":  [
-                                       "25+ Karakter \u0026 Predator",
-                                       "Ragdoll, Gempa, Doomsday \u0026 Blackhole",
-                                       "In-Game F7 Menu \u0026 HUD",
-                                       "Full Interaktif TikTok"
-                                   ],
-                      "featuresEn":  [
-                                         "25+ Characters \u0026 Predators",
-                                         "Ragdoll, Earthquake, Doomsday \u0026 Blackhole",
-                                         "In-Game F7 Menu \u0026 HUD",
-                                         "Full TikTok Interactivity"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "rdr2",
-                                      "loginInstruction":  "Masukkan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun lisensi mod RDR2 Anda. Email \u0026 password ini dimasukkan langsung pada menu in-game F7.",
-                                      "successInstruction":  "Buka game \u003cb\u003eRDR2\u003c/b\u003e dan login dengan email \u0026 password akun Anda pada menu in-game [F7].",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "30 Hari",
-                                                        "nameEn":  "30 Days",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  50000
-                                                    }
-                                                ]
-                                  },
-                      "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rdr2-v1.1.0/RDR2_Tamsfinity_Mod_Customer.zip",
-                      "webhook":  {
-                                      "defaultHost":  "http://127.0.0.1:6802",
-                                      "urlStyle":  "query_spawn",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "spawn_outlaw",
-                                      "avatarProxyFormat":  "png",
-                                      "durationCommands":  [
-                                                               "godmode"
-                                                           ]
-                                  },
-                      "commandsUrl":  "commands/rdr2.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "profileName":  "RDR2xTamsfinity",
-                                     "title":  "Red Dead Redemption 2 · Tamsfinity Mod",
-                                     "badge":  "8 Actions \u0026 8 Events",
-                                     "icon":  "sports_kabaddi",
-                                     "accentColor":  "#eab308",
-                                     "description":  "Preset Red Dead Redemption 2: Spawn outlaw bersenjata, kickflip ragdoll, earthquake chaos, heal instan, hingga buff godmode kebal.",
-                                     "descriptionEn":  "Red Dead Redemption 2 preset: spawn armed outlaws, kickflip ragdoll, earthquake chaos, instant heal, and timed godmode.",
-                                     "templateUrl":  "presets/rdr2.json"
-                                 },
-                      "downloadComingSoon":  false,
-                      "installer":  {
-                                        "enabled":  true,
-                                        "type":  "game_mod",
-                                        "githubRepo":  "",
-                                        "assetName":  "RDR2_Tamsfinity_Mod_Customer.zip",
-                                        "targetExe":  "RDR2.exe",
-                                        "processNames":  [
-                                                             "RDR2.exe"
-                                                         ],
-                                        "launchExe":  "",
-                                        "launchLabel":  "Buka Aplikasi",
-                                        "launchLabelEn":  "Open App",
-                                        "detect":  {
-                                                       "steamAppIds":  [
-                                                                           "1174180"
-                                                                       ],
-                                                       "steamFolderNames":  [
-                                                                                "Red Dead Redemption 2"
-                                                                            ],
-                                                       "epicKeywords":  [
-                                                                            "reddeadredemption2",
-                                                                            "red dead redemption 2"
-                                                                        ],
-                                                       "registryKeys":  [
-                                                                            "HKLM\\SOFTWARE\\WOW6432Node\\Rockstar Games\\Red Dead Redemption 2",
-                                                                            "HKLM\\SOFTWARE\\Rockstar Games\\Red Dead Redemption 2"
-                                                                        ],
-                                                       "registryValue":  "InstallFolder",
-                                                       "commonPaths":  [
-                                                                           "Epic Games\\RedDeadRedemption2",
-                                                                           "Program Files\\Rockstar Games\\Red Dead Redemption 2",
-                                                                           "Program Files (x86)\\Steam\\steamapps\\common\\Red Dead Redemption 2",
-                                                                           "Games\\Red Dead Redemption 2"
-                                                                       ]
-                                                   },
-                                        "prerequisites":  [
-
-                                                          ],
-                                        "preserveIfExists":  [
-                                                                 "dinput8.dll",
-                                                                 "ScriptHookRDR2.dll",
-                                                                 "ScriptHookRDR2DotNet.dll",
-                                                                 "ScriptHookRDRDotNet.asi",
-                                                                 "ScriptHookRDRDotNet.ini",
-                                                                 "ScriptHookRDRNetAPI.dll"
-                                                             ],
-                                        "customObjects":  null,
-                                        "notes":  "",
-                                        "notesEn":  ""
-                                    }
-                  },
-                  {
-                      "slug":  "fng",
-                      "actionGameId":  "feedgrowfish",
-                      "presetKey":  "fng",
-                      "enabled":  true,
-                      "order":  3,
-                      "name":  "Feed and Grow: Fish · Tamsfinity Edition",
-                      "actionLabel":  "Feed and Grow: Fish (Tamsfinity Edition)",
-                      "subtitle":  "Official Mod \u0026 Spawner · Tamsfinity Edition",
-                      "subtitleEn":  "Official Mod \u0026 Spawner · Tamsfinity Edition",
-                      "version":  "v1.1.0",
-                      "badge":  "Official Collab",
-                      "themeColor":  "#38bdf8",
-                      "accentGradient":  "linear-gradient(135deg, #0284c7, #0369a1)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(8, 28, 52, 0.85) 0%, rgba(7, 16, 30, 0.75) 50%, rgba(12, 38, 70, 0.85) 100%)",
-                      "iconUrl":  "assets/fish-icon.jpg",
-                      "bannerUrl":  "assets/fish-banner.jpg",
-                      "description":  "Ubah livestream Feed and Grow Fish menjadi interaktif! Hadir dengan 69 spesies ikan unik dalam ratusan variasi level, avatar gifter in-game, serta integrasi webhook instan eksklusif Tamsfinity.",
-                      "descriptionEn":  "Turn Feed and Grow Fish livestreams interactive! Features 69 unique fish species across hundreds of level variations, in-game gifter avatars, and instant webhook sync.",
-                      "features":  [
-                                       "69 Spesies Ikan (Ratusan Level)",
-                                       "Avatar Gifter In-Game \u0026 Preset Profile",
-                                       "Eksklusif Tamsfinity Mod",
-                                       "Login Lisensi In-Game [F8]"
-                                   ],
-                      "featuresEn":  [
-                                         "69 Fish Species (100s of Levels)",
-                                         "In-Game Gifter Avatars \u0026 Presets",
-                                         "Exclusive Tamsfinity Mod",
-                                         "In-Game License Login [F8]"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "fng",
-                                      "loginInstruction":  "Tentukan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun lisensi game Anda. Akun ini digunakan saat login in-game menu F8 atau verifikasi otomatis mod.",
-                                      "successInstruction":  "Buka game \u003cb\u003eFeed and Grow: Fish\u003c/b\u003e dan login menggunakan akun Anda pada menu in-game [F8].",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "Langganan 30 Hari",
-                                                        "nameEn":  "30-Day Subscription",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  150000
-                                                    }
-                                                ],
-                                      "bundleSlug":  "malvin-pass",
-                                      "hideStandaloneCard":  true
-                                  },
-                      "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/fng-v1.1.0/FeedGrowFish_Tamsfinity_Mod.zip",
-                      "webhook":  {
-                                      "defaultHost":  "http://127.0.0.1:6722",
-                                      "urlStyle":  "path_count",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "gantiikan",
-                                      "avatarProxyFormat":  "jpg",
-                                      "durationCommands":  [
-
-                                                           ]
-                                  },
-                      "commandsUrl":  "commands/fng.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "profileName":  "FNGxTamsfinity",
-                                     "title":  "Feed \u0026 Grow Fish · Tamsfinity Edition",
-                                     "badge":  "39 Actions \u0026 39 Events",
-                                     "icon":  "set_meal",
-                                     "accentColor":  "#38bdf8",
-                                     "description":  "Preset terlengkap: Spawn 69 spesies ikan \u0026 variasi level, gift daging proporsional, avatar gifter in-game, kontrol level, dan cheat ikan.",
-                                     "descriptionEn":  "Complete preset: spawn 69 fish species \u0026 level variations, proportional meat gifts, in-game gifter avatars, and level controls.",
-                                     "templateUrl":  "presets/fng.json"
-                                 },
-                      "downloadComingSoon":  false,
-                      "installer":  {
-                                        "enabled":  true,
-                                        "type":  "standalone",
-                                        "githubRepo":  "",
-                                        "assetName":  "FeedGrowFish_Tamsfinity_Mod.zip",
-                                        "targetExe":  "",
-                                        "processNames":  [
-                                                             "Mulai-Game-Tamsfinity-x-MalvinGaming.exe",
-                                                             "Feed and Grow.exe",
-                                                             "game_engine.dat"
-                                                         ],
-                                        "launchExe":  "Mulai-Game-Tamsfinity-x-MalvinGaming.exe",
-                                        "launchLabel":  "Mainkan Feed \u0026 Grow Fish",
-                                        "launchLabelEn":  "Play Feed \u0026 Grow Fish",
-                                        "detect":  {
-                                                       "steamAppIds":  [
-
-                                                                       ],
-                                                       "steamFolderNames":  [
-
-                                                                            ],
-                                                       "epicKeywords":  [
-
-                                                                        ],
-                                                       "registryKeys":  [
-
-                                                                        ],
-                                                       "registryValue":  "",
-                                                       "commonPaths":  [
-
-                                                                       ]
-                                                   },
-                                        "prerequisites":  [
-
-                                                          ],
-                                        "preserveIfExists":  [
-                                                                 "SavesDir",
-                                                                 "Settings",
-                                                                 "UserData"
-                                                             ],
-                                        "notes":  "Otomatis terpasang di folder TamsfinityGames \u0026 langsung bisa dimainkan 1-klik. Folder SavesDir, Settings, dan UserData tetap aman saat update.",
-                                        "notesEn":  "Automatically installs into TamsfinityGames and launches in 1 click. SavesDir, Settings, and UserData are preserved on updates."
-                                    }
-                  },
-                  {
-                      "slug":  "downhill",
-                      "actionGameId":  "downhill",
-                      "presetKey":  "downhill",
-                      "enabled":  true,
-                      "order":  4,
-                      "name":  "Downhill Domination | Tamsfinity Edition",
-                      "actionLabel":  "Downhill Domination | Tamsfinity Edition",
-                      "subtitle":  "Downhill Domination PC Interaktif TikTok LIVE",
-                      "subtitleEn":  "Interactive Downhill Domination PC for TikTok LIVE",
-                      "version":  "v0.8.0",
-                      "badge":  "Official Collab",
-                      "themeColor":  "#f97316",
-                      "accentGradient":  "linear-gradient(135deg, #f97316, #ea580c)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(67, 20, 7, 0.88) 0%, rgba(28, 16, 10, 0.78) 50%, rgba(56, 24, 9, 0.88) 100%)",
-                      "iconUrl":  "assets/downhill-icon.jpg",
-                      "bannerUrl":  "assets/downhill-banner.jpg",
-                      "description":  "Balapan sepeda ekstrem Downhill Domination versi PC interaktif untuk TikTok LIVE! Penonton bisa kirim gift untuk SPEED UP 2X, RED BOOST, BRAKE, GRAVITY, PUSH BACKWARD (rusa 3D dorong 50m), HOLLY DEER (rusa 3D tabrak jatuh), FLY AND SPIN, BOTTLE, CHANGE CHARACTER + gaya spesial, hingga acak map.",
-                      "descriptionEn":  "Interactive Downhill Domination PC racing for TikTok LIVE! Viewers send gifts for SPEED UP 2X, RED BOOST, BRAKE, GRAVITY, PUSH BACKWARD (3D deer push), HOLLY DEER (3D deer crash), FLY AND SPIN, BOTTLE, CHANGE CHARACTER \u0026 special trick, and random maps.",
-                      "features":  [
-                                       "21 Aksi Interaktif TikTok LIVE",
-                                       "Avatar Gifter In-Game",
-                                       "Login Lisensi In-Game [F11]",
-                                       "HUD Posisi \u0026 Map [F12]",
-                                       "Spawn Rusa 3D (Push \u0026 Holly Deer)"
-                                   ],
-                      "featuresEn":  [
-                                         "21 Interactive TikTok LIVE Actions",
-                                         "In-Game Gifter Avatar",
-                                         "In-Game License Menu [F11]",
-                                         "In-Game Race HUD [F12]",
-                                         "3D Spawned Deer (Push \u0026 Holly Deer)"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "downhill",
-                                      "loginInstruction":  "Tentukan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun lisensi Downhill Anda. Akun ini digunakan saat login langsung di menu in-game \u003cb\u003e[F11]\u003c/b\u003e.",
-                                      "successInstruction":  "Buka game \u003cb\u003eDownhill Domination - Tamsfinity Edition.exe\u003c/b\u003e lalu login dengan email \u0026 password akun Anda pada menu lisensi in-game \u003cb\u003e[F11]\u003c/b\u003e.",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "Langganan 30 Hari",
-                                                        "nameEn":  "30-Day Subscription",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  100000
-                                                    }
-                                                ],
-                                      "bundleSlug":  "malvin-pass",
-                                      "hideStandaloneCard":  true
-                                  },
-                      "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/downhill-v0.8.0/Downhill_Domination_Tamsfinity_Customer.zip",
-                      "webhook":  {
-                                      "defaultHost":  "http://127.0.0.1:6805",
-                                      "urlStyle":  "query_spawn",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "spin_fly",
-                                      "avatarProxyFormat":  "png",
-                                      "durationCommands":  [
-
-                                                           ]
-                                  },
-                      "commandsUrl":  "commands/downhill.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "profileName":  "DownhillxTamsfinity",
-                                     "title":  "Downhill Domination | Tamsfinity Edition",
-                                     "badge":  "20 Actions \u0026 20 Events",
-                                     "icon":  "pedal_bike",
-                                     "accentColor":  "#f97316",
-                                     "description":  "Preset lengkap 20 Aksi \u0026 20 Event Downhill Domination: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (Rusa 3D), HOLLY DEER (Rusa 3D), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map \u0026 Karakter Controls.",
-                                     "descriptionEn":  "Complete 20 Actions \u0026 20 Events Downhill Domination preset: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (3D Deer), HOLLY DEER (3D Deer), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map \u0026 Character Controls.",
-                                     "templateUrl":  "presets/downhill.json"
-                                 },
-                      "downloadComingSoon":  false,
-                      "installer":  {
-                                        "enabled":  true,
-                                        "type":  "standalone",
-                                        "githubRepo":  "",
-                                        "assetName":  "Downhill_Domination_Tamsfinity_Customer.zip",
-                                        "targetExe":  "",
-                                        "processNames":  [
-                                                             "Downhill Domination - Tamsfinity Edition.exe",
-                                                             "dhd64.exe"
-                                                         ],
-                                        "launchExe":  "Downhill Domination - Tamsfinity Edition.exe",
-                                        "launchLabel":  "Mainkan Downhill Domination",
-                                        "launchLabelEn":  "Play Downhill Domination",
-                                        "detect":  {
-                                                       "steamAppIds":  [
-
-                                                                       ],
-                                                       "steamFolderNames":  [
-
-                                                                            ],
-                                                       "epicKeywords":  [
-
-                                                                        ],
-                                                       "registryKeys":  [
-
-                                                                        ],
-                                                       "registryValue":  "",
-                                                       "commonPaths":  [
-
-                                                                       ]
-                                                   },
-                                        "prerequisites":  [
-
-                                                          ],
-                                        "preserveIfExists":  [
-                                                                 "Profil-Semua-Terbuka/saves"
-                                                             ],
-                                        "notes":  "Otomatis terpasang di folder TamsfinityGames \u0026 langsung bisa dimainkan 1-klik. Save memory card tetap aman saat update.",
-                                        "notesEn":  "Automatically installs into TamsfinityGames and launches in 1 click. Memory card saves are preserved on updates."
-                                    }
-                  },
-                  {
-                      "slug":  "re9",
-                      "actionGameId":  "re9",
-                      "presetKey":  "re9",
-                      "enabled":  true,
-                      "order":  5,
-                      "name":  "Resident Evil 9 (Requiem) | Tamsfinity Edition",
-                      "actionLabel":  "Resident Evil 9 (Requiem) | Tamsfinity Edition",
-                      "subtitle":  "Resident Evil 9 Requiem Interaktif TikTok LIVE",
-                      "subtitleEn":  "Interactive Resident Evil 9 Requiem for TikTok LIVE",
-                      "version":  "v1.1.0",
-                      "badge":  "Official Mod",
-                      "themeColor":  "#dc2626",
-                      "accentGradient":  "linear-gradient(135deg, #dc2626, #991b1b)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(69, 10, 10, 0.90) 0%, rgba(24, 14, 16, 0.80) 50%, rgba(56, 12, 14, 0.90) 100%)",
-                      "iconUrl":  "assets/re9-icon.jpg",
-                      "bannerUrl":  "assets/re9-banner.jpg",
-                      "description":  "Spawn Zombie, Mega Horde (hingga 30x+), Licker Beta 2, The Girl, Tyrant T-501 \u0026 Victor Gideon di SEMUA area Resident Evil 9 (Requiem) via Gift TikTok LIVE!",
-                      "descriptionEn":  "Spawn Zombies, Mega Hordes (up to 30x+), Licker Beta 2, The Girl, Tyrant T-501 \u0026 Victor Gideon in ANY area of Resident Evil 9 (Requiem) via TikTok LIVE Gifts!",
-                      "features":  [
-                                       "16 Jenis Musuh Global (Random Varian \u0026 Semua Area)",
-                                       "Spawn Massal Di Luar Batas Pool (Horde/Overflow)",
-                                       "Login Lisensi In-Game [F5]",
-                                       "HUD Global Spawner \u0026 Pool Monitor"
-                                   ],
-                      "featuresEn":  [
-                                         "16 Global Enemy Triggers (Randomized Variants, Any Area)",
-                                         "Beyond-Pool Mass Spawning (Horde/Overflow)",
-                                         "In-Game License Menu [F5]",
-                                         "Clean Global Spawner \u0026 Pool HUD"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "re9",
-                                      "bundleSlug":  "",
-                                      "hideStandaloneCard":  false,
-                                      "_hideStandaloneCardExplicit":  false,
-                                      "freeLabel":  "Gratis / Free Mod",
-                                      "freeLabelEn":  "Free Mod",
-                                      "loginInstruction":  "Tentukan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun lisensi Resident Evil 9 Anda. Akun ini digunakan saat login langsung di menu in-game \u003cb\u003e[F5]\u003c/b\u003e.",
-                                      "successInstruction":  "Buka game \u003cb\u003eResident Evil 9 (Requiem)\u003c/b\u003e lalu tekan \u003cb\u003e[F5]\u003c/b\u003e untuk login dengan email \u0026 password akun Tamsfinity Anda.",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "Langganan 30 Hari",
-                                                        "nameEn":  "30-Day Subscription",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  300000
-                                                    }
-                                                ]
-                                  },
-                      "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/re9-v1.1.0/RE9_Tamsfinity_Requiem_Customer.zip",
-                      "downloadComingSoon":  false,
-                      "webhook":  {
-                                      "enabled":  true,
-                                      "defaultHost":  "http://127.0.0.1:6806",
-                                      "urlStyle":  "query_spawn",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "spawn_zombie",
-                                      "avatarProxyFormat":  "none",
-                                      "durationCommands":  [
-
-                                                           ]
-                                  },
-                      "installer":  {
-                                        "enabled":  true,
-                                        "type":  "game_mod",
-                                        "githubRepo":  "",
-                                        "assetName":  "RE9_Tamsfinity_Requiem_Customer.zip",
-                                        "targetExe":  "re9.exe",
-                                        "processNames":  [
-                                                             "re9.exe"
-                                                         ],
-                                        "detect":  {
-                                                       "steamAppIds":  [
-                                                                           "3764200"
-                                                                       ],
-                                                       "steamFolderNames":  [
-                                                                                "RESIDENT EVIL requiem BIOHAZARD requiem",
-                                                                                "Resident Evil Requiem",
-                                                                                "RE9"
-                                                                            ],
-                                                       "epicKeywords":  [
-                                                                            "resident evil requiem"
-                                                                        ],
-                                                       "registryKeys":  [
-
-                                                                        ],
-                                                       "registryValue":  "",
-                                                       "commonPaths":  [
-                                                                           "Program Files (x86)\\Steam\\steamapps\\common\\RESIDENT EVIL requiem BIOHAZARD requiem",
-                                                                           "Games\\Resident Evil Requiem"
-                                                                       ]
-                                                   },
-                                        "prerequisites":  [
-
-                                                          ],
-                                        "preserveIfExists":  [
-                                                                 "dinput8.dll"
-                                                             ],
-                                        "notes":  "Sudah termasuk REFramework (dinput8.dll), re2_fw_config.txt, 138 aset pool spawn, dan plugin Tamsfinity Requiem otomatis 1-klik.",
-                                        "notesEn":  "Includes REFramework (dinput8.dll), re2_fw_config.txt, 138 spawn pool assets, and Tamsfinity Requiem plugin automatically in 1 click."
-                                    },
-                      "commandsUrl":  "commands/re9.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "profileName":  "RE9xTamsfinity",
-                                     "title":  "Resident Evil 9 (Requiem) | Tamsfinity Edition",
-                                     "badge":  "8 Actions \u0026 10 Events",
-                                     "icon":  "skull",
-                                     "accentColor":  "#dc2626",
-                                     "description":  "Preset TikTok LIVE Resident Evil 9 (Requiem): 100 Likes/Rose (Zombie), Finger Heart (Singer), Rosa (Licker), Perfume (The Chef), Doughnut (Blister Borne), Mishka (The Chunk), Money Gun (Super Tyrant) \u0026 Galaxy (Victor Gideon).",
-                                     "descriptionEn":  "TikTok LIVE Resident Evil 9 (Requiem) preset: 100 Likes/Rose (Zombie), Finger Heart (Singer), Rosa (Licker), Perfume (The Chef), Doughnut (Blister Borne), Mishka (The Chunk), Money Gun (Super Tyrant) \u0026 Galaxy (Victor Gideon).",
-                                     "templateUrl":  "presets/re9.json",
-                                     "templateFallbackUrl":  "",
-                                     "localTemplateKey":  "re9"
-                                 }
-                  },
-                  {
-                      "slug":  "the-classrooms",
-                      "actionGameId":  "the-classrooms",
-                      "presetKey":  "the-classrooms",
-                      "enabled":  true,
-                      "order":  6,
-                      "name":  "The Classrooms | Tamsfinity Edition",
-                      "actionLabel":  "The Classrooms (Sekolah Indonesia)",
-                      "subtitle":  "Horor Sekolah Indonesia \u0026 6 Monster Custom",
-                      "subtitleEn":  "Indonesian School Horror \u0026 6 Custom Monsters",
-                      "version":  "V23",
-                      "badge":  "Official Collab",
-                      "themeColor":  "#a855f7",
-                      "accentGradient":  "linear-gradient(135deg, #9333ea, #6b21a8)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(24, 12, 42, 0.90) 0%, rgba(15, 23, 42, 0.80) 50%, rgba(36, 14, 52, 0.90) 100%)",
-                      "iconUrl":  "assets/classrooms-icon.jpg",
-                      "bannerUrl":  "assets/classrooms-banner.jpg",
-                      "description":  "Game horor The Classrooms V23 edisi Tamsfinity dengan map Story Sekolah Indonesia dan 6 monster horor custom (Poci, Kuyang, Buto Ijo, Tuyul/Grimble, Dreadfur Beast, Undead Emerald Empress) serta Custom Mode \u0026 Keybind Spawn.",
-                      "descriptionEn":  "The Classrooms V23 Tamsfinity Edition featuring the Indonesian School Story map, 6 custom horror monsters (Poci, Kuyang, Buto Ijo, Tuyul/Grimble, Dreadfur Beast, Undead Emerald Empress), plus Custom Mode \u0026 Keybind Spawn.",
-                      "features":  [
-                                       "Story: Sekolah Indonesia",
-                                       "6 Monster Horor Custom",
-                                       "Custom Mode \u0026 Keybind Spawn",
-                                       "Lisensi 1 PC \u0026 Heartbeat"
-                                   ],
-                      "featuresEn":  [
-                                         "Story: Indonesian School",
-                                         "6 Custom Horror Monsters",
-                                         "Custom Mode \u0026 Keybind Spawn",
-                                         "1-PC License \u0026 Heartbeat"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "the-classrooms",
-                                      "loginInstruction":  "Tentukan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun lisensi The Classrooms Anda. Akun ini digunakan saat login langsung di aplikasi \u003cb\u003eMAIN.exe\u003c/b\u003e (1 Lisensi = 1 PC).",
-                                      "successInstruction":  "Download \u0026 ekstrak game lalu jalankan \u003cb\u003eMAIN.exe\u003c/b\u003e dan login menggunakan email \u0026 password akun Tamsfinity Anda.",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "Langganan 30 Hari",
-                                                        "nameEn":  "30-Day Subscription",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  150000
-                                                    }
-                                                ],
-                                      "bundleSlug":  "malvin-pass",
-                                      "hideStandaloneCard":  true
-                                  },
-                      "downloadUrl":  "https://drive.google.com/file/d/1Dz7JEY7rwp6Iturayv2_ho5Qs5NACmin/view?usp=sharing",
-                      "webhook":  {
-                                      "defaultHost":  "http://127.0.0.1:6807",
-                                      "urlStyle":  "query_spawn",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "spawn",
-                                      "avatarProxyFormat":  "none",
-                                      "durationCommands":  [
-
-                                                           ]
-                                  },
-                      "commands":  [
-
-                                   ],
-                      "preset":  {
-                                     "enabled":  false
-                                 }
-                  },
-                  {
-                      "slug":  "sawit",
-                      "actionGameId":  "sawit",
-                      "presetKey":  "sawit",
-                      "enabled":  true,
-                      "order":  7,
-                      "name":  "Sawit Simulator | Tamsfinity Edition",
-                      "actionLabel":  "Sawit Simulator (Malvin Gaming)",
-                      "subtitle":  "Simulasi Kebun Sawit Interaktif TikTok LIVE",
-                      "subtitleEn":  "Interactive Palm Oil Plantation Simulator for TikTok LIVE",
-                      "version":  "v4.2",
-                      "badge":  "Official Collab",
-                      "themeColor":  "#22c55e",
-                      "accentGradient":  "linear-gradient(135deg, #22c55e, #15803d)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(14, 41, 24, 0.90) 0%, rgba(15, 23, 42, 0.85) 50%, rgba(20, 62, 34, 0.90) 100%)",
-                      "iconUrl":  "assets/sawit-icon.png",
-                      "bannerUrl":  "assets/sawit-banner.jpg",
-                      "description":  "Game simulasi kebun sawit interaktif untuk TikTok LIVE! Penonton mengirim gift untuk memanggil Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, Traktor Bahlil, Gergaji Mesin, hingga serangan Badak, Meteor, Roket S500AA, UFO, Black Hole, dan Laser Satelit.",
-                      "descriptionEn":  "Interactive palm oil plantation simulator for TikTok LIVE! Viewers send gifts to summon Motorbike Crews, Planters, Ox Carts, Phoenix, Tractor, Chainsaw, or unleash Rhinos, Meteors, S500AA Rockets, UFOs, Black Holes, and Satellite Laser.",
-                      "features":  [
-                                       "20 Aksi Interaktif TikTok LIVE",
-                                       "Avatar \u0026 Nama Gifter In-Game",
-                                       "Login Lisensi Malvin x Tamsfinity [F11]",
-                                       "Koneksi Langsung ke Tamsfinity Browser"
-                                   ],
-                      "featuresEn":  [
-                                         "20 Interactive TikTok LIVE Actions",
-                                         "In-Game Gifter Avatars \u0026 Names",
-                                         "Malvin x Tamsfinity License Login [F11]",
-                                         "Direct Tamsfinity Browser Integration"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "sawit",
-                                      "loginInstruction":  "Gunakan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun \u003cb\u003eMalvin x Tamsfinity\u003c/b\u003e Anda untuk login langsung di dalam game Sawit Simulator.",
-                                      "successInstruction":  "Buka game \u003cb\u003eSawitSimulator.exe\u003c/b\u003e dan login menggunakan email \u0026 password akun Tamsfinity Anda.",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "Langganan 30 Hari",
-                                                        "nameEn":  "30-Day Subscription",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  150000
-                                                    }
-                                                ],
-                                      "bundleSlug":  "malvin-pass",
-                                      "hideStandaloneCard":  true
-                                  },
-                      "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sawit-v4.2/SawitSimulator_Tamsfinity_Customer_v4.2.zip",
-                      "webhook":  {
-                                      "defaultHost":  "http://127.0.0.1:6809",
-                                      "urlStyle":  "query_spawn",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "rhino",
-                                      "avatarProxyFormat":  "png",
-                                      "durationCommands":  [
-
-                                                           ]
-                                  },
-                      "commandsUrl":  "commands/sawit.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "profileName":  "SawitxTamsfinity",
-                                     "title":  "Sawit Simulator · Tamsfinity Edition",
-                                     "badge":  "20 Actions · 15 Events",
-                                     "icon":  "park",
-                                     "accentColor":  "#22c55e",
-                                     "description":  "Preset resmi Sawit Simulator (Malvin Gaming): Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, Traktor Bahlil, Gergaji Mesin, Badak, Meteor, Roket S500AA, UFO, Black Hole, dan Laser Satelit.",
-                                     "descriptionEn":  "Official Sawit Simulator (Malvin Gaming) preset: Motorbike Crew, Planters, Ox Cart, Phoenix, Tractor, Chainsaw, Rhino, Meteor, S500AA Rocket, UFO, Black Hole, and Satellite Laser.",
-                                     "templateUrl":  "presets/sawit.json"
-                                 },
-                      "downloadComingSoon":  false,
-                      "installer":  {
-                                        "enabled":  true,
-                                        "type":  "standalone",
-                                        "githubRepo":  "",
-                                        "assetName":  "SawitSimulator_Tamsfinity_Customer_v4.2.zip",
-                                        "targetExe":  "",
-                                        "processNames":  [
-                                                             "SawitSimulator.exe"
-                                                         ],
-                                        "launchExe":  "SawitSimulator.exe",
-                                        "launchLabel":  "Mainkan Sawit Simulator",
-                                        "launchLabelEn":  "Play Sawit Simulator",
-                                        "detect":  {
-                                                       "steamAppIds":  [
-
-                                                                       ],
-                                                       "steamFolderNames":  [
-
-                                                                            ],
-                                                       "epicKeywords":  [
-
-                                                                        ],
-                                                       "registryKeys":  [
-
-                                                                        ],
-                                                       "registryValue":  "",
-                                                       "commonPaths":  [
-
-                                                                       ]
-                                                   },
-                                        "prerequisites":  [
-
-                                                          ],
-                                        "preserveIfExists":  [
-
-                                                             ],
-                                        "notes":  "Otomatis terpasang di folder TamsfinityGames \u0026 langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
-                                        "notesEn":  "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
-                                    }
-                  },
-                  {
-                      "slug":  "gtav",
-                      "actionGameId":  "gtav",
-                      "presetKey":  "gtav",
-                      "enabled":  true,
-                      "order":  8,
-                      "name":  "GTA V x Tamsfinity",
-                      "actionLabel":  "GTA V Interactive (Malvin Gaming)",
-                      "subtitle":  "Grand Theft Auto V Interactive Live Mod",
-                      "subtitleEn":  "Grand Theft Auto V Interactive Live Mod",
-                      "version":  "v1.2.0",
-                      "badge":  "Official Collab",
-                      "themeColor":  "#f59e0b",
-                      "accentGradient":  "linear-gradient(135deg, #f59e0b, #d97706)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(45, 28, 8, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(56, 34, 10, 0.90) 100%)",
-                      "iconUrl":  "assets/gtav-icon-v2.png",
-                      "bannerUrl":  "assets/gtav-banner.jpg",
-                      "description":  "Mod interaktif GTA V Story Mode eksklusif Tamsfinity! Penonton TikTok LIVE dapat mengirim gift untuk memicu 66 aksi chaos seperti Badut, Ranger, Bodyguard, Griefer Jesus, Tornado, Meteor, Airstrike, hingga Black Hole dengan avatar \u0026 nama gifter.",
-                      "descriptionEn":  "Exclusive GTA V Story Mode interactive mod for TikTok LIVE! Viewers send gifts to trigger 66 chaos actions including Clowns, Rangers, Bodyguards, Griefer Jesus, Tornado, Meteor, Airstrike, and Black Hole with viewer avatars.",
-                      "features":  [
-                                       "66 Aksi Chaos \u0026 Prank",
-                                       "Avatar \u0026 Nama Gifter In-Game",
-                                       "Login Lisensi In-Game [F11]",
-                                       "Webhook HMAC-SHA256 Eksklusif"
-                                   ],
-                      "featuresEn":  [
-                                         "66 Chaos \u0026 Prank Actions",
-                                         "In-Game Gifter Avatars \u0026 Names",
-                                         "In-Game License Login [F11]",
-                                         "Exclusive HMAC-SHA256 Webhook"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "gtav",
-                                      "bundleSlug":  "malvin-pass",
-                                      "hideStandaloneCard":  true,
-                                      "loginInstruction":  "Gunakan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun \u003cb\u003eMalvin x Tamsfinity\u003c/b\u003e Anda untuk login langsung dengan menekan \u003cb\u003eF11\u003c/b\u003e di dalam GTA V Story Mode.",
-                                      "successInstruction":  "Buka \u003cb\u003eGTA V Story Mode\u003c/b\u003e lalu tekan \u003cb\u003eF11\u003c/b\u003e untuk login dengan akun \u003cb\u003eMalvin x Tamsfinity\u003c/b\u003e Anda.",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "Langganan 30 Hari",
-                                                        "nameEn":  "30-Day Subscription",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  150000
-                                                    }
-                                                ]
-                                  },
-                      "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-v1.2.0/GTAV_Tamsfinity_Mod_Customer.zip",
-                      "downloadComingSoon":  false,
-                      "installer":  {
-                                        "enabled":  true,
-                                        "type":  "game_mod",
-                                        "assetName":  "GTAV_Tamsfinity_Mod_Customer.zip",
-                                        "targetExe":  "GTA5.exe",
-                                        "processNames":  [
-                                                             "GTA5.exe"
-                                                         ],
-                                        "detect":  {
-                                                       "steamAppIds":  [
-                                                                           "271590"
-                                                                       ],
-                                                       "steamFolderNames":  [
-                                                                                "Grand Theft Auto V",
-                                                                                "Grand Theft Auto V Legacy"
-                                                                            ],
-                                                       "epicKeywords":  [
-                                                                            "gtav",
-                                                                            "grand theft auto v"
-                                                                        ],
-                                                       "registryKeys":  [
-                                                                            "HKLM\\SOFTWARE\\WOW6432Node\\Rockstar Games\\Grand Theft Auto V",
-                                                                            "HKLM\\SOFTWARE\\Rockstar Games\\Grand Theft Auto V"
-                                                                        ],
-                                                       "registryValue":  "InstallFolder",
-                                                       "commonPaths":  [
-                                                                           "Epic Games\\GTAV",
-                                                                           "Program Files\\Rockstar Games\\Grand Theft Auto V",
-                                                                           "Program Files (x86)\\Steam\\steamapps\\common\\Grand Theft Auto V",
-                                                                           "Games\\Grand Theft Auto V"
-                                                                       ]
-                                                   },
-                                        "prerequisites":  [
-                                                              {
-                                                                  "file":  "ScriptHookV.dll",
-                                                                  "label":  "ScriptHookV",
-                                                                  "labelEn":  "ScriptHookV"
-                                                              },
-                                                              {
-                                                                  "file":  "dinput8.dll",
-                                                                  "label":  "ASI Loader (dinput8.dll)",
-                                                                  "labelEn":  "ASI Loader (dinput8.dll)"
-                                                              },
-                                                              {
-                                                                  "file":  "ScriptHookVDotNet.asi",
-                                                                  "label":  "ScriptHookVDotNet (.asi)",
-                                                                  "labelEn":  "ScriptHookVDotNet (.asi)"
-                                                              },
-                                                              {
-                                                                  "file":  "ScriptHookVDotNet3.dll",
-                                                                  "label":  "ScriptHookVDotNet v3",
-                                                                  "labelEn":  "ScriptHookVDotNet v3"
-                                                              }
-                                                          ],
-                                        "preserveIfExists":  [
-                                                                 "dinput8.dll",
-                                                                 "ScriptHookV.dll",
-                                                                 "ScriptHookVDotNet.asi",
-                                                                 "ScriptHookVDotNet.ini",
-                                                                 "ScriptHookVDotNet3.dll",
-                                                                 "HeapAdjuster.asi",
-                                                                 "HeapAdjuster.ini",
-                                                                 "vfs.dll",
-                                                                 "version.dll",
-                                                                 "EasyHookPatch.dll",
-                                                                 "Microsoft.Extensions.FileSystemGlobbing.dll",
-                                                                 "ModManager.Core.dll",
-                                                                 "ModManager.NativeInterop.dll",
-                                                                 "NLog.dll",
-                                                                 "lml/mods.xml",
-                                                                 "vitality.ini",
-                                                                 "scripts/wincounter.ini"
-                                                             ],
-                                        "notes":  "Sudah termasuk ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, Vitality, Win Counter, LML, dan Kandang Malvin Gaming (prop_dog_cage_02.ydr) otomatis 1-klik.",
-                                        "notesEn":  "Includes ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, Vitality, Win Counter, LML, and Malvin Gaming Cage (prop_dog_cage_02.ydr) automatically in 1 click.",
-                                        "customObjects":  {
-                                                              "enabled":  true,
-                                                              "engine":  "lml",
-                                                              "modFolderName":  "tamsfinity_custom_objects",
-                                                              "modDisplayName":  "Tamsfinity Custom Objects",
-                                                              "streamSubdir":  "stream",
-                                                              "loaderFiles":  [
-                                                                                  "vfs.dll",
-                                                                                  "version.dll"
-                                                                              ],
-                                                              "loaderDownloadUrl":  "https://www.lcpdfr.com/downloads/gta5mods/misc/25437-lennys-mod-loader/",
-                                                              "supportedExtensions":  [
-                                                                                          ".ydr",
-                                                                                          ".ytd",
-                                                                                          ".yft",
-                                                                                          ".ybn",
-                                                                                          ".ydd",
-                                                                                          ".ymap",
-                                                                                          ".ytyp",
-                                                                                          ".oiv",
-                                                                                          ".zip"
-                                                                                      ],
-                                                              "packs":  [
-                                                                            {
-                                                                                "id":  "kandang-malvin",
-                                                                                "name":  "Kandang Malvin x Tamsfinity",
-                                                                                "nameEn":  "Malvin x Tamsfinity Cage",
-                                                                                "description":  "Banner Malvin Gaming (Depan \u0026 Belakang) \u0026 Tamsfinity Neon (Kiri \u0026 Kanan) dua muka pada prop kandang (prop_dog_cage_02.ydr).",
-                                                                                "descriptionEn":  "Double-sided Malvin Gaming (Front \u0026 Back) \u0026 Tamsfinity Neon (Left \u0026 Right) banners on cage prop (prop_dog_cage_02.ydr).",
-                                                                                "version":  "v1.1.0",
-                                                                                "files":  [
-                                                                                              "prop_dog_cage_02.ydr"
-                                                                                          ],
-                                                                                "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-objects-v1.1.0/GTAV_Kandang_Malvin_Gaming.zip",
-                                                                                "sha256":  "b9b25e56940b2296af277c82b7163d0f1ef515df49b0f2c7a2fb7d8cacdea8ca",
-                                                                                "autoInstallWithMod":  true
-                                                                            }
-                                                                        ]
-                                                          }
-                                    },
-                      "webhook":  {
-                                      "defaultHost":  "http://127.0.0.1:6721",
-                                      "urlStyle":  "query_spawn",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "spawn_ranger",
-                                      "avatarProxyFormat":  "png",
-                                      "durationCommands":  [
-
-                                                           ]
-                                  },
-                      "commandsUrl":  "commands/gtav.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "profileName":  "GTAVxTamsfinity",
-                                     "title":  "GTA V · Tamsfinity Edition",
-                                     "badge":  "39 Actions · 46 Events",
-                                     "icon":  "directions_car",
-                                     "accentColor":  "#f59e0b",
-                                     "description":  "Preset resmi GTA V Exclusive: Sapi, Badut, Salto, Ranger, Bodyguard, Anti-Gravitasi, Griefer Jesus, Kandang, Tornado, Meteor, Airstrike, Black Hole, dan Pyro Barbar.",
-                                     "descriptionEn":  "Official GTA V Exclusive preset: Cow, Clown, Salto, Ranger, Bodyguard, Launch Vehicles, Griefer Jesus, Cage, Tornado, Meteor, Airstrike, Black Hole, and Pyro Barbar.",
-                                     "templateUrl":  "presets/gtav.json"
-                                 }
-                  },
-                  {
-                      "slug":  "gta6",
-                      "actionGameId":  "gta6",
-                      "presetKey":  "gta6",
-                      "enabled":  true,
-                      "order":  9,
-                      "name":  "GTA VI x Tamsfinity",
-                      "actionLabel":  "GTA VI Chaos \u0026 Interactive",
-                      "subtitle":  "Grand Theft Auto VI Chaos Interaktif TikTok LIVE · Coming Soon",
-                      "subtitleEn":  "Interactive Grand Theft Auto VI Chaos for TikTok LIVE · Coming Soon",
-                      "version":  "Coming Soon",
-                      "badge":  "Coming Soon",
-                      "themeColor":  "#ec4899",
-                      "accentGradient":  "linear-gradient(135deg, #ec4899, #8b5cf6)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(80, 7, 36, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(59, 7, 100, 0.90) 100%)",
-                      "iconUrl":  "assets/gta6-icon.jpg",
-                      "bannerUrl":  "assets/gta6-banner.jpg",
-                      "description":  "Mod interaktif \u0026 Chaos GTA VI Story Mode berbasis ViceHook! Pemicu lengkap ala Leonida \u0026 Vice City: Buaya Rawa \u0026 Mutan, Beruang Hitam, Geng Cash City, Kartel, SWAT, Coast Guard, Tornado 3D, Hujan Yacht Marquis \u0026 Black Hole 3D dengan Avatar Gifter Bulat.",
-                      "descriptionEn":  "Interactive \u0026 Chaos GTA VI Story Mode mod powered by ViceHook! Leonida \u0026 Vice City triggers: Swamp \u0026 Mutant Gators, Black Bears, Cash City Gang, Cartel, SWAT, Coast Guard, 3D Tornado, Marquis Yacht Rain \u0026 3D Black Hole with circular gifter avatars.",
-                      "features":  [
-                                       "80+ Efek Chaos \u0026 Spawner 3D",
-                                       "Avatar Gifter Bulat + Floating Nametag",
-                                       "HUD Timer Bar In-Game",
-                                       "Webhook Lokal Port 6726"
-                                   ],
-                      "featuresEn":  [
-                                         "80+ Chaos \u0026 3D Spawner Effects",
-                                         "Circular Gifter Avatars + Floating Tags",
-                                         "In-Game Timer HUD",
-                                         "Local Webhook Port 6726"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "gta6",
-                                      "bundleSlug":  "",
-                                      "hideStandaloneCard":  false,
-                                      "_hideStandaloneCardExplicit":  false,
-                                      "freeLabel":  "Gratis / Free Mod",
-                                      "freeLabelEn":  "Free Mod",
-                                      "loginInstruction":  "Tentukan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun lisensi \u003cb\u003eGTA VI x Tamsfinity\u003c/b\u003e Anda. Akun ini digunakan saat login langsung di dalam game.",
-                                      "successInstruction":  "Buka game \u003cb\u003eGrand Theft Auto VI\u003c/b\u003e lalu login dengan email \u0026 password akun Tamsfinity Anda.",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "Langganan 30 Hari",
-                                                        "nameEn":  "30-Day Subscription",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  300000
-                                                    }
-                                                ]
-                                  },
-                      "downloadUrl":  "",
-                      "downloadComingSoon":  true,
-                      "webhook":  {
-                                      "enabled":  true,
-                                      "defaultHost":  "http://127.0.0.1:6726",
-                                      "urlStyle":  "query_spawn",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "spawn_gator",
-                                      "avatarProxyFormat":  "png",
-                                      "durationCommands":  [
-                                                               "*"
-                                                           ]
-                                  },
-                      "installer":  {
-                                        "enabled":  false
-                                    },
-                      "commandsUrl":  "commands/gta6.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "profileName":  "GTA6xTamsfinity",
-                                     "title":  "GTA VI · Tamsfinity Chaos",
-                                     "badge":  "41 Actions · 41 Events",
-                                     "icon":  "directions_car",
-                                     "accentColor":  "#ec4899",
-                                     "description":  "Preset lokal GTA VI Chaos: Buaya Rawa \u0026 Mutan, Beruang Hitam, Geng Cash City, Kartel, SWAT, Rhino Tank, Private Jet, Tornado 3D, Yacht Rain, Black Hole 3D, dan 5-Star Wanted.",
-                                     "descriptionEn":  "Local GTA VI Chaos preset: Swamp \u0026 Mutant Gators, Black Bear, Cash City Gang, Cartel, SWAT, Rhino Tank, Private Jet, 3D Tornado, Yacht Rain, 3D Black Hole, and 5-Star Wanted.",
-                                     "templateUrl":  "presets/gta6.json",
-                                     "templateFallbackUrl":  "",
-                                     "localTemplateKey":  "gta6"
-                                 }
-                  },
-                  {
-                      "slug":  "sdtbjr",
-                      "actionGameId":  "sdtbjr",
-                      "presetKey":  "sdtbjr",
-                      "enabled":  true,
-                      "order":  9,
-                      "name":  "Sedot Banjir | Tamsfinity Edition",
-                      "actionLabel":  "Sedot Banjir (Malvin Gaming)",
-                      "subtitle":  "Simulasi Kapal Penyedot Banjir Interaktif TikTok LIVE",
-                      "subtitleEn":  "Interactive Flood Pumping Ship Simulator for TikTok LIVE",
-                      "version":  "v3.3",
-                      "badge":  "Official Collab",
-                      "themeColor":  "#0ea5e9",
-                      "accentGradient":  "linear-gradient(135deg, #0ea5e9, #0369a1)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(12, 42, 64, 0.90) 0%, rgba(15, 23, 42, 0.85) 50%, rgba(14, 58, 92, 0.90) 100%)",
-                      "iconUrl":  "assets/sdtbjr-icon.png",
-                      "bannerUrl":  "assets/sdtbjr-banner.jpg",
-                      "description":  "Operasikan kapal SB-01 untuk menyedot banjir di Desa Sukamaju bersama penonton TikTok LIVE! Penonton dapat mengirim gift untuk menyedot air, memanggil UFO, Naga Air \u0026 Blackhole penyedot, memicu hujan deras, tsunami, Meteor Banjir \u0026 Portal Langit, hingga memutar gacha pengali relik.",
-                      "descriptionEn":  "Operate ship SB-01 to drain the flood in Sukamaju Village with TikTok LIVE viewers! Viewers can send gifts to drain water, summon rescue UFOs, Water Dragons \u0026 Drain Blackholes, trigger heavy rain, tsunamis, Flood Meteors \u0026 Sky Portals, and spin relic multipliers.",
-                      "features":  [
-                                       "21 Aksi Interaktif TikTok LIVE",
-                                       "Avatar \u0026 Nama Gifter In-Game",
-                                       "Login Lisensi Malvin x Tamsfinity [F11]",
-                                       "Webhook HMAC-SHA256 Resmi Tamsfinity"
-                                   ],
-                      "featuresEn":  [
-                                         "21 Interactive TikTok LIVE Actions",
-                                         "In-Game Gifter Avatars \u0026 Names",
-                                         "Malvin x Tamsfinity License Login [F11]",
-                                         "Official Tamsfinity HMAC-SHA256 Webhook"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "sdtbjr",
-                                      "bundleSlug":  "malvin-pass",
-                                      "hideStandaloneCard":  true,
-                                      "loginInstruction":  "Gunakan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun \u003cb\u003eMalvin x Tamsfinity\u003c/b\u003e Anda untuk login langsung di dalam game Sedot Banjir.",
-                                      "successInstruction":  "Buka game \u003cb\u003eSedotBanjir.exe\u003c/b\u003e dan login menggunakan email \u0026 password akun Tamsfinity Anda.",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "Langganan 30 Hari",
-                                                        "nameEn":  "30-Day Subscription",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  150000
-                                                    }
-                                                ]
-                                  },
-                      "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v3.3/SedotBanjir_Tamsfinity_Customer_v3.3.zip",
-                      "webhook":  {
-                                      "enabled":  true,
-                                      "defaultHost":  "http://127.0.0.1:6821",
-                                      "urlStyle":  "query_spawn",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "tsunami",
-                                      "avatarProxyFormat":  "none",
-                                      "durationCommands":  [
-
-                                                           ]
-                                  },
-                      "commandsUrl":  "commands/sdtbjr.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "profileName":  "SedotBanjirxTamsfinity",
-                                     "title":  "Sedot Banjir · Tamsfinity Edition",
-                                     "badge":  "16 Actions · 16 Events",
-                                     "icon":  "water",
-                                     "accentColor":  "#0ea5e9",
-                                     "description":  "Preset resmi Sedot Banjir (Malvin Gaming): Sedot Air, Pompa Portabel, Pusaran Penyedot, Blackhole Penyedot, Naga Air, UFO Penyedot, Tambah Air, Ember Air, Hujan Deras, Tsunami, Meteor Banjir, Portal Langit, Gacha Pengali Relik, dan Kontrol Ronde.",
-                                     "descriptionEn":  "Official Sedot Banjir (Malvin Gaming) preset: Drain Water, Portable Pump, Drain Vortex, Drain Blackhole, Water Dragon, Rescue UFO, Add Water, Water Bucket, Heavy Rain, Tsunami, Flood Meteor, Sky Portal, Relic Multiplier Gacha, and Round Controls.",
-                                     "templateUrl":  "presets/sdtbjr.json",
-                                     "templateFallbackUrl":  "",
-                                     "localTemplateKey":  "sdtbjr"
-                                 },
-                      "downloadComingSoon":  false,
-                      "installer":  {
-                                        "enabled":  true,
-                                        "type":  "standalone",
-                                        "githubRepo":  "",
-                                        "assetName":  "SedotBanjir_Tamsfinity_Customer_v3.3.zip",
-                                        "targetExe":  "",
-                                        "processNames":  [
-                                                             "SedotBanjir.exe"
-                                                         ],
-                                        "launchExe":  "SedotBanjir.exe",
-                                        "launchLabel":  "Mainkan Sedot Banjir",
-                                        "launchLabelEn":  "Play Sedot Banjir",
-                                        "detect":  {
-                                                       "steamAppIds":  [
-
-                                                                       ],
-                                                       "steamFolderNames":  [
-
-                                                                            ],
-                                                       "epicKeywords":  [
-
-                                                                        ],
-                                                       "registryKeys":  [
-
-                                                                        ],
-                                                       "registryValue":  "",
-                                                       "commonPaths":  [
-
-                                                                       ]
-                                                   },
-                                        "prerequisites":  [
-
-                                                          ],
-                                        "preserveIfExists":  [
-
-                                                             ],
-                                        "notes":  "Otomatis terpasang di folder TamsfinityGames \u0026 langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
-                                        "notesEn":  "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
-                                    }
-                  },
-                  {
-                      "slug":  "arena-jagoan",
-                      "actionGameId":  "arena-jagoan",
-                      "presetKey":  "arena-jagoan",
-                      "enabled":  true,
-                      "order":  10,
-                      "name":  "Arena Jagoan | Tamsfinity Original",
-                      "actionLabel":  "Arena Jagoan (Original Tamsfinity)",
-                      "subtitle":  "Duel 3D Juara Bertahan Interaktif TikTok LIVE",
-                      "subtitleEn":  "Interactive 3D King-of-the-Ring for TikTok LIVE",
-                      "version":  "v0.3.1",
-                      "badge":  "Original",
-                      "themeColor":  "#ffc53d",
-                      "accentGradient":  "linear-gradient(135deg, #ffc53d, #e8413a)",
-                      "headerBackground":  "linear-gradient(135deg, rgba(58, 24, 66, 0.92) 0%, rgba(28, 16, 48, 0.88) 50%, rgba(120, 34, 40, 0.90) 100%)",
-                      "iconUrl":  "assets/arena-jagoan-icon.png",
-                      "bannerUrl":  "",
-                      "description":  "Game duel 3D orisinal Tamsfinity untuk TikTok LIVE! Penonton naik ring sebagai jagoan, gift menambah nyawa dan senjata, dan juara bertahan selama HP-nya tersisa.",
-                      "descriptionEn":  "Tamsfinity\u0027s original 3D duel game for TikTok LIVE! Viewers enter the ring as fighters, gifts add health and weapons, and the champion stays on while their HP lasts.",
-                      "features":  [
-                                       "Juara Bertahan 1 vs 1 Otomatis",
-                                       "12 Karakter 3D Orisinal + Sinematik Jurus",
-                                       "Audio \u0026 Musik Bebas Hak Cipta",
-                                       "3 Senjata, Perisai, Mode Sultan \u0026 Webhook HMAC"
-                                   ],
-                      "featuresEn":  [
-                                         "Automatic 1v1 King of the Ring",
-                                         "12 Original 3D Fighters + Ultimate Cinematics",
-                                         "Royalty-Free Procedural Audio \u0026 Music",
-                                         "3 Weapons, Shield, Sultan Mode \u0026 HMAC Webhook"
-                                     ],
-                      "license":  {
-                                      "mode":  "gamedev",
-                                      "gamedevSlug":  "arja",
-                                      "loginInstruction":  "Tentukan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun lisensi Arena Jagoan Anda.",
-                                      "successInstruction":  "Buka \u003cb\u003eArena Jagoan\u003c/b\u003e lalu login dengan email \u0026 password akun Anda.",
-                                      "tiers":  [
-                                                    {
-                                                        "id":  "30d",
-                                                        "name":  "30 Hari",
-                                                        "nameEn":  "30 Days",
-                                                        "tag":  "BULANAN",
-                                                        "tagEn":  "MONTHLY",
-                                                        "sub":  "Akses penuh 30 hari",
-                                                        "subEn":  "Full access for 30 days",
-                                                        "defaultPrice":  150000
-                                                    },
-                                                    {
-                                                        "id":  "lifetime",
-                                                        "name":  "Permanen",
-                                                        "nameEn":  "Lifetime",
-                                                        "tag":  "BEST VALUE",
-                                                        "tagEn":  "BEST VALUE",
-                                                        "sub":  "Sekali bayar selamanya",
-                                                        "subEn":  "Pay once, keep forever",
-                                                        "defaultPrice":  300000
-                                                    }
-                                                ]
-                                  },
-                      "downloadUrl":  "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/arja-v0.3.1/ArenaJagoan_Tamsfinity_Customer.zip",
-                      "downloadComingSoon":  false,
-                      "webhook":  {
-                                      "enabled":  true,
-                                      "defaultHost":  "http://127.0.0.1:6811",
-                                      "urlStyle":  "query_spawn",
-                                      "includeCountQuery":  true,
-                                      "defaultCommand":  "ikut",
-                                      "avatarProxyFormat":  "none",
-                                      "durationCommands":  [
-
-                                                           ]
-                                  },
-                      "commandsUrl":  "commands/arena-jagoan.json",
-                      "preset":  {
-                                     "enabled":  true,
-                                     "localTemplateKey":  "arena-jagoan",
-                                     "profileName":  "ArenaJagoanxTamsfinity",
-                                     "title":  "Arena Jagoan · Tamsfinity Original",
-                                     "badge":  "13 Actions \u0026 15 Events",
-                                     "icon":  "sports_mma",
-                                     "accentColor":  "#ffc53d",
-                                     "description":  "Preset resmi Arena Jagoan: ketik \"ikut\", tap, atau follow untuk ikut, gift untuk nyawa, senjata, perisai, Mode Sultan, dan Jurus Petir.",
-                                     "descriptionEn":  "Official Arena Jagoan preset: comment \"join\", tap, or follow to join, gifts for health, weapons, shield, Sultan Mode, and Lightning.",
-                                     "templateUrl":  "presets/arena-jagoan.json"
-                                 },
-                      "installer":  {
-                                        "enabled":  true,
-                                        "type":  "standalone",
-                                        "githubRepo":  "",
-                                        "assetName":  "ArenaJagoan_Tamsfinity_Customer.zip",
-                                        "targetExe":  "",
-                                        "processNames":  [
-                                                             "ArenaJagoan.exe"
-                                                         ],
-                                        "launchExe":  "ArenaJagoan.exe",
-                                        "launchLabel":  "Mainkan Arena Jagoan",
-                                        "launchLabelEn":  "Play Arena Jagoan",
-                                        "detect":  {
-                                                       "steamAppIds":  [
-
-                                                                       ],
-                                                       "steamFolderNames":  [
-
-                                                                            ],
-                                                       "epicKeywords":  [
-
-                                                                        ],
-                                                       "registryKeys":  [
-
-                                                                        ],
-                                                       "registryValue":  "",
-                                                       "commonPaths":  [
-
-                                                                       ]
-                                                   },
-                                        "prerequisites":  [
-
-                                                          ],
-                                        "preserveIfExists":  [
-                                                                 "config.json"
-                                                             ],
-                                        "notes":  "Otomatis terpasang di folder TamsfinityGames \u0026 langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
-                                        "notesEn":  "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
-                                    }
-                  }
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-27T04:46:29.830Z",
+  "games": [
+    {
+      "slug": "mbg",
+      "actionGameId": "mbg",
+      "presetKey": "mbg",
+      "enabled": true,
+      "order": 1,
+      "name": "MBG v2 x Tamsfinity",
+      "actionLabel": "MBG (Malvin Gaming)",
+      "subtitle": "Game Balap & Dorong Mobil Interaktif",
+      "subtitleEn": "Interactive Car Racing & Pushing Game",
+      "version": "v2.1.0",
+      "badge": "Official Collab",
+      "themeColor": "#00d2ff",
+      "accentGradient": "linear-gradient(135deg, #00d2ff, #0070f3)",
+      "headerBackground": "linear-gradient(135deg, #0b1a30 0%, #1e1338 50%, #0d2836 100%)",
+      "iconUrl": "assets/mbg-icon.png",
+      "bannerUrl": "",
+      "description": "Game interaktif balapan paling populer di TikTok LIVE! Penonton mengirim gift untuk menerbangkan roket, ambulans, goku, luffy, dan mendorong mobil player sampai garis finish.",
+      "descriptionEn": "The most popular interactive racing game on TikTok LIVE! Viewers send gifts to launch rockets, ambulances, Goku, Luffy, and push players toward the finish line.",
+      "features": [
+        "34 Variasi Gift Live",
+        "5 Peta & Boss Khusus",
+        "Webhook Auto-Sync"
+      ],
+      "featuresEn": [
+        "34 Live Gift Variations",
+        "5 Special Maps & Bosses",
+        "Webhook Auto-Sync"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "mbg",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun game Anda. Akun ini akan digunakan saat login langsung di dalam game MBG.",
+        "successInstruction": "Buka game <b>MBG.exe</b>, klik <b>Login Lisensi</b>, dan masukkan akun Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/mbg-v2.1.0/MBG_v2_Tamsfinity_Customer.zip",
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6801",
+        "urlStyle": "path_count",
+        "includeCountQuery": false,
+        "defaultCommand": "spawn_ambulance",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/mbg.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "MBGxTamsfinity",
+        "title": "MBG v2 · Tamsfinity Edition",
+        "badge": "37 Actions & 39 Events",
+        "icon": "sports_esports",
+        "accentColor": "#00d2ff",
+        "description": "Preset resmi terbaru MBG: 37 aksi lengkap termasuk Godzilla, Kong, Gojo, Naruto, Garuda Emas, Banteng, Pukulan Vertikal, Tendangan Swallow, hingga semua truk & boss.",
+        "descriptionEn": "Latest official MBG preset: 37 full actions including Godzilla, Kong, Gojo, Naruto, Garuda Emas, Banteng, Vertical Punch, Swallow Kick, plus all trucks & bosses.",
+        "templateUrl": "presets/mbg.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "MBG_v2_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "MBG.exe"
+        ],
+        "launchExe": "MBG.exe",
+        "launchLabel": "Mainkan MBG v2",
+        "launchLabelEn": "Play MBG v2",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "config.json"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Sesi login tersimpan aman di AppData dan update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Login session is stored safely in AppData and future updates automatically replace old files."
+      }
+    },
+    {
+      "slug": "rdr2",
+      "actionGameId": "rdr2",
+      "presetKey": "rdr2",
+      "enabled": true,
+      "order": 2,
+      "name": "RDR2 x Tamsfinity",
+      "actionLabel": "Red Dead Redemption 2 (Tams_Tamsfinity)",
+      "subtitle": "Red Dead Redemption 2 Interactive Live Mod",
+      "subtitleEn": "Red Dead Redemption 2 Interactive Live Mod",
+      "version": "v1.1.0",
+      "badge": "Official Mod",
+      "themeColor": "#ef4444",
+      "accentGradient": "linear-gradient(135deg, #dc2626, #b91c1c)",
+      "headerBackground": "linear-gradient(135deg, rgba(69, 10, 10, 0.85) 0%, rgba(28, 12, 12, 0.75) 50%, rgba(46, 8, 8, 0.85) 100%)",
+      "iconUrl": "assets/rdr2-icon.jpg",
+      "bannerUrl": "assets/rdr2-banner.jpg",
+      "description": "Mod interaktif RDR2 eksklusif TikTok LIVE! Penonton mengirim gift untuk spawn 25+ jenis penjahat, beruang grizzly, ragdoll kickflip, gempa bumi, chaos doomsday, blackhole penyedot, dan kustomisasi darah Arthur via menu in-game F7.",
+      "descriptionEn": "Exclusive RDR2 interactive mod for TikTok LIVE! Viewers send gifts to spawn 25+ outlaws, grizzly bears, kickflip ragdolls, earthquakes, doomsday chaos, blackhole vortex, and customize Arthur stats via F7 in-game menu.",
+      "features": [
+        "25+ Karakter & Predator",
+        "Ragdoll, Gempa, Doomsday & Blackhole",
+        "In-Game F7 Menu & HUD",
+        "Full Interaktif TikTok"
+      ],
+      "featuresEn": [
+        "25+ Characters & Predators",
+        "Ragdoll, Earthquake, Doomsday & Blackhole",
+        "In-Game F7 Menu & HUD",
+        "Full TikTok Interactivity"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "rdr2",
+        "loginInstruction": "Masukkan <b>Email & Password</b> akun lisensi mod RDR2 Anda. Email & password ini dimasukkan langsung pada menu in-game F7.",
+        "successInstruction": "Buka game <b>RDR2</b> dan login dengan email & password akun Anda pada menu in-game [F7].",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 50000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rdr2-v1.1.0/RDR2_Tamsfinity_Mod_Customer.zip",
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6802",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn_outlaw",
+        "avatarProxyFormat": "png",
+        "durationCommands": [
+          "godmode"
+        ]
+      },
+      "commandsUrl": "commands/rdr2.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "RDR2xTamsfinity",
+        "title": "Red Dead Redemption 2 · Tamsfinity Mod",
+        "badge": "8 Actions & 8 Events",
+        "icon": "sports_kabaddi",
+        "accentColor": "#eab308",
+        "description": "Preset Red Dead Redemption 2: Spawn outlaw bersenjata, kickflip ragdoll, earthquake chaos, heal instan, hingga buff godmode kebal.",
+        "descriptionEn": "Red Dead Redemption 2 preset: spawn armed outlaws, kickflip ragdoll, earthquake chaos, instant heal, and timed godmode.",
+        "templateUrl": "presets/rdr2.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "game_mod",
+        "githubRepo": "",
+        "assetName": "RDR2_Tamsfinity_Mod_Customer.zip",
+        "targetExe": "RDR2.exe",
+        "processNames": [
+          "RDR2.exe"
+        ],
+        "launchExe": "",
+        "launchLabel": "Buka Aplikasi",
+        "launchLabelEn": "Open App",
+        "detect": {
+          "steamAppIds": [
+            "1174180"
+          ],
+          "steamFolderNames": [
+            "Red Dead Redemption 2"
+          ],
+          "epicKeywords": [
+            "reddeadredemption2",
+            "red dead redemption 2"
+          ],
+          "registryKeys": [
+            "HKLM\\SOFTWARE\\WOW6432Node\\Rockstar Games\\Red Dead Redemption 2",
+            "HKLM\\SOFTWARE\\Rockstar Games\\Red Dead Redemption 2"
+          ],
+          "registryValue": "InstallFolder",
+          "commonPaths": [
+            "Epic Games\\RedDeadRedemption2",
+            "Program Files\\Rockstar Games\\Red Dead Redemption 2",
+            "Program Files (x86)\\Steam\\steamapps\\common\\Red Dead Redemption 2",
+            "Games\\Red Dead Redemption 2"
+          ]
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "dinput8.dll",
+          "ScriptHookRDR2.dll",
+          "ScriptHookRDR2DotNet.dll",
+          "ScriptHookRDRDotNet.asi",
+          "ScriptHookRDRDotNet.ini",
+          "ScriptHookRDRNetAPI.dll"
+        ],
+        "customObjects": null,
+        "notes": "",
+        "notesEn": ""
+      }
+    },
+    {
+      "slug": "fng",
+      "actionGameId": "feedgrowfish",
+      "presetKey": "fng",
+      "enabled": true,
+      "order": 3,
+      "name": "Feed and Grow: Fish · Tamsfinity Edition",
+      "actionLabel": "Feed and Grow: Fish (Tamsfinity Edition)",
+      "subtitle": "Official Mod & Spawner · Tamsfinity Edition",
+      "subtitleEn": "Official Mod & Spawner · Tamsfinity Edition",
+      "version": "v1.1.0",
+      "badge": "Official Collab",
+      "themeColor": "#38bdf8",
+      "accentGradient": "linear-gradient(135deg, #0284c7, #0369a1)",
+      "headerBackground": "linear-gradient(135deg, rgba(8, 28, 52, 0.85) 0%, rgba(7, 16, 30, 0.75) 50%, rgba(12, 38, 70, 0.85) 100%)",
+      "iconUrl": "assets/fish-icon.jpg",
+      "bannerUrl": "assets/fish-banner.jpg",
+      "description": "Ubah livestream Feed and Grow Fish menjadi interaktif! Hadir dengan 69 spesies ikan unik dalam ratusan variasi level, avatar gifter in-game, serta integrasi webhook instan eksklusif Tamsfinity.",
+      "descriptionEn": "Turn Feed and Grow Fish livestreams interactive! Features 69 unique fish species across hundreds of level variations, in-game gifter avatars, and instant webhook sync.",
+      "features": [
+        "69 Spesies Ikan (Ratusan Level)",
+        "Avatar Gifter In-Game & Preset Profile",
+        "Eksklusif Tamsfinity Mod",
+        "Login Lisensi In-Game [F8]"
+      ],
+      "featuresEn": [
+        "69 Fish Species (100s of Levels)",
+        "In-Game Gifter Avatars & Presets",
+        "Exclusive Tamsfinity Mod",
+        "In-Game License Login [F8]"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "fng",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi game Anda. Akun ini digunakan saat login in-game menu F8 atau verifikasi otomatis mod.",
+        "successInstruction": "Buka game <b>Feed and Grow: Fish</b> dan login menggunakan akun Anda pada menu in-game [F8].",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/fng-v1.1.0/FeedGrowFish_Tamsfinity_Mod.zip",
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6722",
+        "urlStyle": "path_count",
+        "includeCountQuery": true,
+        "defaultCommand": "gantiikan",
+        "avatarProxyFormat": "jpg",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/fng.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "FNGxTamsfinity",
+        "title": "Feed & Grow Fish · Tamsfinity Edition",
+        "badge": "39 Actions & 39 Events",
+        "icon": "set_meal",
+        "accentColor": "#38bdf8",
+        "description": "Preset terlengkap: Spawn 69 spesies ikan & variasi level, gift daging proporsional, avatar gifter in-game, kontrol level, dan cheat ikan.",
+        "descriptionEn": "Complete preset: spawn 69 fish species & level variations, proportional meat gifts, in-game gifter avatars, and level controls.",
+        "templateUrl": "presets/fng.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "FeedGrowFish_Tamsfinity_Mod.zip",
+        "targetExe": "",
+        "processNames": [
+          "Mulai-Game-Tamsfinity-x-MalvinGaming.exe",
+          "Feed and Grow.exe",
+          "game_engine.dat"
+        ],
+        "launchExe": "Mulai-Game-Tamsfinity-x-MalvinGaming.exe",
+        "launchLabel": "Mainkan Feed & Grow Fish",
+        "launchLabelEn": "Play Feed & Grow Fish",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "SavesDir",
+          "Settings",
+          "UserData"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Folder SavesDir, Settings, dan UserData tetap aman saat update.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. SavesDir, Settings, and UserData are preserved on updates."
+      }
+    },
+    {
+      "slug": "downhill",
+      "actionGameId": "downhill",
+      "presetKey": "downhill",
+      "enabled": true,
+      "order": 4,
+      "name": "Downhill Domination | Tamsfinity Edition",
+      "actionLabel": "Downhill Domination | Tamsfinity Edition",
+      "subtitle": "Downhill Domination PC Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive Downhill Domination PC for TikTok LIVE",
+      "version": "v0.8.0",
+      "badge": "Official Collab",
+      "themeColor": "#f97316",
+      "accentGradient": "linear-gradient(135deg, #f97316, #ea580c)",
+      "headerBackground": "linear-gradient(135deg, rgba(67, 20, 7, 0.88) 0%, rgba(28, 16, 10, 0.78) 50%, rgba(56, 24, 9, 0.88) 100%)",
+      "iconUrl": "assets/downhill-icon.jpg",
+      "bannerUrl": "assets/downhill-banner.jpg",
+      "description": "Balapan sepeda ekstrem Downhill Domination versi PC interaktif untuk TikTok LIVE! Penonton bisa kirim gift untuk SPEED UP 2X, RED BOOST, BRAKE, GRAVITY, PUSH BACKWARD (rusa 3D dorong 50m), HOLLY DEER (rusa 3D tabrak jatuh), FLY AND SPIN, BOTTLE, CHANGE CHARACTER + gaya spesial, hingga acak map.",
+      "descriptionEn": "Interactive Downhill Domination PC racing for TikTok LIVE! Viewers send gifts for SPEED UP 2X, RED BOOST, BRAKE, GRAVITY, PUSH BACKWARD (3D deer push), HOLLY DEER (3D deer crash), FLY AND SPIN, BOTTLE, CHANGE CHARACTER & special trick, and random maps.",
+      "features": [
+        "21 Aksi Interaktif TikTok LIVE",
+        "Avatar Gifter In-Game",
+        "Login Lisensi In-Game [F11]",
+        "HUD Posisi & Map [F12]",
+        "Spawn Rusa 3D (Push & Holly Deer)"
+      ],
+      "featuresEn": [
+        "21 Interactive TikTok LIVE Actions",
+        "In-Game Gifter Avatar",
+        "In-Game License Menu [F11]",
+        "In-Game Race HUD [F12]",
+        "3D Spawned Deer (Push & Holly Deer)"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "downhill",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi Downhill Anda. Akun ini digunakan saat login langsung di menu in-game <b>[F11]</b>.",
+        "successInstruction": "Buka game <b>Downhill Domination - Tamsfinity Edition.exe</b> lalu login dengan email & password akun Anda pada menu lisensi in-game <b>[F11]</b>.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 100000
+          }
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/downhill-v0.8.0/Downhill_Domination_Tamsfinity_Customer.zip",
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6805",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spin_fly",
+        "avatarProxyFormat": "png",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/downhill.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "DownhillxTamsfinity",
+        "title": "Downhill Domination | Tamsfinity Edition",
+        "badge": "20 Actions & 20 Events",
+        "icon": "pedal_bike",
+        "accentColor": "#f97316",
+        "description": "Preset lengkap 20 Aksi & 20 Event Downhill Domination: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (Rusa 3D), HOLLY DEER (Rusa 3D), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Karakter Controls.",
+        "descriptionEn": "Complete 20 Actions & 20 Events Downhill Domination preset: SPEED UP 2X, RED BOOST, BRAKE, SLOW MOTION, BOTTLE, GRAVITY, PUSH BACKWARD (3D Deer), HOLLY DEER (3D Deer), FLY AND SPIN, 360 CAM, RANDOM TELEPORT, Map & Character Controls.",
+        "templateUrl": "presets/downhill.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "Downhill_Domination_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "Downhill Domination - Tamsfinity Edition.exe",
+          "dhd64.exe"
+        ],
+        "launchExe": "Downhill Domination - Tamsfinity Edition.exe",
+        "launchLabel": "Mainkan Downhill Domination",
+        "launchLabelEn": "Play Downhill Domination",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "Profil-Semua-Terbuka/saves"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Save memory card tetap aman saat update.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Memory card saves are preserved on updates."
+      }
+    },
+    {
+      "slug": "re9",
+      "actionGameId": "re9",
+      "presetKey": "re9",
+      "enabled": true,
+      "order": 5,
+      "name": "Resident Evil 9 (Requiem) | Tamsfinity Edition",
+      "actionLabel": "Resident Evil 9 (Requiem) | Tamsfinity Edition",
+      "subtitle": "Resident Evil 9 Requiem Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive Resident Evil 9 Requiem for TikTok LIVE",
+      "version": "v1.1.0",
+      "badge": "Official Mod",
+      "themeColor": "#dc2626",
+      "accentGradient": "linear-gradient(135deg, #dc2626, #991b1b)",
+      "headerBackground": "linear-gradient(135deg, rgba(69, 10, 10, 0.90) 0%, rgba(24, 14, 16, 0.80) 50%, rgba(56, 12, 14, 0.90) 100%)",
+      "iconUrl": "assets/re9-icon.jpg",
+      "bannerUrl": "assets/re9-banner.jpg",
+      "description": "Spawn Zombie, Mega Horde (hingga 30x+), Licker Beta 2, The Girl, Tyrant T-501 & Victor Gideon di SEMUA area Resident Evil 9 (Requiem) via Gift TikTok LIVE!",
+      "descriptionEn": "Spawn Zombies, Mega Hordes (up to 30x+), Licker Beta 2, The Girl, Tyrant T-501 & Victor Gideon in ANY area of Resident Evil 9 (Requiem) via TikTok LIVE Gifts!",
+      "features": [
+        "16 Jenis Musuh Global (Random Varian & Semua Area)",
+        "Spawn Massal Di Luar Batas Pool (Horde/Overflow)",
+        "Login Lisensi In-Game [F5]",
+        "HUD Global Spawner & Pool Monitor"
+      ],
+      "featuresEn": [
+        "16 Global Enemy Triggers (Randomized Variants, Any Area)",
+        "Beyond-Pool Mass Spawning (Horde/Overflow)",
+        "In-Game License Menu [F5]",
+        "Clean Global Spawner & Pool HUD"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "re9",
+        "bundleSlug": "",
+        "hideStandaloneCard": false,
+        "_hideStandaloneCardExplicit": false,
+        "freeLabel": "Gratis / Free Mod",
+        "freeLabelEn": "Free Mod",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi Resident Evil 9 Anda. Akun ini digunakan saat login langsung di menu in-game <b>[F5]</b>.",
+        "successInstruction": "Buka game <b>Resident Evil 9 (Requiem)</b> lalu tekan <b>[F5]</b> untuk login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/re9-v1.1.0/RE9_Tamsfinity_Requiem_Customer.zip",
+      "downloadComingSoon": false,
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6806",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn_zombie",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "installer": {
+        "enabled": true,
+        "type": "game_mod",
+        "githubRepo": "",
+        "assetName": "RE9_Tamsfinity_Requiem_Customer.zip",
+        "targetExe": "re9.exe",
+        "processNames": [
+          "re9.exe"
+        ],
+        "detect": {
+          "steamAppIds": [
+            "3764200"
+          ],
+          "steamFolderNames": [
+            "RESIDENT EVIL requiem BIOHAZARD requiem",
+            "Resident Evil Requiem",
+            "RE9"
+          ],
+          "epicKeywords": [
+            "resident evil requiem"
+          ],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": [
+            "Program Files (x86)\\Steam\\steamapps\\common\\RESIDENT EVIL requiem BIOHAZARD requiem",
+            "Games\\Resident Evil Requiem"
+          ]
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "dinput8.dll"
+        ],
+        "notes": "Sudah termasuk REFramework (dinput8.dll), re2_fw_config.txt, 138 aset pool spawn, dan plugin Tamsfinity Requiem otomatis 1-klik.",
+        "notesEn": "Includes REFramework (dinput8.dll), re2_fw_config.txt, 138 spawn pool assets, and Tamsfinity Requiem plugin automatically in 1 click."
+      },
+      "commandsUrl": "commands/re9.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "RE9xTamsfinity",
+        "title": "Resident Evil 9 (Requiem) | Tamsfinity Edition",
+        "badge": "8 Actions & 10 Events",
+        "icon": "skull",
+        "accentColor": "#dc2626",
+        "description": "Preset TikTok LIVE Resident Evil 9 (Requiem): 100 Likes/Rose (Zombie), Finger Heart (Singer), Rosa (Licker), Perfume (The Chef), Doughnut (Blister Borne), Mishka (The Chunk), Money Gun (Super Tyrant) & Galaxy (Victor Gideon).",
+        "descriptionEn": "TikTok LIVE Resident Evil 9 (Requiem) preset: 100 Likes/Rose (Zombie), Finger Heart (Singer), Rosa (Licker), Perfume (The Chef), Doughnut (Blister Borne), Mishka (The Chunk), Money Gun (Super Tyrant) & Galaxy (Victor Gideon).",
+        "templateUrl": "presets/re9.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "re9"
+      }
+    },
+    {
+      "slug": "the-classrooms",
+      "actionGameId": "the-classrooms",
+      "presetKey": "the-classrooms",
+      "enabled": true,
+      "order": 6,
+      "name": "The Classrooms | Tamsfinity Edition",
+      "actionLabel": "The Classrooms (Sekolah Indonesia)",
+      "subtitle": "Horor Sekolah Indonesia & 6 Monster Custom",
+      "subtitleEn": "Indonesian School Horror & 6 Custom Monsters",
+      "version": "V23",
+      "badge": "Official Collab",
+      "themeColor": "#a855f7",
+      "accentGradient": "linear-gradient(135deg, #9333ea, #6b21a8)",
+      "headerBackground": "linear-gradient(135deg, rgba(24, 12, 42, 0.90) 0%, rgba(15, 23, 42, 0.80) 50%, rgba(36, 14, 52, 0.90) 100%)",
+      "iconUrl": "assets/classrooms-icon.jpg",
+      "bannerUrl": "assets/classrooms-banner.jpg",
+      "description": "Game horor The Classrooms V23 edisi Tamsfinity dengan map Story Sekolah Indonesia dan 6 monster horor custom (Poci, Kuyang, Buto Ijo, Tuyul/Grimble, Dreadfur Beast, Undead Emerald Empress) serta Custom Mode & Keybind Spawn.",
+      "descriptionEn": "The Classrooms V23 Tamsfinity Edition featuring the Indonesian School Story map, 6 custom horror monsters (Poci, Kuyang, Buto Ijo, Tuyul/Grimble, Dreadfur Beast, Undead Emerald Empress), plus Custom Mode & Keybind Spawn.",
+      "features": [
+        "Story: Sekolah Indonesia",
+        "6 Monster Horor Custom",
+        "Custom Mode & Keybind Spawn",
+        "Lisensi 1 PC & Heartbeat"
+      ],
+      "featuresEn": [
+        "Story: Indonesian School",
+        "6 Custom Horror Monsters",
+        "Custom Mode & Keybind Spawn",
+        "1-PC License & Heartbeat"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "the-classrooms",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi The Classrooms Anda. Akun ini digunakan saat login langsung di aplikasi <b>MAIN.exe</b> (1 Lisensi = 1 PC).",
+        "successInstruction": "Download & ekstrak game lalu jalankan <b>MAIN.exe</b> dan login menggunakan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
+      },
+      "downloadUrl": "https://drive.google.com/file/d/1Dz7JEY7rwp6Iturayv2_ho5Qs5NACmin/view?usp=sharing",
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6807",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commands": [],
+      "preset": {
+        "enabled": false
+      }
+    },
+    {
+      "slug": "sawit",
+      "actionGameId": "sawit",
+      "presetKey": "sawit",
+      "enabled": true,
+      "order": 7,
+      "name": "Sawit Simulator | Tamsfinity Edition",
+      "actionLabel": "Sawit Simulator (Malvin Gaming)",
+      "subtitle": "Simulasi Kebun Sawit Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive Palm Oil Plantation Simulator for TikTok LIVE",
+      "version": "v4.2",
+      "badge": "Official Collab",
+      "themeColor": "#22c55e",
+      "accentGradient": "linear-gradient(135deg, #22c55e, #15803d)",
+      "headerBackground": "linear-gradient(135deg, rgba(14, 41, 24, 0.90) 0%, rgba(15, 23, 42, 0.85) 50%, rgba(20, 62, 34, 0.90) 100%)",
+      "iconUrl": "assets/sawit-icon.png",
+      "bannerUrl": "assets/sawit-banner.jpg",
+      "description": "Game simulasi kebun sawit interaktif untuk TikTok LIVE! Penonton mengirim gift untuk memanggil Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, Traktor Bahlil, Gergaji Mesin, hingga serangan Badak, Meteor, Roket S500AA, UFO, Black Hole, dan Laser Satelit.",
+      "descriptionEn": "Interactive palm oil plantation simulator for TikTok LIVE! Viewers send gifts to summon Motorbike Crews, Planters, Ox Carts, Phoenix, Tractor, Chainsaw, or unleash Rhinos, Meteors, S500AA Rockets, UFOs, Black Holes, and Satellite Laser.",
+      "features": [
+        "20 Aksi Interaktif TikTok LIVE",
+        "Avatar & Nama Gifter In-Game",
+        "Login Lisensi Malvin x Tamsfinity [F11]",
+        "Koneksi Langsung ke Tamsfinity Browser"
+      ],
+      "featuresEn": [
+        "20 Interactive TikTok LIVE Actions",
+        "In-Game Gifter Avatars & Names",
+        "Malvin x Tamsfinity License Login [F11]",
+        "Direct Tamsfinity Browser Integration"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "sawit",
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Sawit Simulator.",
+        "successInstruction": "Buka game <b>SawitSimulator.exe</b> dan login menggunakan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sawit-v4.2/SawitSimulator_Tamsfinity_Customer_v4.2.zip",
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6809",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "rhino",
+        "avatarProxyFormat": "png",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/sawit.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "SawitxTamsfinity",
+        "title": "Sawit Simulator · Tamsfinity Edition",
+        "badge": "20 Actions · 15 Events",
+        "icon": "park",
+        "accentColor": "#22c55e",
+        "description": "Preset resmi Sawit Simulator (Malvin Gaming): Pemanen Motor, Regu Penanam, Gerobak Sapi, Phoenix, Traktor Bahlil, Gergaji Mesin, Badak, Meteor, Roket S500AA, UFO, Black Hole, dan Laser Satelit.",
+        "descriptionEn": "Official Sawit Simulator (Malvin Gaming) preset: Motorbike Crew, Planters, Ox Cart, Phoenix, Tractor, Chainsaw, Rhino, Meteor, S500AA Rocket, UFO, Black Hole, and Satellite Laser.",
+        "templateUrl": "presets/sawit.json"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "SawitSimulator_Tamsfinity_Customer_v4.2.zip",
+        "targetExe": "",
+        "processNames": [
+          "SawitSimulator.exe"
+        ],
+        "launchExe": "SawitSimulator.exe",
+        "launchLabel": "Mainkan Sawit Simulator",
+        "launchLabelEn": "Play Sawit Simulator",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      }
+    },
+    {
+      "slug": "gtav",
+      "actionGameId": "gtav",
+      "presetKey": "gtav",
+      "enabled": true,
+      "order": 8,
+      "name": "GTA V x Tamsfinity",
+      "actionLabel": "GTA V Interactive (Malvin Gaming)",
+      "subtitle": "Grand Theft Auto V Interactive Live Mod",
+      "subtitleEn": "Grand Theft Auto V Interactive Live Mod",
+      "version": "v1.2.0",
+      "badge": "Official Collab",
+      "themeColor": "#f59e0b",
+      "accentGradient": "linear-gradient(135deg, #f59e0b, #d97706)",
+      "headerBackground": "linear-gradient(135deg, rgba(45, 28, 8, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(56, 34, 10, 0.90) 100%)",
+      "iconUrl": "assets/gtav-icon-v2.png",
+      "bannerUrl": "assets/gtav-banner.jpg",
+      "description": "Mod interaktif GTA V Story Mode eksklusif Tamsfinity! Penonton TikTok LIVE dapat mengirim gift untuk memicu 66 aksi chaos seperti Badut, Ranger, Bodyguard, Griefer Jesus, Tornado, Meteor, Airstrike, hingga Black Hole dengan avatar & nama gifter.",
+      "descriptionEn": "Exclusive GTA V Story Mode interactive mod for TikTok LIVE! Viewers send gifts to trigger 66 chaos actions including Clowns, Rangers, Bodyguards, Griefer Jesus, Tornado, Meteor, Airstrike, and Black Hole with viewer avatars.",
+      "features": [
+        "66 Aksi Chaos & Prank",
+        "Avatar & Nama Gifter In-Game",
+        "Login Lisensi In-Game [F11]",
+        "Webhook HMAC-SHA256 Eksklusif"
+      ],
+      "featuresEn": [
+        "66 Chaos & Prank Actions",
+        "In-Game Gifter Avatars & Names",
+        "In-Game License Login [F11]",
+        "Exclusive HMAC-SHA256 Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "gtav",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung dengan menekan <b>F11</b> di dalam GTA V Story Mode.",
+        "successInstruction": "Buka <b>GTA V Story Mode</b> lalu tekan <b>F11</b> untuk login dengan akun <b>Malvin x Tamsfinity</b> Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-v1.2.0/GTAV_Tamsfinity_Mod_Customer.zip",
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "game_mod",
+        "assetName": "GTAV_Tamsfinity_Mod_Customer.zip",
+        "targetExe": "GTA5.exe",
+        "processNames": [
+          "GTA5.exe"
+        ],
+        "detect": {
+          "steamAppIds": [
+            "271590"
+          ],
+          "steamFolderNames": [
+            "Grand Theft Auto V",
+            "Grand Theft Auto V Legacy"
+          ],
+          "epicKeywords": [
+            "gtav",
+            "grand theft auto v"
+          ],
+          "registryKeys": [
+            "HKLM\\SOFTWARE\\WOW6432Node\\Rockstar Games\\Grand Theft Auto V",
+            "HKLM\\SOFTWARE\\Rockstar Games\\Grand Theft Auto V"
+          ],
+          "registryValue": "InstallFolder",
+          "commonPaths": [
+            "Epic Games\\GTAV",
+            "Program Files\\Rockstar Games\\Grand Theft Auto V",
+            "Program Files (x86)\\Steam\\steamapps\\common\\Grand Theft Auto V",
+            "Games\\Grand Theft Auto V"
+          ]
+        },
+        "prerequisites": [
+          {
+            "file": "ScriptHookV.dll",
+            "label": "ScriptHookV",
+            "labelEn": "ScriptHookV"
+          },
+          {
+            "file": "dinput8.dll",
+            "label": "ASI Loader (dinput8.dll)",
+            "labelEn": "ASI Loader (dinput8.dll)"
+          },
+          {
+            "file": "ScriptHookVDotNet.asi",
+            "label": "ScriptHookVDotNet (.asi)",
+            "labelEn": "ScriptHookVDotNet (.asi)"
+          },
+          {
+            "file": "ScriptHookVDotNet3.dll",
+            "label": "ScriptHookVDotNet v3",
+            "labelEn": "ScriptHookVDotNet v3"
+          }
+        ],
+        "preserveIfExists": [
+          "dinput8.dll",
+          "ScriptHookV.dll",
+          "ScriptHookVDotNet.asi",
+          "ScriptHookVDotNet.ini",
+          "ScriptHookVDotNet3.dll",
+          "HeapAdjuster.asi",
+          "HeapAdjuster.ini",
+          "vfs.dll",
+          "version.dll",
+          "EasyHookPatch.dll",
+          "Microsoft.Extensions.FileSystemGlobbing.dll",
+          "ModManager.Core.dll",
+          "ModManager.NativeInterop.dll",
+          "NLog.dll",
+          "lml/mods.xml",
+          "vitality.ini",
+          "scripts/wincounter.ini"
+        ],
+        "notes": "Sudah termasuk ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, Vitality, Win Counter, LML, dan Kandang Malvin Gaming (prop_dog_cage_02.ydr) otomatis 1-klik.",
+        "notesEn": "Includes ScriptHookV, ScriptHookVDotNet v3, HeapAdjuster, Vitality, Win Counter, LML, and Malvin Gaming Cage (prop_dog_cage_02.ydr) automatically in 1 click.",
+        "customObjects": {
+          "enabled": true,
+          "engine": "lml",
+          "modFolderName": "tamsfinity_custom_objects",
+          "modDisplayName": "Tamsfinity Custom Objects",
+          "streamSubdir": "stream",
+          "loaderFiles": [
+            "vfs.dll",
+            "version.dll"
+          ],
+          "loaderDownloadUrl": "https://www.lcpdfr.com/downloads/gta5mods/misc/25437-lennys-mod-loader/",
+          "supportedExtensions": [
+            ".ydr",
+            ".ytd",
+            ".yft",
+            ".ybn",
+            ".ydd",
+            ".ymap",
+            ".ytyp",
+            ".oiv",
+            ".zip"
+          ],
+          "packs": [
+            {
+              "id": "kandang-malvin",
+              "name": "Kandang Malvin x Tamsfinity",
+              "nameEn": "Malvin x Tamsfinity Cage",
+              "description": "Banner Malvin Gaming (Depan & Belakang) & Tamsfinity Neon (Kiri & Kanan) dua muka pada prop kandang (prop_dog_cage_02.ydr).",
+              "descriptionEn": "Double-sided Malvin Gaming (Front & Back) & Tamsfinity Neon (Left & Right) banners on cage prop (prop_dog_cage_02.ydr).",
+              "version": "v1.1.0",
+              "files": [
+                "prop_dog_cage_02.ydr"
               ],
-    "bundles":  [
-                    {
-                        "slug":  "malvin-pass",
-                        "enabled":  true,
-                        "order":  1,
-                        "name":  "Malvin x Tamsfinity",
-                        "nameEn":  "Malvin x Tamsfinity",
-                        "subtitle":  "All-Access Pass · Semua Game Malvin Gaming",
-                        "subtitleEn":  "All-Access Pass · All Malvin Gaming Games",
-                        "badge":  "ALL-ACCESS PASS",
-                        "themeColor":  "#00d2ff",
-                        "accentGradient":  "linear-gradient(135deg, #00d2ff, #0070f3)",
-                        "headerBackground":  "linear-gradient(135deg, #0b1a30 0%, #1e1338 50%, #0d2836 100%)",
-                        "iconUrl":  "assets/mbg-icon.png",
-                        "bannerUrl":  "",
-                        "description":  "1 langganan bulanan untuk mengakses seluruh game interaktif kolaborasi Malvin Gaming x Tamsfinity. Cukup 1 akun (email \u0026 password) untuk login di semua game dalam daftar!",
-                        "descriptionEn":  "1 monthly subscription to access all Malvin Gaming x Tamsfinity interactive games. Use a single account (email \u0026 password) across all included games!",
-                        "includedGames":  [
-                                              "mbg",
-                                              "fng",
-                                              "downhill",
-                                              "the-classrooms",
-                                              "sawit",
-                                              "gtav",
-                                              "sdtbjr"
-                                          ],
-                        "license":  {
-                                        "mode":  "gamedev",
-                                        "gamedevSlug":  "malvin-pass",
-                                        "loginInstruction":  "Tentukan \u003cb\u003eEmail \u0026 Password\u003c/b\u003e akun \u003cb\u003eMalvin x Tamsfinity\u003c/b\u003e Anda. Akun ini digunakan untuk login di semua game dalam paket ini.",
-                                        "successInstruction":  "Buka game \u003cb\u003eMalvin x Tamsfinity\u003c/b\u003e yang Anda unduh, lalu login menggunakan email \u0026 password akun Anda.",
-                                        "tiers":  [
-                                                      {
-                                                          "id":  "30d",
-                                                          "name":  "Langganan 30 Hari",
-                                                          "nameEn":  "30-Day Subscription",
-                                                          "tag":  "ALL GAMES",
-                                                          "tagEn":  "ALL GAMES",
-                                                          "sub":  "Akses semua game Malvin 30 hari",
-                                                          "subEn":  "Access all Malvin games for 30 days",
-                                                          "defaultPrice":  150000
-                                                      }
-                                                  ]
-                                    }
-                    }
-                ]
+              "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtav-objects-v1.1.0/GTAV_Kandang_Malvin_Gaming.zip",
+              "sha256": "b9b25e56940b2296af277c82b7163d0f1ef515df49b0f2c7a2fb7d8cacdea8ca",
+              "autoInstallWithMod": true
+            }
+          ]
+        }
+      },
+      "webhook": {
+        "defaultHost": "http://127.0.0.1:6721",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn_ranger",
+        "avatarProxyFormat": "png",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/gtav.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "GTAVxTamsfinity",
+        "title": "GTA V · Tamsfinity Edition",
+        "badge": "39 Actions · 46 Events",
+        "icon": "directions_car",
+        "accentColor": "#f59e0b",
+        "description": "Preset resmi GTA V Exclusive: Sapi, Badut, Salto, Ranger, Bodyguard, Anti-Gravitasi, Griefer Jesus, Kandang, Tornado, Meteor, Airstrike, Black Hole, dan Pyro Barbar.",
+        "descriptionEn": "Official GTA V Exclusive preset: Cow, Clown, Salto, Ranger, Bodyguard, Launch Vehicles, Griefer Jesus, Cage, Tornado, Meteor, Airstrike, Black Hole, and Pyro Barbar.",
+        "templateUrl": "presets/gtav.json"
+      }
+    },
+    {
+      "slug": "gta6",
+      "actionGameId": "gta6",
+      "presetKey": "gta6",
+      "enabled": true,
+      "order": 9,
+      "name": "GTA VI x Tamsfinity",
+      "actionLabel": "GTA VI Chaos & Interactive",
+      "subtitle": "Grand Theft Auto VI Chaos Interaktif TikTok LIVE · Coming Soon",
+      "subtitleEn": "Interactive Grand Theft Auto VI Chaos for TikTok LIVE · Coming Soon",
+      "version": "Coming Soon",
+      "badge": "Coming Soon",
+      "themeColor": "#ec4899",
+      "accentGradient": "linear-gradient(135deg, #ec4899, #8b5cf6)",
+      "headerBackground": "linear-gradient(135deg, rgba(80, 7, 36, 0.90) 0%, rgba(20, 24, 34, 0.85) 50%, rgba(59, 7, 100, 0.90) 100%)",
+      "iconUrl": "assets/gta6-icon.jpg",
+      "bannerUrl": "assets/gta6-banner.jpg",
+      "description": "Mod interaktif & Chaos GTA VI Story Mode berbasis ViceHook! Pemicu lengkap ala Leonida & Vice City: Buaya Rawa & Mutan, Beruang Hitam, Geng Cash City, Kartel, SWAT, Coast Guard, Tornado 3D, Hujan Yacht Marquis & Black Hole 3D dengan Avatar Gifter Bulat.",
+      "descriptionEn": "Interactive & Chaos GTA VI Story Mode mod powered by ViceHook! Leonida & Vice City triggers: Swamp & Mutant Gators, Black Bears, Cash City Gang, Cartel, SWAT, Coast Guard, 3D Tornado, Marquis Yacht Rain & 3D Black Hole with circular gifter avatars.",
+      "features": [
+        "80+ Efek Chaos & Spawner 3D",
+        "Avatar Gifter Bulat + Floating Nametag",
+        "HUD Timer Bar In-Game",
+        "Webhook Lokal Port 6726"
+      ],
+      "featuresEn": [
+        "80+ Chaos & 3D Spawner Effects",
+        "Circular Gifter Avatars + Floating Tags",
+        "In-Game Timer HUD",
+        "Local Webhook Port 6726"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "gta6",
+        "bundleSlug": "",
+        "hideStandaloneCard": false,
+        "_hideStandaloneCardExplicit": false,
+        "freeLabel": "Gratis / Free Mod",
+        "freeLabelEn": "Free Mod",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi <b>GTA VI x Tamsfinity</b> Anda. Akun ini digunakan saat login langsung di dalam game.",
+        "successInstruction": "Buka game <b>Grand Theft Auto VI</b> lalu login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "",
+      "downloadComingSoon": true,
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6726",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn_gator",
+        "avatarProxyFormat": "png",
+        "durationCommands": [
+          "*"
+        ]
+      },
+      "installer": {
+        "enabled": false
+      },
+      "commandsUrl": "commands/gta6.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "GTA6xTamsfinity",
+        "title": "GTA VI · Tamsfinity Chaos",
+        "badge": "41 Actions · 41 Events",
+        "icon": "directions_car",
+        "accentColor": "#ec4899",
+        "description": "Preset lokal GTA VI Chaos: Buaya Rawa & Mutan, Beruang Hitam, Geng Cash City, Kartel, SWAT, Rhino Tank, Private Jet, Tornado 3D, Yacht Rain, Black Hole 3D, dan 5-Star Wanted.",
+        "descriptionEn": "Local GTA VI Chaos preset: Swamp & Mutant Gators, Black Bear, Cash City Gang, Cartel, SWAT, Rhino Tank, Private Jet, 3D Tornado, Yacht Rain, 3D Black Hole, and 5-Star Wanted.",
+        "templateUrl": "presets/gta6.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "gta6"
+      }
+    },
+    {
+      "slug": "sdtbjr",
+      "actionGameId": "sdtbjr",
+      "presetKey": "sdtbjr",
+      "enabled": true,
+      "order": 9,
+      "name": "Sedot Banjir | Tamsfinity Edition",
+      "actionLabel": "Sedot Banjir (Malvin Gaming)",
+      "subtitle": "Simulasi Kapal Penyedot Banjir Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive Flood Pumping Ship Simulator for TikTok LIVE",
+      "version": "v3.3",
+      "badge": "Official Collab",
+      "themeColor": "#0ea5e9",
+      "accentGradient": "linear-gradient(135deg, #0ea5e9, #0369a1)",
+      "headerBackground": "linear-gradient(135deg, rgba(12, 42, 64, 0.90) 0%, rgba(15, 23, 42, 0.85) 50%, rgba(14, 58, 92, 0.90) 100%)",
+      "iconUrl": "assets/sdtbjr-icon.png",
+      "bannerUrl": "assets/sdtbjr-banner.jpg",
+      "description": "Operasikan kapal SB-01 untuk menyedot banjir di Desa Sukamaju bersama penonton TikTok LIVE! Penonton dapat mengirim gift untuk menyedot air, memanggil UFO, Naga Air & Blackhole penyedot, memicu hujan deras, tsunami, Meteor Banjir & Portal Langit, hingga memutar gacha pengali relik.",
+      "descriptionEn": "Operate ship SB-01 to drain the flood in Sukamaju Village with TikTok LIVE viewers! Viewers can send gifts to drain water, summon rescue UFOs, Water Dragons & Drain Blackholes, trigger heavy rain, tsunamis, Flood Meteors & Sky Portals, and spin relic multipliers.",
+      "features": [
+        "21 Aksi Interaktif TikTok LIVE",
+        "Avatar & Nama Gifter In-Game",
+        "Login Lisensi Malvin x Tamsfinity [F11]",
+        "Webhook HMAC-SHA256 Resmi Tamsfinity"
+      ],
+      "featuresEn": [
+        "21 Interactive TikTok LIVE Actions",
+        "In-Game Gifter Avatars & Names",
+        "Malvin x Tamsfinity License Login [F11]",
+        "Official Tamsfinity HMAC-SHA256 Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "sdtbjr",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Sedot Banjir.",
+        "successInstruction": "Buka game <b>SedotBanjir.exe</b> dan login menggunakan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v3.3/SedotBanjir_Tamsfinity_Customer_v3.3.zip",
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6821",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "tsunami",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/sdtbjr.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "SedotBanjirxTamsfinity",
+        "title": "Sedot Banjir · Tamsfinity Edition",
+        "badge": "16 Actions · 16 Events",
+        "icon": "water",
+        "accentColor": "#0ea5e9",
+        "description": "Preset resmi Sedot Banjir (Malvin Gaming): Sedot Air, Pompa Portabel, Pusaran Penyedot, Blackhole Penyedot, Naga Air, UFO Penyedot, Tambah Air, Ember Air, Hujan Deras, Tsunami, Meteor Banjir, Portal Langit, Gacha Pengali Relik, dan Kontrol Ronde.",
+        "descriptionEn": "Official Sedot Banjir (Malvin Gaming) preset: Drain Water, Portable Pump, Drain Vortex, Drain Blackhole, Water Dragon, Rescue UFO, Add Water, Water Bucket, Heavy Rain, Tsunami, Flood Meteor, Sky Portal, Relic Multiplier Gacha, and Round Controls.",
+        "templateUrl": "presets/sdtbjr.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "sdtbjr"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "SedotBanjir_Tamsfinity_Customer_v3.3.zip",
+        "targetExe": "",
+        "processNames": [
+          "SedotBanjir.exe"
+        ],
+        "launchExe": "SedotBanjir.exe",
+        "launchLabel": "Mainkan Sedot Banjir",
+        "launchLabelEn": "Play Sedot Banjir",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      }
+    },
+    {
+      "slug": "trktmb",
+      "actionGameId": "trktmb",
+      "presetKey": "trktmb",
+      "enabled": true,
+      "order": 10,
+      "name": "Tarik Tambang | Tamsfinity Edition",
+      "actionLabel": "Tarik Tambang (Malvin Gaming)",
+      "subtitle": "Lomba Tarik Tambang 17 Agustus Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive August 17 Tug of War Contest for TikTok LIVE",
+      "version": "v1.0",
+      "badge": "Official Collab",
+      "themeColor": "#ef4444",
+      "accentGradient": "linear-gradient(135deg, #ef4444, #b91c1c)",
+      "headerBackground": "linear-gradient(135deg, rgba(69, 10, 10, 0.90) 0%, rgba(15, 23, 42, 0.85) 50%, rgba(127, 29, 29, 0.90) 100%)",
+      "iconUrl": "assets/trktmb-icon.png",
+      "bannerUrl": "",
+      "description": "Lomba Tarik Tambang 17 Agustus Desa Sukamaju interaktif untuk TikTok LIVE! Penonton dapat bergabung ke Tim Merah atau Tim Putih lewat komentar, mengirim gift untuk memanggil Warga, Kerbau, Sekampung, Raksasa, membuat lawan terpeleset, hingga memutar gacha pengali.",
+      "descriptionEn": "Interactive Sukamaju Village Tug of War contest for TikTok LIVE! Viewers can join Team Red or Team White via comments, send gifts to summon Villagers, Buffalos, Whole Village, Giants, make rivals slip, and spin multiplier gacha.",
+      "features": [
+        "23 Aksi Interaktif TikTok LIVE",
+        "Pop-Up Avatar Gifter 7-Slot Full VFX",
+        "Login Lisensi Malvin x Tamsfinity [F11]",
+        "Webhook HMAC-SHA256 Resmi Tamsfinity"
+      ],
+      "featuresEn": [
+        "23 Interactive TikTok LIVE Actions",
+        "7-Slot Full-VFX Gifter Avatar Pop-Up",
+        "Malvin x Tamsfinity License Login [F11]",
+        "Official Tamsfinity HMAC-SHA256 Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "trktmb",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Tarik Tambang.",
+        "successInstruction": "Buka game <b>TarikTambang.exe</b> dan login menggunakan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/trktmb-v1.0/TarikTambang_Tamsfinity_Customer_v1.0.zip",
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6822",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "tarik_merah",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/trktmb.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "TarikTambangxTamsfinity",
+        "title": "Tarik Tambang · Tamsfinity Edition",
+        "badge": "23 Actions · 17 Events",
+        "icon": "trophy",
+        "accentColor": "#ef4444",
+        "description": "Preset resmi Tarik Tambang (Malvin Gaming): Hentakan, Warga Ikut, Lawan Terpeleset, Kerbau, Sekampung, Raksasa untuk Tim Merah & Putih, Komentar Ikut Tim, Dukungan, Gacha Pengali, dan Kontrol Ronde.",
+        "descriptionEn": "Official Tarik Tambang (Malvin Gaming) preset: Heave, Extra Puller, Rivals Slip, Buffalo, Whole Village, Giant for Red & White teams, Team Join Comments, Support, Multiplier Gacha, and Round Controls.",
+        "templateUrl": "presets/trktmb.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "trktmb"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "TarikTambang_Tamsfinity_Customer_v1.0.zip",
+        "targetExe": "",
+        "processNames": [
+          "TarikTambang.exe"
+        ],
+        "launchExe": "TarikTambang.exe",
+        "launchLabel": "Mainkan Tarik Tambang",
+        "launchLabelEn": "Play Tarik Tambang",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      }
+    },
+    {
+      "slug": "arena-jagoan",
+      "actionGameId": "arena-jagoan",
+      "presetKey": "arena-jagoan",
+      "enabled": true,
+      "order": 10,
+      "name": "Arena Jagoan | Tamsfinity Original",
+      "actionLabel": "Arena Jagoan (Original Tamsfinity)",
+      "subtitle": "Duel 3D Juara Bertahan Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive 3D King-of-the-Ring for TikTok LIVE",
+      "version": "v0.3.1",
+      "badge": "Original",
+      "themeColor": "#ffc53d",
+      "accentGradient": "linear-gradient(135deg, #ffc53d, #e8413a)",
+      "headerBackground": "linear-gradient(135deg, rgba(58, 24, 66, 0.92) 0%, rgba(28, 16, 48, 0.88) 50%, rgba(120, 34, 40, 0.90) 100%)",
+      "iconUrl": "assets/arena-jagoan-icon.png",
+      "bannerUrl": "",
+      "description": "Game duel 3D orisinal Tamsfinity untuk TikTok LIVE! Penonton naik ring sebagai jagoan, gift menambah nyawa dan senjata, dan juara bertahan selama HP-nya tersisa.",
+      "descriptionEn": "Tamsfinity's original 3D duel game for TikTok LIVE! Viewers enter the ring as fighters, gifts add health and weapons, and the champion stays on while their HP lasts.",
+      "features": [
+        "Juara Bertahan 1 vs 1 Otomatis",
+        "12 Karakter 3D Orisinal + Sinematik Jurus",
+        "Audio & Musik Bebas Hak Cipta",
+        "3 Senjata, Perisai, Mode Sultan & Webhook HMAC"
+      ],
+      "featuresEn": [
+        "Automatic 1v1 King of the Ring",
+        "12 Original 3D Fighters + Ultimate Cinematics",
+        "Royalty-Free Procedural Audio & Music",
+        "3 Weapons, Shield, Sultan Mode & HMAC Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "arja",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi Arena Jagoan Anda.",
+        "successInstruction": "Buka <b>Arena Jagoan</b> lalu login dengan email & password akun Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/arja-v0.3.1/ArenaJagoan_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6811",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "ikut",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/arena-jagoan.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "arena-jagoan",
+        "profileName": "ArenaJagoanxTamsfinity",
+        "title": "Arena Jagoan · Tamsfinity Original",
+        "badge": "13 Actions & 15 Events",
+        "icon": "sports_mma",
+        "accentColor": "#ffc53d",
+        "description": "Preset resmi Arena Jagoan: ketik \"ikut\", tap, atau follow untuk ikut, gift untuk nyawa, senjata, perisai, Mode Sultan, dan Jurus Petir.",
+        "descriptionEn": "Official Arena Jagoan preset: comment \"join\", tap, or follow to join, gifts for health, weapons, shield, Sultan Mode, and Lightning.",
+        "templateUrl": "presets/arena-jagoan.json"
+      },
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "ArenaJagoan_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "ArenaJagoan.exe"
+        ],
+        "launchExe": "ArenaJagoan.exe",
+        "launchLabel": "Mainkan Arena Jagoan",
+        "launchLabelEn": "Play Arena Jagoan",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "config.json"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      }
+    }
+  ],
+  "bundles": [
+    {
+      "slug": "malvin-pass",
+      "enabled": true,
+      "order": 1,
+      "name": "Malvin x Tamsfinity",
+      "nameEn": "Malvin x Tamsfinity",
+      "subtitle": "All-Access Pass · Semua Game Malvin Gaming",
+      "subtitleEn": "All-Access Pass · All Malvin Gaming Games",
+      "badge": "ALL-ACCESS PASS",
+      "themeColor": "#00d2ff",
+      "accentGradient": "linear-gradient(135deg, #00d2ff, #0070f3)",
+      "headerBackground": "linear-gradient(135deg, #0b1a30 0%, #1e1338 50%, #0d2836 100%)",
+      "iconUrl": "assets/mbg-icon.png",
+      "bannerUrl": "",
+      "description": "1 langganan bulanan untuk mengakses seluruh game interaktif kolaborasi Malvin Gaming x Tamsfinity. Cukup 1 akun (email & password) untuk login di semua game dalam daftar!",
+      "descriptionEn": "1 monthly subscription to access all Malvin Gaming x Tamsfinity interactive games. Use a single account (email & password) across all included games!",
+      "includedGames": [
+        "mbg",
+        "fng",
+        "downhill",
+        "the-classrooms",
+        "sawit",
+        "gtav",
+        "sdtbjr",
+        "trktmb"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "malvin-pass",
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda. Akun ini digunakan untuk login di semua game dalam paket ini.",
+        "successInstruction": "Buka game <b>Malvin x Tamsfinity</b> yang Anda unduh, lalu login menggunakan email & password akun Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "ALL GAMES",
+            "tagEn": "ALL GAMES",
+            "sub": "Akses semua game Malvin 30 hari",
+            "subEn": "Access all Malvin games for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      }
+    }
+  ]
 }

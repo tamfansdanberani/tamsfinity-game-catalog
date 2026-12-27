@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T20:36:36.966Z",
+  "updatedAt": "2026-12-27T21:21:43.240Z",
   "games": [
     {
       "slug": "mbg",
@@ -1009,25 +1009,25 @@
       "actionLabel": "Sedot Banjir (Malvin Gaming)",
       "subtitle": "Simulasi Kapal Penyedot Banjir Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Flood Pumping Ship Simulator for TikTok LIVE",
-      "version": "v3.3",
+      "version": "v4.0",
       "badge": "Official Collab",
       "themeColor": "#0ea5e9",
       "accentGradient": "linear-gradient(135deg, #0ea5e9, #0369a1)",
       "headerBackground": "linear-gradient(135deg, rgba(12, 42, 64, 0.90) 0%, rgba(15, 23, 42, 0.85) 50%, rgba(14, 58, 92, 0.90) 100%)",
       "iconUrl": "assets/sdtbjr-icon.png",
       "bannerUrl": "assets/sdtbjr-banner.jpg",
-      "description": "Operasikan kapal SB-01 untuk menyedot banjir di Desa Sukamaju bersama penonton TikTok LIVE! Penonton dapat mengirim gift untuk menyedot air, memanggil UFO, Naga Air & Blackhole penyedot, memicu hujan deras, tsunami, Meteor Banjir & Portal Langit, hingga memutar gacha pengali relik.",
-      "descriptionEn": "Operate ship SB-01 to drain the flood in Sukamaju Village with TikTok LIVE viewers! Viewers can send gifts to drain water, summon rescue UFOs, Water Dragons & Drain Blackholes, trigger heavy rain, tsunamis, Flood Meteors & Sky Portals, and spin relic multipliers.",
+      "description": "Operasikan 4 kapal penyedot (SB-01, Hovercraft SAR, Raja Keruk, Pinisi Naga) di Desa Sukamaju & kawasan Monas–DPR bersama penonton TikTok LIVE! Dilengkapi warga & rakit darurat, pengaturan sedotan kapal, support layar portrait 9:16 TikTok, air bertahap, UFO, Naga Air, Blackhole, Meteor, Portal Langit, hingga gacha relik.",
+      "descriptionEn": "Operate 4 flood-pumping ships (SB-01, Rescue Hovercraft, Dredger King, Dragon Pinisi) across Sukamaju Village & the Monas–DPR district with TikTok LIVE viewers! Features rescue citizens & rafts, adjustable boat pump speed, native 9:16 TikTok portrait support, progressive flood drainage, UFOs, Water Dragons, Blackholes, Meteors, Sky Portals, and relic gacha.",
       "features": [
-        "21 Aksi Interaktif TikTok LIVE",
-        "Avatar & Nama Gifter In-Game",
-        "Login Lisensi Malvin x Tamsfinity [F11]",
+        "4 Model Kapal + Auto-Upgrade & Warga Evakuasi",
+        "21 Aksi Interaktif TikTok LIVE & Avatar Gifter",
+        "Support Portrait 9:16 TikTok + Atur Sedotan Kapal",
         "Webhook HMAC-SHA256 Resmi Tamsfinity"
       ],
       "featuresEn": [
-        "21 Interactive TikTok LIVE Actions",
-        "In-Game Gifter Avatars & Names",
-        "Malvin x Tamsfinity License Login [F11]",
+        "4 Ship Models + Auto-Upgrade & Citizen Evacuation",
+        "21 Interactive TikTok LIVE Actions & Gifter Avatars",
+        "9:16 TikTok Portrait Support + Adjustable Boat Pump",
         "Official Tamsfinity HMAC-SHA256 Webhook"
       ],
       "license": {
@@ -1050,7 +1050,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v3.3/SedotBanjir_Tamsfinity_Customer_v3.3.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v4.0/SedotBanjir_Tamsfinity_Customer.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6821",
@@ -1079,7 +1079,7 @@
         "enabled": true,
         "type": "standalone",
         "githubRepo": "",
-        "assetName": "SedotBanjir_Tamsfinity_Customer_v3.3.zip",
+        "assetName": "SedotBanjir_Tamsfinity_Customer.zip",
         "targetExe": "",
         "processNames": [
           "SedotBanjir.exe"

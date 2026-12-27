@@ -1,0 +1,128 @@
+[
+  {
+    "value": "boost_dorong",
+    "label": "🙌 Dorong Teman (+2m)",
+    "group": "Tim Bantu",
+    "color": "#10b981",
+    "supportsDuration": false
+  },
+  {
+    "value": "boost_kopi",
+    "label": "☕ Kopi Panas (+6m + Bersih Oli + Turbo 8s)",
+    "group": "Tim Bantu",
+    "color": "#22c55e",
+    "supportsDuration": false
+  },
+  {
+    "value": "boost_ojek",
+    "label": "🛵 Ojek Terbang (+14m)",
+    "group": "Tim Bantu",
+    "color": "#38bdf8",
+    "supportsDuration": false
+  },
+  {
+    "value": "boost_heli",
+    "label": "🚁 Helikopter Sultan (+28m)",
+    "group": "Tim Bantu",
+    "color": "#f59e0b",
+    "supportsDuration": false
+  },
+  {
+    "value": "shield_sultan",
+    "label": "🛡️ Perisai Sultan (Kebal Sabotase)",
+    "group": "Tim Bantu",
+    "color": "#eab308",
+    "supportsDuration": true
+  },
+  {
+    "value": "boost_naga",
+    "label": "🐉 Naga Emas Sultan (+45m + Sapu Rintangan)",
+    "group": "Tim Bantu",
+    "color": "#facc15",
+    "supportsDuration": false
+  },
+  {
+    "value": "gabung_menara",
+    "label": "🧗 Gabung Menara (gratis)",
+    "group": "Tim Bantu",
+    "color": "#3ddc84",
+    "supportsDuration": false
+  },
+  {
+    "value": "sabotage_oli",
+    "label": "🛢️ Guyur Oli Licin (-6m + Licin)",
+    "group": "Tim Sabotase",
+    "color": "#fb7185",
+    "supportsDuration": true
+  },
+  {
+    "value": "sabotage_sendal",
+    "label": "🩴 Lempar Sendal Emak (-9m BONK)",
+    "group": "Tim Sabotase",
+    "color": "#f43f5e",
+    "supportsDuration": false
+  },
+  {
+    "value": "sabotage_ayam",
+    "label": "🐓 Ayam Jago Terbang (-13m)",
+    "group": "Tim Sabotase",
+    "color": "#ec4899",
+    "supportsDuration": false
+  },
+  {
+    "value": "sabotage_petir",
+    "label": "⚡ Petir Menyambar (-18m + Stun 3s)",
+    "group": "Tim Sabotase",
+    "color": "#a855f7",
+    "supportsDuration": false
+  },
+  {
+    "value": "sabotage_ufo",
+    "label": "🛸 UFO Penculik (-25m)",
+    "group": "Tim Sabotase",
+    "color": "#8b5cf6",
+    "supportsDuration": false
+  },
+  {
+    "value": "sabotage_meteor",
+    "label": "☄️ METEOR RAKSASA (-55m)",
+    "group": "Tim Sabotase",
+    "color": "#ef4444",
+    "supportsDuration": false
+  },
+  {
+    "value": "sabotage_freeze",
+    "label": "🧊 Bekukan Tiang Es",
+    "group": "Tim Sabotase",
+    "color": "#06b6d4",
+    "supportsDuration": true
+  },
+  {
+    "value": "panggil_kala",
+    "label": "👹 Panggil Batara Kala (Boss)",
+    "group": "Tim Sabotase",
+    "color": "#ff5a2a",
+    "supportsDuration": false
+  },
+  {
+    "value": "chaos_angin",
+    "label": "🌪️ Angin Puting Beliung (Goyang Tiang)",
+    "group": "Chaos Global",
+    "color": "#3b82f6",
+    "supportsDuration": true
+  },
+  {
+    "value": "event_fever",
+    "label": "🦅 Mode Garuda (semua bantuan 2x)",
+    "group": "Chaos Global",
+    "color": "#fb923c",
+    "supportsDuration": true
+  },
+  {
+    "value": "reset_round",
+    "label": "🔄 Reset Ronde Baru (0m)",
+    "group": "Chaos Global",
+    "color": "#94a3b8",
+    "supportsDuration": false
+  }
+]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T16:25:40.670Z",
+  "updatedAt": "2026-12-27T17:15:37.536Z",
   "games": [
     {
       "slug": "mbg",
@@ -1618,6 +1618,125 @@
         "templateFallbackUrl": "",
         "localTemplateKey": "re4"
       }
+    },
+    {
+      "slug": "panjatpinang",
+      "actionGameId": "panjatpinang",
+      "presetKey": "panjatpinang",
+      "enabled": true,
+      "order": 11,
+      "name": "Panjat Pinang Sultan | Tamsfinity Original",
+      "actionLabel": "Panjat Pinang Sultan (Original Tamsfinity)",
+      "subtitle": "Panjat Pinang 3D Lima Alam: Tim Bantu vs Sabotase",
+      "subtitleEn": "3D Pole Climb Through Five Realms: Help vs Sabotage",
+      "version": "v1.0.0",
+      "badge": "Original",
+      "themeColor": "#f59e0b",
+      "accentGradient": "linear-gradient(135deg, #f59e0b, #ef4444)",
+      "headerBackground": "linear-gradient(135deg, #3b0a0a 0%, #1e1338 50%, #3d2204 100%)",
+      "iconUrl": "assets/panjatpinang-icon.png",
+      "bannerUrl": "",
+      "description": "Game panjat pinang 3D orisinal Tamsfinity! Penonton jadi menara manusia, menembus lima alam dari kampung sampai istana langit, melawan sabotase dan Batara Kala.",
+      "descriptionEn": "Tamsfinity's original 3D pole-climbing game! Viewers form a human tower and climb five realms, from the village to the sky palace, against sabotage and the giant Batara Kala.",
+      "features": [
+        "Lima Alam 3D + Kamera Sinematik",
+        "Penonton Ikut Memanjat dengan Foto Profil",
+        "Boss Batara Kala & Mode Garuda",
+        "18 Aksi, Audio Bebas Hak Cipta, Webhook HMAC"
+      ],
+      "featuresEn": [
+        "Five 3D Realms + Cinematic Camera",
+        "Viewers Climb Along with Their Avatars",
+        "Batara Kala Boss & Garuda Mode",
+        "18 Actions, Royalty-Free Audio, HMAC Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "panjatpinang",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Panjat Pinang Sultan.",
+        "successInstruction": "Buka <b>Panjat Pinang Sultan</b> lalu login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/panjatpinang-v1.0.0/PanjatPinangSultan_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "PanjatPinangSultan_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "PanjatPinangSultan.exe"
+        ],
+        "launchExe": "PanjatPinangSultan.exe",
+        "launchLabel": "Mainkan Panjat Pinang Sultan",
+        "launchLabelEn": "Play Panjat Pinang Sultan",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "config.json"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      },
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6810",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "boost_dorong",
+        "avatarProxyFormat": "none",
+        "durationCommands": [
+          "shield_sultan",
+          "sabotage_oli",
+          "sabotage_freeze",
+          "chaos_angin",
+          "event_fever"
+        ]
+      },
+      "commandsUrl": "commands/panjatpinang.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "panjatpinang",
+        "profileName": "PanjatPinangxTamsfinity",
+        "title": "Panjat Pinang Sultan · Tamsfinity Original",
+        "badge": "17 Actions · 15 Events",
+        "icon": "emoji_events",
+        "accentColor": "#f59e0b",
+        "description": "Preset Panjat Pinang Sultan: ketik \"naik\", tap, atau follow untuk ikut menara, gift untuk mendorong atau menyabotase.",
+        "descriptionEn": "Panjat Pinang Sultan preset: comment, tap, or follow to join the tower, gifts to boost or sabotage.",
+        "templateUrl": "presets/panjatpinang.json"
+      }
     }
   ],
   "bundles": [
@@ -1647,7 +1766,8 @@
         "sdtbjr",
         "trktmb",
         "rdr2",
-        "arena-jagoan"
+        "arena-jagoan",
+        "panjatpinang"
       ],
       "license": {
         "mode": "gamedev",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T06:43:36.252Z",
+  "updatedAt": "2026-12-27T06:53:48.986Z",
   "games": [
     {
       "slug": "mbg",
@@ -1631,8 +1631,8 @@
       "themeColor": "#00d2ff",
       "accentGradient": "linear-gradient(135deg, #00d2ff, #0070f3)",
       "headerBackground": "linear-gradient(135deg, #0b1a30 0%, #1e1338 50%, #0d2836 100%)",
-      "iconUrl": "assets/malvin-tamsfinity-icon.png",
-      "bannerUrl": "assets/malvin-tamsfinity-banner.jpg",
+      "iconUrl": "assets/malvin-tamsfinity-icon-v2.png",
+      "bannerUrl": "assets/malvin-tamsfinity-banner-v2.jpg",
       "description": "1 langganan bulanan untuk mengakses seluruh game interaktif Malvin x Tamsfinity (termasuk RDR2, Arena Jagoan, dll., kecuali mod eksklusif terpisah). Cukup 1 akun email & password untuk login di semua game!",
       "descriptionEn": "1 monthly subscription to access all Malvin x Tamsfinity interactive games (including RDR2, Arena Jagoan, etc., excluding separate exclusive mods). Use a single email & password across all games!",
       "includedGames": [

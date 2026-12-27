@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T05:58:05.617Z",
+  "updatedAt": "2026-12-27T06:19:04.944Z",
   "games": [
     {
       "slug": "mbg",
@@ -158,7 +158,9 @@
             "subEn": "Full access for 30 days",
             "defaultPrice": 50000
           }
-        ]
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
       },
       "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rdr2-v1.1.0/RDR2_Tamsfinity_Mod_Customer.zip",
       "webhook": {
@@ -1256,7 +1258,9 @@
             "subEn": "Pay once, keep forever",
             "defaultPrice": 300000
           }
-        ]
+        ],
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true
       },
       "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/arja-v0.5.5/ArenaJagoan_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
@@ -1309,6 +1313,309 @@
         "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
         "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
       }
+    },
+    {
+      "slug": "re4",
+      "actionGameId": "re4",
+      "presetKey": "re4",
+      "enabled": true,
+      "order": 11,
+      "name": "Resident Evil 4 | Tamsfinity Edition",
+      "actionLabel": "Resident Evil 4 | Tamsfinity Edition",
+      "subtitle": "Resident Evil 4 Remake Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive Resident Evil 4 Remake for TikTok LIVE",
+      "version": "v1.0.0",
+      "badge": "Official Mod",
+      "themeColor": "#dc2626",
+      "accentGradient": "linear-gradient(135deg, #dc2626, #991b1b)",
+      "headerBackground": "linear-gradient(135deg, rgba(69, 10, 10, 0.90) 0%, rgba(24, 14, 16, 0.80) 50%, rgba(56, 12, 14, 0.90) 100%)",
+      "iconUrl": "assets/re9-icon.jpg",
+      "bannerUrl": "assets/re9-banner.jpg",
+      "description": "Mod interaktif Resident Evil 4 Remake eksklusif TikTok LIVE! Penonton bisa spawn Ganado, Zealot, Colmillos, Dr. Salvador, Brute, Garrador, Regenerador, El Gigante, Mendez, Verdugo, Krauser, Salazar & Saddler, plus menu F5 lengkap (Max HP, God Mode, Unlimited Ammo, No Reload, No Recoil, Keep Inventory, Infinite Items, Unlimited Armor & HUD).",
+      "descriptionEn": "Exclusive Resident Evil 4 Remake interactive mod for TikTok LIVE! Viewers spawn Ganado, Zealot, Colmillos, Dr. Salvador, Brute, Garrador, Regenerador, El Gigante, Mendez, Verdugo, Krauser, Salazar & Saddler, plus full F5 menu (Max HP, God Mode, Unlimited Ammo, No Reload, No Recoil, Keep Inventory, Infinite Items, Unlimited Armor & HUD).",
+      "features": [
+        "20 Jenis Musuh & Boss RE4 Remake",
+        "In-Game F5 Menu Lengkap (Player, Weapon, HUD)",
+        "Sender Nametag 3D & Boss HP Bar",
+        "Webhook Lokal Port 6812"
+      ],
+      "featuresEn": [
+        "20 RE4 Remake Enemies & Bosses",
+        "Full In-Game F5 Menu (Player, Weapon, HUD)",
+        "3D Sender Nametags & Boss HP Bar",
+        "Local Webhook Port 6812"
+      ],
+      "downloadUrl": "",
+      "downloadComingSoon": true,
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "re4",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Tentukan <b>Email & Password</b> akun lisensi Resident Evil 4 Anda. Akun ini digunakan saat login langsung di menu in-game <b>[F5]</b>.",
+        "successInstruction": "Buka game <b>Resident Evil 4</b> lalu tekan <b>[F5]</b> untuk login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6812",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "spawn_ganado",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "installer": {
+        "enabled": true,
+        "type": "game_mod",
+        "githubRepo": "",
+        "assetName": "RE4_Tamsfinity_Customer.zip",
+        "targetExe": "re4.exe",
+        "processNames": [
+          "re4.exe"
+        ],
+        "launchExe": "",
+        "launchArgs": [],
+        "launchLabel": "Buka Aplikasi",
+        "launchLabelEn": "Open App",
+        "detect": {
+          "steamAppIds": [
+            "2050650"
+          ],
+          "steamFolderNames": [
+            "RESIDENT EVIL 4  BIOHAZARD RE4",
+            "Resident Evil 4"
+          ],
+          "epicKeywords": [
+            "resident evil 4"
+          ],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": [
+            "Program Files (x86)\\Steam\\steamapps\\common\\RESIDENT EVIL 4  BIOHAZARD RE4",
+            "Games\\Resident Evil 4"
+          ]
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "dinput8.dll"
+        ],
+        "customObjects": null,
+        "notes": "Sudah termasuk REFramework (dinput8.dll), re2_fw_config.txt, dan plugin Tamsfinity RE4 otomatis 1-klik.",
+        "notesEn": "Includes REFramework (dinput8.dll), re2_fw_config.txt, and Tamsfinity RE4 plugin automatically in 1 click."
+      },
+      "commands": [
+        {
+          "value": "spawn_ganado",
+          "label": "🧟 GANADO",
+          "color": "#4ade80",
+          "group": "Ganado"
+        },
+        {
+          "value": "spawn_ganado_male",
+          "label": "👨 GANADO MALE",
+          "color": "#4ade80",
+          "group": "Ganado"
+        },
+        {
+          "value": "spawn_ganado_female",
+          "label": "👩 GANADO FEMALE",
+          "color": "#86efac",
+          "group": "Ganado"
+        },
+        {
+          "value": "spawn_zealot",
+          "label": "🕯️ ZEALOT / SOLDIER",
+          "color": "#60a5fa",
+          "group": "Ganado"
+        },
+        {
+          "value": "spawn_colmillos",
+          "label": "🐺 COLMILLOS",
+          "color": "#38bdf8",
+          "group": "Special Enemy"
+        },
+        {
+          "value": "spawn_novistador",
+          "label": "🦟 NOVISTADOR",
+          "color": "#a3e635",
+          "group": "Special Enemy"
+        },
+        {
+          "value": "spawn_armadura",
+          "label": "🛡️ ARMADURA",
+          "color": "#94a3b8",
+          "group": "Special Enemy"
+        },
+        {
+          "value": "spawn_chainsaw",
+          "label": "🪚 DR. SALVADOR",
+          "color": "#f97316",
+          "group": "Special Enemy"
+        },
+        {
+          "value": "spawn_brute",
+          "label": "🔨 BRUTE",
+          "color": "#fb923c",
+          "group": "Special Enemy"
+        },
+        {
+          "value": "spawn_garrador",
+          "label": "⚔️ GARRADOR",
+          "color": "#f43f5e",
+          "group": "Special Enemy"
+        },
+        {
+          "value": "spawn_regenerador",
+          "label": "🧬 REGENERADOR",
+          "color": "#a855f7",
+          "group": "Special Enemy"
+        },
+        {
+          "value": "spawn_gigante",
+          "label": "🗿 EL GIGANTE",
+          "color": "#fb7185",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_mendez",
+          "label": "🧥 BITORES MENDEZ",
+          "color": "#f472b6",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_mendez_boss",
+          "label": "🔥 MENDEZ (MUTATED)",
+          "color": "#e11d48",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_verdugo",
+          "label": "🦂 VERDUGO",
+          "color": "#c084fc",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_krauser",
+          "label": "🗡️ KRAUSER",
+          "color": "#f59e0b",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_krauser_mutated",
+          "label": "🦇 KRAUSER (MUTATED)",
+          "color": "#dc2626",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_salazar",
+          "label": "👑 RAMON SALAZAR",
+          "color": "#ec4899",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_saddler",
+          "label": "👁️ OSMUND SADDLER",
+          "color": "#dc2626",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_pesanta",
+          "label": "🕸️ PESANTA (U-3)",
+          "color": "#a855f7",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_u3",
+          "label": "🦂 U-3 (PHASE 2)",
+          "color": "#9333ea",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_black_robe",
+          "label": "🦇 BLACK ROBE",
+          "color": "#64748b",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_saddler_final",
+          "label": "👁️ SADDLER (FINAL)",
+          "color": "#b91c1c",
+          "group": "Boss"
+        },
+        {
+          "value": "spawn_random",
+          "label": "🎲 RANDOM ENEMY",
+          "color": "#22d3ee",
+          "group": "Special"
+        },
+        {
+          "value": "switch_leon",
+          "label": "🧑 PLAY AS LEON",
+          "color": "#38bdf8",
+          "group": "Character Swap"
+        },
+        {
+          "value": "switch_ashley",
+          "label": "👱‍♀️ PLAY AS ASHLEY",
+          "color": "#f472b6",
+          "group": "Character Swap"
+        },
+        {
+          "value": "switch_ada",
+          "label": "💃 PLAY AS ADA",
+          "color": "#ef4444",
+          "group": "Character Swap"
+        },
+        {
+          "value": "switch_wesker",
+          "label": "🕶️ PLAY AS WESKER",
+          "color": "#a855f7",
+          "group": "Character Swap"
+        },
+        {
+          "value": "switch_luis",
+          "label": "🧥 PLAY AS LUIS",
+          "color": "#f59e0b",
+          "group": "Character Swap"
+        },
+        {
+          "value": "switch_krauser",
+          "label": "🗡️ PLAY AS KRAUSER",
+          "color": "#fb923c",
+          "group": "Character Swap"
+        },
+        {
+          "value": "switch_hunk",
+          "label": "🎭 PLAY AS HUNK",
+          "color": "#94a3b8",
+          "group": "Character Swap"
+        }
+      ],
+      "preset": {
+        "enabled": true,
+        "profileName": "RE4xTamsfinity",
+        "title": "Resident Evil 4 | Tamsfinity Edition",
+        "badge": "8 Actions & 10 Events",
+        "icon": "skull",
+        "accentColor": "#dc2626",
+        "description": "Preset TikTok LIVE Resident Evil 4: 100 Likes/Rose (Ganado), Finger Heart (Colmillos), Rosa (Dr. Salvador), Perfume (Brute), Doughnut (Garrador), Mishka (Regenerador), Money Gun (El Gigante) & Galaxy (Saddler).",
+        "descriptionEn": "TikTok LIVE Resident Evil 4 preset: 100 Likes/Rose (Ganado), Finger Heart (Colmillos), Rosa (Dr. Salvador), Perfume (Brute), Doughnut (Garrador), Mishka (Regenerador), Money Gun (El Gigante) & Galaxy (Saddler).",
+        "templateUrl": "",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "re4"
+      }
     }
   ],
   "bundles": [
@@ -1318,16 +1625,16 @@
       "order": 1,
       "name": "Malvin x Tamsfinity",
       "nameEn": "Malvin x Tamsfinity",
-      "subtitle": "All-Access Pass · Semua Game Malvin Gaming",
-      "subtitleEn": "All-Access Pass · All Malvin Gaming Games",
+      "subtitle": "All-Access Pass · Semua Game Malvin x Tamsfinity",
+      "subtitleEn": "All-Access Pass · All Malvin x Tamsfinity Games",
       "badge": "ALL-ACCESS PASS",
       "themeColor": "#00d2ff",
       "accentGradient": "linear-gradient(135deg, #00d2ff, #0070f3)",
       "headerBackground": "linear-gradient(135deg, #0b1a30 0%, #1e1338 50%, #0d2836 100%)",
-      "iconUrl": "assets/mbg-icon.png",
-      "bannerUrl": "",
-      "description": "1 langganan bulanan untuk mengakses seluruh game interaktif kolaborasi Malvin Gaming x Tamsfinity. Cukup 1 akun (email & password) untuk login di semua game dalam daftar!",
-      "descriptionEn": "1 monthly subscription to access all Malvin Gaming x Tamsfinity interactive games. Use a single account (email & password) across all included games!",
+      "iconUrl": "assets/malvin-tamsfinity-icon.png",
+      "bannerUrl": "assets/malvin-tamsfinity-banner.jpg",
+      "description": "1 langganan bulanan untuk mengakses seluruh game interaktif Malvin x Tamsfinity (termasuk RDR2, Arena Jagoan, dll., kecuali mod eksklusif terpisah). Cukup 1 akun email & password untuk login di semua game!",
+      "descriptionEn": "1 monthly subscription to access all Malvin x Tamsfinity interactive games (including RDR2, Arena Jagoan, etc., excluding separate exclusive mods). Use a single email & password across all games!",
       "includedGames": [
         "mbg",
         "fng",
@@ -1336,7 +1643,10 @@
         "sawit",
         "gtav",
         "sdtbjr",
-        "trktmb"
+        "trktmb",
+        "rdr2",
+        "arena-jagoan",
+        "re4"
       ],
       "license": {
         "mode": "gamedev",

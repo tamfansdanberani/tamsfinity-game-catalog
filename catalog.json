@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T06:19:04.944Z",
+  "updatedAt": "2026-12-27T06:30:27.817Z",
   "games": [
     {
       "slug": "mbg",
@@ -1377,7 +1377,7 @@
         "durationCommands": []
       },
       "installer": {
-        "enabled": true,
+        "enabled": false,
         "type": "game_mod",
         "githubRepo": "",
         "assetName": "RE4_Tamsfinity_Customer.zip",

@@ -1,0 +1,149 @@
+[
+  {
+    "value": "bantu_semangat",
+    "label": "💪 Semangat (Tegakkan Badan + Ngebut 5 dtk)",
+    "group": "Tim Bantu",
+    "color": "#10b981",
+    "supportsDuration": false
+  },
+  {
+    "value": "bantu_gyro",
+    "label": "🌀 Gasing Gyro (Stabil 12 dtk)",
+    "group": "Tim Bantu",
+    "color": "#38bdf8",
+    "supportsDuration": true
+  },
+  {
+    "value": "bantu_jaring",
+    "label": "🥅 Jaring Selamat (+1 Nyawa Cadangan)",
+    "group": "Tim Bantu",
+    "color": "#22c55e",
+    "supportsDuration": false
+  },
+  {
+    "value": "bantu_sapu",
+    "label": "🧹 Sapu Bersih (Buang Barbel, Gagak, Angin)",
+    "group": "Tim Bantu",
+    "color": "#84cc16",
+    "supportsDuration": false
+  },
+  {
+    "value": "bantu_roket",
+    "label": "🚀 Roket Pantat (Melesat + Kebal)",
+    "group": "Tim Bantu",
+    "color": "#f59e0b",
+    "supportsDuration": false
+  },
+  {
+    "value": "naik_level",
+    "label": "⬆️ Naik Level (jumlah = berapa level)",
+    "group": "Tim Bantu",
+    "color": "#4ade80",
+    "supportsDuration": false
+  },
+  {
+    "value": "bantu_garuda",
+    "label": "🦅 Garuda Emas (+3 Level, Film)",
+    "group": "Tim Bantu",
+    "color": "#facc15",
+    "supportsDuration": false
+  },
+  {
+    "value": "ikut_balon",
+    "label": "🎈 Balon Penonton (gratis)",
+    "group": "Tim Bantu",
+    "color": "#3ddc84",
+    "supportsDuration": false
+  },
+  {
+    "value": "serang_burung",
+    "label": "🐦‍⬛ Serangan Gagak",
+    "group": "Tim Sabotase",
+    "color": "#64748b",
+    "supportsDuration": false
+  },
+  {
+    "value": "barbel_kiri",
+    "label": "🏋️ Barbel Kiri (+20 kg)",
+    "group": "Tim Sabotase",
+    "color": "#fb7185",
+    "supportsDuration": false
+  },
+  {
+    "value": "barbel_kanan",
+    "label": "🏋️ Barbel Kanan (+20 kg)",
+    "group": "Tim Sabotase",
+    "color": "#f43f5e",
+    "supportsDuration": false
+  },
+  {
+    "value": "serang_angin",
+    "label": "💨 Angin Kencang (8 dtk)",
+    "group": "Tim Sabotase",
+    "color": "#60a5fa",
+    "supportsDuration": true
+  },
+  {
+    "value": "ban_kempes",
+    "label": "📌 Ban Kempes (10 dtk)",
+    "group": "Tim Sabotase",
+    "color": "#ec4899",
+    "supportsDuration": true
+  },
+  {
+    "value": "rem_blong",
+    "label": "🛞 Rem Blong (8 dtk)",
+    "group": "Tim Sabotase",
+    "color": "#f97316",
+    "supportsDuration": true
+  },
+  {
+    "value": "serang_petir",
+    "label": "⚡ Petir Menyambar",
+    "group": "Tim Sabotase",
+    "color": "#a855f7",
+    "supportsDuration": false
+  },
+  {
+    "value": "goyang_tali",
+    "label": "🪢 Goyang Tali (8 dtk)",
+    "group": "Tim Sabotase",
+    "color": "#8b5cf6",
+    "supportsDuration": true
+  },
+  {
+    "value": "serang_tornado",
+    "label": "🌪️ Tornado (10 dtk, Film)",
+    "group": "Tim Sabotase",
+    "color": "#0ea5e9",
+    "supportsDuration": true
+  },
+  {
+    "value": "serang_meteor",
+    "label": "☄️ METEOR (Film)",
+    "group": "Tim Sabotase",
+    "color": "#ef4444",
+    "supportsDuration": false
+  },
+  {
+    "value": "turun_level",
+    "label": "⬇️ Turun Level (jumlah = berapa level)",
+    "group": "Tim Sabotase",
+    "color": "#dc2626",
+    "supportsDuration": false
+  },
+  {
+    "value": "chaos_total",
+    "label": "💥 CHAOS TOTAL (15 dtk, Film)",
+    "group": "Chaos Global",
+    "color": "#b91c1c",
+    "supportsDuration": true
+  },
+  {
+    "value": "reset_game",
+    "label": "🔄 Mulai Ulang dari Level 1",
+    "group": "Chaos Global",
+    "color": "#94a3b8",
+    "supportsDuration": false
+  }
+]

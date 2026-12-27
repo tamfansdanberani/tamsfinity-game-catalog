@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T18:16:40.194Z",
+  "updatedAt": "2026-12-27T20:36:36.966Z",
   "games": [
     {
       "slug": "mbg",
@@ -1738,6 +1738,127 @@
         "descriptionEn": "Panjat Pinang Sultan preset: comment, tap, or follow to join the tower, gifts to boost or sabotage.",
         "templateUrl": "presets/panjatpinang.json"
       }
+    },
+    {
+      "slug": "rodanekat",
+      "actionGameId": "rodanekat",
+      "presetKey": "rodanekat",
+      "enabled": true,
+      "order": 12,
+      "name": "Roda Nekat | Tamsfinity Original",
+      "actionLabel": "Roda Nekat (Original Tamsfinity)",
+      "subtitle": "Sepeda Roda Satu 3D di Atas Tali: Bantu atau Jatuhkan!",
+      "subtitleEn": "3D Unicycle Tightrope: Help Him or Make Him Fall!",
+      "version": "v2.3.0",
+      "badge": "Original",
+      "themeColor": "#8b5cf6",
+      "accentGradient": "linear-gradient(135deg, #8b5cf6, #38bdf8)",
+      "headerBackground": "linear-gradient(135deg, #160b3a 0%, #2a1470 50%, #0a2f52 100%)",
+      "iconUrl": "assets/rodanekat-icon.png",
+      "bannerUrl": "",
+      "description": "Game sepeda roda satu 3D orisinal Tamsfinity! Pengendara menyeberangi tali di 12 arena yang berganti tiap level, dari kota sampai stasiun angkasa, sejauh 100 level penuh rintangan, sementara gift penonton mengirim gagak, barbel, tornado, dan meteor, atau menolongnya dengan jaring, gyro, dan Garuda Emas.",
+      "descriptionEn": "Tamsfinity's original 3D unicycle game! The rider crosses tightropes across 12 arenas that change every level, from the city to a space station, through 100 levels of obstacles, while viewer gifts send crows, barbells, tornadoes, and meteors, or help with safety nets, a gyro, and the Golden Garuda.",
+      "features": [
+        "100 Level, 12 Arena 3D + 9 Karakter (termasuk Ibu Kost & Kineticlops)",
+        "Bar Keseimbangan + Fisika Roda Satu",
+        "4 Film Gift Besar: Garuda, Meteor, Tornado, Chaos",
+        "21 Aksi, Audio Bebas Hak Cipta, Webhook HMAC"
+      ],
+      "featuresEn": [
+        "100 Levels, 12 3D Arenas + 9 Characters (including Ibu Kost & Kineticlops)",
+        "Balance Bar + Unicycle Physics",
+        "4 Big-Gift Films: Garuda, Meteor, Tornado, Chaos",
+        "21 Actions, Royalty-Free Audio, HMAC Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "rodanekat",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Roda Nekat.",
+        "successInstruction": "Buka <b>Roda Nekat</b> lalu login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rodanekat-v2.3.0/RodaNekat_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "RodaNekat_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "RodaNekat.exe"
+        ],
+        "launchExe": "RodaNekat.exe",
+        "launchLabel": "Mainkan Roda Nekat",
+        "launchLabelEn": "Play Roda Nekat",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "config.json"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      },
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6813",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "serang_burung",
+        "avatarProxyFormat": "none",
+        "durationCommands": [
+          "bantu_gyro",
+          "serang_angin",
+          "ban_kempes",
+          "rem_blong",
+          "goyang_tali",
+          "serang_tornado",
+          "chaos_total"
+        ]
+      },
+      "commandsUrl": "commands/rodanekat.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "rodanekat",
+        "profileName": "RodaNekatxTamsfinity",
+        "title": "Roda Nekat · Tamsfinity Original",
+        "badge": "25 Actions · 23 Events",
+        "icon": "pedal_bike",
+        "accentColor": "#8b5cf6",
+        "description": "Preset resmi Roda Nekat: follow dan Rose mengirim gagak, tap menyemangati, ketik \"ikut\" untuk naik balon, gift besar memanggil Garuda, Tornado, Meteor, atau Chaos.",
+        "descriptionEn": "Official Roda Nekat preset: follows and Roses send crows, taps cheer the rider, comment \"ikut\" to ride a balloon, big gifts summon the Garuda, Tornado, Meteor, or Chaos.",
+        "templateUrl": "presets/rodanekat.json"
+      }
     }
   ],
   "bundles": [
@@ -1768,7 +1889,8 @@
         "trktmb",
         "rdr2",
         "arena-jagoan",
-        "panjatpinang"
+        "panjatpinang",
+        "rodanekat"
       ],
       "license": {
         "mode": "gamedev",

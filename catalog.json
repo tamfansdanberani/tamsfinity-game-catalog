@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T10:49:53.294Z",
+  "updatedAt": "2026-12-28T15:13:58.004Z",
   "games": [
     {
       "slug": "mbg",
@@ -1009,25 +1009,25 @@
       "actionLabel": "Sedot Banjir (Malvin Gaming)",
       "subtitle": "Simulasi Kapal Penyedot Banjir Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Flood Pumping Ship Simulator for TikTok LIVE",
-      "version": "v4.1",
+      "version": "v5.0",
       "badge": "Official Collab",
       "themeColor": "#0ea5e9",
       "accentGradient": "linear-gradient(135deg, #0ea5e9, #0369a1)",
       "headerBackground": "linear-gradient(135deg, rgba(12, 42, 64, 0.90) 0%, rgba(15, 23, 42, 0.85) 50%, rgba(14, 58, 92, 0.90) 100%)",
       "iconUrl": "assets/sdtbjr-icon.png",
       "bannerUrl": "assets/sdtbjr-banner.jpg",
-      "description": "Operasikan 4 kapal penyedot (SB-01, Hovercraft SAR, Raja Keruk, Pinisi Naga) di Desa Sukamaju & kawasan Monas–DPR bersama penonton TikTok LIVE! Dilengkapi warga & rakit darurat, pengaturan sedotan kapal, support layar portrait 9:16 TikTok, air bertahap, UFO, Naga Air, Blackhole, Meteor, Portal Langit, hingga gacha relik.",
-      "descriptionEn": "Operate 4 flood-pumping ships (SB-01, Rescue Hovercraft, Dredger King, Dragon Pinisi) across Sukamaju Village & the Monas–DPR district with TikTok LIVE viewers! Features rescue citizens & rafts, adjustable boat pump speed, native 9:16 TikTok portrait support, progressive flood drainage, UFOs, Water Dragons, Blackholes, Meteors, Sky Portals, and relic gacha.",
+      "description": "Operasikan 4 kapal penyedot (SB-01, Hovercraft SAR, Raja Keruk, Pinisi Naga) di 2 peta pilihan — Jakarta (Monas & DPR) dan Kota Bogor (Tol Jagorawi & Istana Bogor) — bersama penonton TikTok LIVE! Dilengkapi 29 aksi interaktif (Paus Raksasa, Tornado, Helikopter Bucket, Gunung Api, Bulan Jatuh, Toren Air, Penjara Kapal, Warga Penonton ber-avatar, UFO, Naga Air, Blackhole, Meteor, Portal Langit, hingga gacha relik), antrean visual otomatis, dan support layar portrait 9:16 TikTok.",
+      "descriptionEn": "Operate 4 flood-pumping ships (SB-01, Rescue Hovercraft, Dredger King, Dragon Pinisi) across 2 selectable maps — Jakarta (Monas & DPR) and Bogor City (Jagorawi Toll & Bogor Palace) — with TikTok LIVE viewers! Features 29 interactive actions (Giant Whale, Drain Tornado, Bucket Helicopter, Volcano Eruption, Falling Moon, Falling Water Tank, Boat Cage, Swimming Viewers with avatars, UFOs, Water Dragons, Blackholes, Meteors, Sky Portals, and relic gacha), automatic visual queue, and native 9:16 TikTok portrait support.",
       "features": [
-        "4 Model Kapal + Auto-Upgrade & Warga Evakuasi",
-        "21 Aksi Interaktif TikTok LIVE & Avatar Gifter",
-        "Support Portrait 9:16 TikTok + Atur Sedotan Kapal",
+        "2 Map Pilihan (Jakarta Monas-DPR & Kota Bogor)",
+        "4 Model Kapal + Auto-Upgrade & Warga Penonton Avatar",
+        "29 Aksi Interaktif TikTok LIVE + Antrean Visual Otomatis",
         "Webhook HMAC-SHA256 Resmi Tamsfinity"
       ],
       "featuresEn": [
-        "4 Ship Models + Auto-Upgrade & Citizen Evacuation",
-        "21 Interactive TikTok LIVE Actions & Gifter Avatars",
-        "9:16 TikTok Portrait Support + Adjustable Boat Pump",
+        "2 Selectable Maps (Jakarta Monas-DPR & Bogor City)",
+        "4 Ship Models + Auto-Upgrade & Swimming Viewer Avatars",
+        "29 Interactive TikTok LIVE Actions + Automatic Visual Queue",
         "Official Tamsfinity HMAC-SHA256 Webhook"
       ],
       "license": {
@@ -1050,7 +1050,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v4.1/SedotBanjir_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v5.0/SedotBanjir_Tamsfinity_Customer.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6821",

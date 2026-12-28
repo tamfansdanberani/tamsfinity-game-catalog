@@ -30,6 +30,24 @@
     "group": "Tim Baik (Sedot Banjir)"
   },
   {
+    "value": "paus",
+    "label": "🐋 Paus Raksasa (Tim Baik)",
+    "color": "#06b6d4",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "tornado",
+    "label": "🌪️ Tornado Penyedot (Tim Baik)",
+    "color": "#38bdf8",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
+    "value": "heli_bucket",
+    "label": "🚁 Helikopter Bucket (Tim Baik)",
+    "color": "#10b981",
+    "group": "Tim Baik (Sedot Banjir)"
+  },
+  {
     "value": "drone",
     "label": "🛸 UFO Penyedot (Tim Baik)",
     "color": "#2dd4bf",
@@ -84,6 +102,30 @@
     "group": "Tim Jahat (Tambah Banjir)"
   },
   {
+    "value": "gunung",
+    "label": "🌋 Gunung Api Meletus (Tim Jahat)",
+    "color": "#ea580c",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "bulan",
+    "label": "🌕 Bulan Jatuh (Tim Jahat)",
+    "color": "#f59e0b",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "toren",
+    "label": "🛢️ Toren Air Jatuh (Tim Jahat)",
+    "color": "#fb923c",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
+    "value": "penjara",
+    "label": "⛓️ Penjara Kapal (Detik)",
+    "color": "#e11d48",
+    "group": "Tim Jahat (Tambah Banjir)"
+  },
+  {
     "value": "pump_off",
     "label": "🔴 Pompa OFF",
     "color": "#f87171",
@@ -93,6 +135,12 @@
     "value": "gacha",
     "label": "🎰 Gacha Pengali Relik",
     "color": "#c084fc",
+    "group": "Gacha & Kontrol Ronde"
+  },
+  {
+    "value": "warga",
+    "label": "🏊 Warga Penonton (Menit)",
+    "color": "#38bdf8",
     "group": "Gacha & Kontrol Ronde"
   },
   {

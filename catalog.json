@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T15:13:58.004Z",
+  "updatedAt": "2026-12-28T16:11:47.974Z",
   "games": [
     {
       "slug": "mbg",
@@ -1065,11 +1065,11 @@
         "enabled": true,
         "profileName": "SedotBanjirxTamsfinity",
         "title": "Sedot Banjir · Tamsfinity Edition",
-        "badge": "16 Actions · 16 Events",
+        "badge": "24 Actions · 24 Events",
         "icon": "water",
         "accentColor": "#0ea5e9",
-        "description": "Preset resmi Sedot Banjir (Malvin Gaming): Sedot Air, Pompa Portabel, Pusaran Penyedot, Blackhole Penyedot, Naga Air, UFO Penyedot, Tambah Air, Ember Air, Hujan Deras, Tsunami, Meteor Banjir, Portal Langit, Gacha Pengali Relik, dan Kontrol Ronde.",
-        "descriptionEn": "Official Sedot Banjir (Malvin Gaming) preset: Drain Water, Portable Pump, Drain Vortex, Drain Blackhole, Water Dragon, Rescue UFO, Add Water, Water Bucket, Heavy Rain, Tsunami, Flood Meteor, Sky Portal, Relic Multiplier Gacha, and Round Controls.",
+        "description": "Preset resmi Sedot Banjir v5.0 (Malvin Gaming): Sedot Air, Pompa Portabel, Pusaran Penyedot, Blackhole Penyedot, Naga Air, Paus Raksasa, Tornado Penyedot, Helikopter Bucket, UFO Penyedot, Tambah Air, Ember Air, Hujan Deras, Tsunami, Meteor Banjir, Portal Langit, Gunung Api Meletus, Bulan Jatuh, Toren Air Jatuh, Penjara Kapal, Warga Penonton, Gacha Pengali Relik, dan Kontrol Ronde.",
+        "descriptionEn": "Official Sedot Banjir v5.0 (Malvin Gaming) preset: Drain Water, Portable Pump, Drain Vortex, Drain Blackhole, Water Dragon, Giant Whale, Drain Tornado, Bucket Helicopter, Rescue UFO, Add Water, Water Bucket, Heavy Rain, Tsunami, Flood Meteor, Sky Portal, Volcano Eruption, Falling Moon, Falling Water Tank, Boat Cage, Swimming Viewers, Relic Multiplier Gacha, and Round Controls.",
         "templateUrl": "presets/sdtbjr.json",
         "templateFallbackUrl": "",
         "localTemplateKey": "sdtbjr"

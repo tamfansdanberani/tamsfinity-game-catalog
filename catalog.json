@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T11:46:27.042Z",
+  "updatedAt": "2026-12-29T13:02:56.764Z",
   "games": [
     {
       "slug": "mbg",
@@ -1009,7 +1009,7 @@
       "actionLabel": "Sedot Banjir (Malvin Gaming)",
       "subtitle": "Simulasi Kapal Penyedot Banjir Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Flood Pumping Ship Simulator for TikTok LIVE",
-      "version": "v5.0",
+      "version": "v5.1",
       "badge": "Official Collab",
       "themeColor": "#0ea5e9",
       "accentGradient": "linear-gradient(135deg, #0ea5e9, #0369a1)",
@@ -1019,14 +1019,14 @@
       "description": "Operasikan 4 kapal penyedot (SB-01, Hovercraft SAR, Raja Keruk, Pinisi Naga) di 2 peta pilihan — Jakarta (Monas & DPR) dan Kota Bogor (Tol Jagorawi & Istana Bogor) — bersama penonton TikTok LIVE! Dilengkapi 29 aksi interaktif (Paus Raksasa, Tornado, Helikopter Bucket, Gunung Api, Bulan Jatuh, Toren Air, Penjara Kapal, Warga Penonton ber-avatar, UFO, Naga Air, Blackhole, Meteor, Portal Langit, hingga gacha relik), antrean visual otomatis, dan support layar portrait 9:16 TikTok.",
       "descriptionEn": "Operate 4 flood-pumping ships (SB-01, Rescue Hovercraft, Dredger King, Dragon Pinisi) across 2 selectable maps — Jakarta (Monas & DPR) and Bogor City (Jagorawi Toll & Bogor Palace) — with TikTok LIVE viewers! Features 29 interactive actions (Giant Whale, Drain Tornado, Bucket Helicopter, Volcano Eruption, Falling Moon, Falling Water Tank, Boat Cage, Swimming Viewers with avatars, UFOs, Water Dragons, Blackholes, Meteors, Sky Portals, and relic gacha), automatic visual queue, and native 9:16 TikTok portrait support.",
       "features": [
-        "2 Map Pilihan (Jakarta Monas-DPR & Kota Bogor)",
-        "4 Model Kapal + Auto-Upgrade & Warga Penonton Avatar",
+        "2 Map Pilihan (Jakarta Monas-DPR & Kota Bogor) + Suasana Pagi",
+        "Auto-Save Lanjutkan Ronde, Papan Top Gifter & Panah Arah Air",
         "29 Aksi Interaktif TikTok LIVE + Antrean Visual Otomatis",
         "Webhook HMAC-SHA256 Resmi Tamsfinity"
       ],
       "featuresEn": [
-        "2 Selectable Maps (Jakarta Monas-DPR & Bogor City)",
-        "4 Ship Models + Auto-Upgrade & Swimming Viewer Avatars",
+        "2 Selectable Maps (Jakarta Monas-DPR & Bogor City) + Dawn Lighting",
+        "Auto-Save Resume Round, Live Top Gifter Board & Water Compass",
         "29 Interactive TikTok LIVE Actions + Automatic Visual Queue",
         "Official Tamsfinity HMAC-SHA256 Webhook"
       ],
@@ -1050,7 +1050,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v5.0/SedotBanjir_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v5.1/SedotBanjir_Tamsfinity_Customer.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6821",

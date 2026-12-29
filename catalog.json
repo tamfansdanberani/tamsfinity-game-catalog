@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T16:11:47.974Z",
+  "updatedAt": "2026-12-29T11:00:25.969Z",
   "games": [
     {
       "slug": "mbg",
@@ -1749,7 +1749,7 @@
       "actionLabel": "Roda Nekat (Original Tamsfinity)",
       "subtitle": "Sepeda Roda Satu 3D di Atas Tali: Bantu atau Jatuhkan!",
       "subtitleEn": "3D Unicycle Tightrope: Help Him or Make Him Fall!",
-      "version": "v2.3.0",
+      "version": "v2.3.1",
       "badge": "Original",
       "themeColor": "#8b5cf6",
       "accentGradient": "linear-gradient(135deg, #8b5cf6, #38bdf8)",
@@ -1800,7 +1800,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rodanekat-v2.3.0/RodaNekat_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rodanekat-v2.3.1/RodaNekat_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,

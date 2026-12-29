@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T11:00:25.969Z",
+  "updatedAt": "2026-12-29T11:46:27.042Z",
   "games": [
     {
       "slug": "mbg",
@@ -1213,7 +1213,7 @@
       "actionLabel": "Arena Jagoan (Original Tamsfinity)",
       "subtitle": "Duel 3D Juara Bertahan Interaktif TikTok LIVE",
       "subtitleEn": "Interactive 3D King-of-the-Ring for TikTok LIVE",
-      "version": "v0.5.6",
+      "version": "v0.6.0",
       "badge": "Original",
       "themeColor": "#ffc53d",
       "accentGradient": "linear-gradient(135deg, #ffc53d, #e8413a)",
@@ -1223,13 +1223,13 @@
       "description": "Game duel 3D orisinal Tamsfinity untuk TikTok LIVE! Penonton naik ring sebagai jagoan, gift menambah nyawa dan senjata, dan juara bertahan selama HP-nya tersisa.",
       "descriptionEn": "Tamsfinity's original 3D duel game for TikTok LIVE! Viewers enter the ring as fighters, gifts add health and weapons, and the champion stays on while their HP lasts.",
       "features": [
-        "Juara Bertahan 1 vs 1 Otomatis",
+        "Mode 1v1, 1v2 & Free For All (5 Petarung)",
         "12 Karakter 3D Orisinal + Sinematik Jurus",
         "Audio & Musik Bebas Hak Cipta",
         "3 Senjata, Perisai, Mode Sultan & Webhook HMAC"
       ],
       "featuresEn": [
-        "Automatic 1v1 King of the Ring",
+        "1v1, 1v2 & Free For All (Up to 5 Fighters)",
         "12 Original 3D Fighters + Ultimate Cinematics",
         "Royalty-Free Procedural Audio & Music",
         "3 Weapons, Shield, Sultan Mode & HMAC Webhook"
@@ -1264,7 +1264,7 @@
         "bundleSlug": "malvin-pass",
         "hideStandaloneCard": true
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/arja-v0.5.6/ArenaJagoan_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/arja-v0.6.0/ArenaJagoan_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "webhook": {
         "enabled": true,

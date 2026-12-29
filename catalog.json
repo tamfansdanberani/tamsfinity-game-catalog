@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T17:42:00.595Z",
+  "updatedAt": "2026-12-29T18:23:11.062Z",
   "games": [
     {
       "slug": "mbg",
@@ -1009,7 +1009,7 @@
       "actionLabel": "Sedot Banjir (Malvin Gaming)",
       "subtitle": "Simulasi Kapal Penyedot Banjir Interaktif TikTok LIVE",
       "subtitleEn": "Interactive Flood Pumping Ship Simulator for TikTok LIVE",
-      "version": "v5.2",
+      "version": "v5.3",
       "badge": "Official Collab",
       "themeColor": "#0ea5e9",
       "accentGradient": "linear-gradient(135deg, #0ea5e9, #0369a1)",
@@ -1050,7 +1050,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v5.2/SedotBanjir_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sdtbjr-v5.3/SedotBanjir_Tamsfinity_Customer.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6821",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T06:33:50Z",
+  "updatedAt": "2026-12-30T11:35:05Z",
   "games": [
     {
       "slug": "mbg",
@@ -1859,6 +1859,108 @@
         "descriptionEn": "Official Roda Nekat preset: follows and Roses send crows, taps cheer the rider, comment \"ikut\" to ride a balloon, big gifts summon the Garuda, Tornado, Meteor, or Chaos.",
         "templateUrl": "presets/rodanekat.json"
       }
+    },
+    {
+      "slug": "srm",
+      "actionGameId": "srm",
+      "presetKey": "srm",
+      "enabled": true,
+      "order": 13,
+      "name": "Sperm | Tamsfinity Edition",
+      "actionLabel": "Sperm (Malvin Gaming)",
+      "subtitle": "Balapan Menuju Sel Telur Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive Race to the Egg Contest for TikTok LIVE",
+      "version": "v1.0",
+      "badge": "Official Collab",
+      "themeColor": "#06b6d4",
+      "accentGradient": "linear-gradient(135deg, #06b6d4, #ec4899)",
+      "headerBackground": "linear-gradient(135deg, rgba(8, 51, 68, 0.92) 0%, rgba(15, 23, 42, 0.88) 50%, rgba(131, 24, 67, 0.90) 100%)",
+      "iconUrl": "assets/srm-icon.png",
+      "bannerUrl": "assets/srm-banner.webp",
+      "description": "Game balapan mikroskopis interaktif untuk TikTok LIVE! Berenang melewati 10 level rintangan sel merah dan penjara menuju sel telur, sementara penonton membantu lewat Tim Baik (Turbo, Perisai, Teman, Nyawa) atau menjahili lewat Tim Jahat (Dorong, Lendir, Flashbang, Gempa, Kurung, Turun Level, Galaxy) serta Gacha Interaksi.",
+      "descriptionEn": "Interactive microscopic race game for TikTok LIVE! Swim through 10 levels of red-cell and cage obstacles to reach the egg, while viewers help via Team Good (Turbo, Shield, Friend, Extra Life) or prank via Team Evil (Push, Slime, Flashbang, Earthquake, Cage, Level Down, Galaxy) plus Interaction Gacha.",
+      "features": [
+        "10 Level Balapan + Cutscene Pembuahan",
+        "20 Aksi Tim Baik, Tim Jahat & Gacha Interaksi",
+        "Login Lisensi Malvin x Tamsfinity [F11]",
+        "Webhook HMAC-SHA256 Resmi Tamsfinity"
+      ],
+      "featuresEn": [
+        "10 Race Levels + Fertilization Cutscene",
+        "20 Team Good, Team Evil & Interaction Gacha Actions",
+        "Malvin x Tamsfinity License Login [F11]",
+        "Official Tamsfinity HMAC-SHA256 Webhook"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "srm",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": false,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Sperm.",
+        "successInstruction": "Buka game <b>Sperm.exe</b> dan login menggunakan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/srm-v1.0/Sperm_Tamsfinity_Customer_v1.0.zip",
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6823",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "dorong",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/srm.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "SpermxTamsfinity",
+        "title": "Sperm · Tamsfinity Edition",
+        "badge": "20 Actions · 15 Events",
+        "icon": "bolt",
+        "accentColor": "#06b6d4",
+        "description": "Preset resmi Sperm (Malvin Gaming): Tim Jahat (Dorong, Lendir, Flashbang, Gempa, Kurung, Turun Level, Galaxy, Penjara, Sel Merah), Tim Baik (Turbo, Teman, Perisai, Nyawa, Naik Level), Gacha Interaksi, dan Kontrol Streamer.",
+        "descriptionEn": "Official Sperm (Malvin Gaming) preset: Team Evil (Push, Slime, Flashbang, Quake, Cage, Level Down, Galaxy, Trap, Red Cell), Team Good (Turbo, Friend, Shield, Life, Level Up), Interaction Gacha, and Streamer Controls.",
+        "templateUrl": "presets/srm.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "srm"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "Sperm_Tamsfinity_Customer_v1.0.zip",
+        "targetExe": "",
+        "processNames": [
+          "Sperm.exe"
+        ],
+        "launchExe": "Sperm.exe",
+        "launchLabel": "Mainkan Sperm",
+        "launchLabelEn": "Play Sperm",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      }
     }
   ],
   "bundles": [
@@ -1890,7 +1992,8 @@
         "rdr2",
         "arena-jagoan",
         "panjatpinang",
-        "rodanekat"
+        "rodanekat",
+        "srm"
       ],
       "license": {
         "mode": "gamedev",

@@ -1,0 +1,122 @@
+[
+  {
+    "label": "💨 Dorong (Tim Jahat)",
+    "color": "#ef4444",
+    "group": "Tim Jahat",
+    "value": "dorong"
+  },
+  {
+    "label": "🧪 Lendir di Layar (Tim Jahat)",
+    "color": "#f43f5e",
+    "group": "Tim Jahat",
+    "value": "silau"
+  },
+  {
+    "label": "⚡ Flashbang (Tim Jahat)",
+    "color": "#fb7185",
+    "group": "Tim Jahat",
+    "value": "flashbang"
+  },
+  {
+    "label": "🌋 Gempa (Tim Jahat)",
+    "color": "#dc2626",
+    "group": "Tim Jahat",
+    "value": "gempa"
+  },
+  {
+    "label": "⛓️ Kurung (Tim Jahat)",
+    "color": "#b91c1c",
+    "group": "Tim Jahat",
+    "value": "kurung"
+  },
+  {
+    "label": "⬇️ Turun Level (Tim Jahat)",
+    "color": "#991b1b",
+    "group": "Tim Jahat",
+    "value": "turun"
+  },
+  {
+    "label": "🔄 Ke Level 1 (Tim Jahat)",
+    "color": "#7f1d1d",
+    "group": "Tim Jahat",
+    "value": "ulang"
+  },
+  {
+    "label": "🚧 Penjara di Depan (Tim Jahat)",
+    "color": "#e11d48",
+    "group": "Tim Jahat",
+    "value": "jebakan"
+  },
+  {
+    "label": "🔴 Sel Merah di Depan (Tim Jahat)",
+    "color": "#be123c",
+    "group": "Tim Jahat",
+    "value": "sel"
+  },
+  {
+    "label": "🚀 Turbo (Tim Baik)",
+    "color": "#06b6d4",
+    "group": "Tim Baik",
+    "value": "turbo"
+  },
+  {
+    "label": "🤝 Teman Penghancur (Tim Baik)",
+    "color": "#22d3ee",
+    "group": "Tim Baik",
+    "value": "teman"
+  },
+  {
+    "label": "🛡️ Perisai (Tim Baik)",
+    "color": "#38bdf8",
+    "group": "Tim Baik",
+    "value": "perisai"
+  },
+  {
+    "label": "❤️ Tambah Nyawa (Tim Baik)",
+    "color": "#10b981",
+    "group": "Tim Baik",
+    "value": "nyawa"
+  },
+  {
+    "label": "⬆️ Naik Level (Tim Baik)",
+    "color": "#34d399",
+    "group": "Tim Baik",
+    "value": "naik"
+  },
+  {
+    "label": "🎰 Gacha Interaksi",
+    "color": "#a855f7",
+    "group": "Gacha",
+    "value": "roda"
+  },
+  {
+    "label": "🏆 Menang Instan",
+    "color": "#f59e0b",
+    "group": "Streamer",
+    "value": "win"
+  },
+  {
+    "label": "💀 Kalah Instan",
+    "color": "#64748b",
+    "group": "Streamer",
+    "value": "lose"
+  },
+  {
+    "label": "➕ WINS +1",
+    "color": "#22c55e",
+    "group": "Streamer",
+    "value": "win_plus"
+  },
+  {
+    "label": "➖ WINS -1",
+    "color": "#f97316",
+    "group": "Streamer",
+    "value": "win_minus"
+  },
+  {
+    "label": "🔁 Ulang Ronde",
+    "color": "#3b82f6",
+    "group": "Streamer",
+    "value": "restart"
+  }
+]

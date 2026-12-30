@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T11:50:34Z",
+  "updatedAt": "2026-12-30T12:51:19Z",
   "games": [
     {
       "slug": "mbg",
@@ -1949,6 +1949,106 @@
         "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
         "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
       }
+    },
+    {
+      "slug": "loncat-rawa",
+      "actionGameId": "loncat-rawa",
+      "presetKey": "loncat-rawa",
+      "enabled": true,
+      "order": 14,
+      "name": "Loncat Rawa | Tamsfinity Edition",
+      "actionLabel": "Loncat Rawa (Malvin Gaming)",
+      "subtitle": "Loncat di Rawa Malam 50 Level Interaktif TikTok LIVE",
+      "subtitleEn": "50-Level Night Swamp Jumping Game for TikTok LIVE",
+      "version": "v1.0",
+      "badge": "Official Collab",
+      "themeColor": "#10b981",
+      "accentGradient": "linear-gradient(135deg, #10b981, #eab308)",
+      "headerBackground": "linear-gradient(135deg, rgba(6, 78, 59, 0.92) 0%, rgba(15, 23, 42, 0.88) 50%, rgba(113, 63, 18, 0.90) 100%)",
+      "iconUrl": "assets/loncat-rawa-icon.png",
+      "bannerUrl": "assets/loncat-rawa-banner.webp",
+      "description": "Game parkour rawa malam 50 level interaktif untuk TikTok LIVE! Loncat dari pijakan ke pijakan menuju gapura keluar, sementara penonton membantu (Naik Level, Tonjok Mati, Selamat dari Reset) atau mengganggu (Turun Level, Tonjok Raksasa, Tonjok Nyala, Reset Level 1, Roda Acak).",
+      "descriptionEn": "Interactive 50-level night swamp jumping game for TikTok LIVE! Leap across platforms toward the exit gate while viewers help (Level Up, Kill Giant, Reset Shield) or troll (Level Down, Giant Punch, Fire Punch, Reset to Level 1, Random Wheel).",
+      "features": [
+        "50 Level Rawa Malam + Roda Acak",
+        "11 Aksi Penolong, Pengganggu & Streamer",
+        "Login Lisensi Malvin x Tamsfinity [F11]"
+      ],
+      "featuresEn": [
+        "50 Night Swamp Levels + Random Wheel",
+        "11 Helper, Troll & Streamer Actions",
+        "Malvin x Tamsfinity License Login [F11]"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "loncat-rawa",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Loncat Rawa.",
+        "successInstruction": "Buka game <b>Loncat Rawa.exe</b> dan login menggunakan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/loncat-rawa-v1.0/LoncatRawa_Tamsfinity_Customer_v1.0.zip",
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6824",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "turun",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/loncat-rawa.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "LoncatRawaxTamsfinity",
+        "title": "Loncat Rawa · Tamsfinity Edition",
+        "badge": "16 Actions · 15 Events",
+        "icon": "bolt",
+        "accentColor": "#10b981",
+        "description": "Preset resmi Loncat Rawa (Malvin Gaming): 16 Actions & 15 Events siap pakai (Naik/Turun Level, Tonjok 1x/5x/Nyala/Mati, Selamat, Reset, Roda Acak, serta Kontrol Streamer WINS).",
+        "descriptionEn": "Official Loncat Rawa (Malvin Gaming) preset: 16 Actions & 15 Events ready to use (Level Up/Down, Giant Punch 1x/5x/Fire/Kill, Shield, Reset, Random Wheel, and Streamer WINS Controls).",
+        "templateUrl": "presets/loncat-rawa.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "loncat-rawa"
+      },
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "LoncatRawa_Tamsfinity_Customer_v1.0.zip",
+        "targetExe": "",
+        "processNames": [
+          "Loncat Rawa.exe"
+        ],
+        "launchExe": "Loncat Rawa.exe",
+        "launchLabel": "Mainkan Loncat Rawa",
+        "launchLabelEn": "Play Loncat Rawa",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      }
     }
   ],
   "bundles": [
@@ -1981,7 +2081,8 @@
         "arena-jagoan",
         "panjatpinang",
         "rodanekat",
-        "srm"
+        "srm",
+        "loncat-rawa"
       ],
       "license": {
         "mode": "gamedev",

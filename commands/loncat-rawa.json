@@ -1,0 +1,68 @@
+[
+    {
+        "value":  "naik",
+        "label":  "⬆️ Naik Level (Menolong)",
+        "color":  "#10b981",
+        "group":  "Menolong"
+    },
+    {
+        "value":  "selamat",
+        "label":  "🛡️ Selamat dari Reset (Menolong)",
+        "color":  "#38bdf8",
+        "group":  "Menolong"
+    },
+    {
+        "value":  "tonjok_mati",
+        "label":  "✋ Tonjok Mati (Menolong)",
+        "color":  "#22d3ee",
+        "group":  "Menolong"
+    },
+    {
+        "value":  "turun",
+        "label":  "⬇️ Turun Level (Mengganggu)",
+        "color":  "#ef4444",
+        "group":  "Mengganggu"
+    },
+    {
+        "value":  "tonjok",
+        "label":  "👊 Tonjok Raksasa (Mengganggu)",
+        "color":  "#f43f5e",
+        "group":  "Mengganggu"
+    },
+    {
+        "value":  "tonjok_nyala",
+        "label":  "🔥 Tonjok Nyala (Mengganggu)",
+        "color":  "#fb7185",
+        "group":  "Mengganggu"
+    },
+    {
+        "value":  "reset",
+        "label":  "🔄 Reset ke Level 1 (Mengganggu)",
+        "color":  "#dc2626",
+        "group":  "Mengganggu"
+    },
+    {
+        "value":  "reset_keras",
+        "label":  "💀 Reset Tanpa Selamat (Mengganggu)",
+        "color":  "#991b1b",
+        "group":  "Mengganggu"
+    },
+    {
+        "value":  "roda",
+        "label":  "🎰 Roda Acak",
+        "color":  "#a855f7",
+        "group":  "Gacha"
+    },
+    {
+        "value":  "win_plus",
+        "label":  "➕ WINS +1",
+        "color":  "#22c55e",
+        "group":  "Streamer"
+    },
+    {
+        "value":  "win_minus",
+        "label":  "➖ WINS -1",
+        "color":  "#f97316",
+        "group":  "Streamer"
+    }
+]

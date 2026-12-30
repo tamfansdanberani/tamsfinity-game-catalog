@@ -1,0 +1,121 @@
+[
+  {
+    "value": "ikut_lomba",
+    "label": "🏁 Ikut Lomba (gratis)",
+    "group": "Penonton",
+    "color": "#38bdf8",
+    "supportsDuration": false
+  },
+  {
+    "value": "gas_pol",
+    "label": "⚡ Gas Pol (tambah tenaga)",
+    "group": "Penonton",
+    "color": "#60a5fa",
+    "supportsDuration": false
+  },
+  {
+    "value": "tap_semangat",
+    "label": "👆 Semangat (tap layar)",
+    "group": "Penonton",
+    "color": "#818cf8",
+    "supportsDuration": false
+  },
+  {
+    "value": "tenaga_penuh",
+    "label": "🔋 Tenaga Penuh (share / follow)",
+    "group": "Penonton",
+    "color": "#22d3ee",
+    "supportsDuration": false
+  },
+  {
+    "value": "bantu_vitamin",
+    "label": "🍊 Vitamin (+20% laju, 6 dtk)",
+    "group": "Bantu Pengirim",
+    "color": "#f59e0b",
+    "supportsDuration": true
+  },
+  {
+    "value": "bantu_jamu",
+    "label": "🍵 Jamu Kuat (+32% laju, 10 dtk, hapus gangguan)",
+    "group": "Bantu Pengirim",
+    "color": "#22c55e",
+    "supportsDuration": true
+  },
+  {
+    "value": "bantu_perisai",
+    "label": "🛡️ Perisai (kebal 14 dtk, satpam terpental)",
+    "group": "Bantu Pengirim",
+    "color": "#06b6d4",
+    "supportsDuration": true
+  },
+  {
+    "value": "bantu_roket",
+    "label": "🚀 Roket (melesat 2,6 dtk)",
+    "group": "Bantu Pengirim",
+    "color": "#f97316",
+    "supportsDuration": false
+  },
+  {
+    "value": "bantu_raksasa",
+    "label": "💪 Mode Raksasa (10 dtk, Film)",
+    "group": "Bantu Pengirim",
+    "color": "#ef4444",
+    "supportsDuration": true
+  },
+  {
+    "value": "bantu_komet",
+    "label": "☄️ Komet Emas (langsung terdepan, Film)",
+    "group": "Bantu Pengirim",
+    "color": "#facc15",
+    "supportsDuration": false
+  },
+  {
+    "value": "serang_lendir",
+    "label": "🫠 Lendir Lengket (6 terdepan, 6 dtk)",
+    "group": "Sabotase",
+    "color": "#84cc16",
+    "supportsDuration": true
+  },
+  {
+    "value": "serang_satpam",
+    "label": "👮 Satpam Imun (jumlah = berapa satpam)",
+    "group": "Sabotase",
+    "color": "#93c5fd",
+    "supportsDuration": false
+  },
+  {
+    "value": "serang_petir",
+    "label": "🌩️ Petir Saraf (3 terdepan bengong)",
+    "group": "Sabotase",
+    "color": "#a855f7",
+    "supportsDuration": false
+  },
+  {
+    "value": "serang_pusaran",
+    "label": "🌀 Pusaran (10 terdepan tersedot, 6 dtk)",
+    "group": "Sabotase",
+    "color": "#8b5cf6",
+    "supportsDuration": true
+  },
+  {
+    "value": "serang_banjir",
+    "label": "🌊 BANJIR BANDANG (semua mundur kecuali pengirim)",
+    "group": "Sabotase",
+    "color": "#0ea5e9",
+    "supportsDuration": false
+  },
+  {
+    "value": "acak_posisi",
+    "label": "🎲 Acak Posisi",
+    "group": "Kacau",
+    "color": "#d946ef",
+    "supportsDuration": false
+  },
+  {
+    "value": "kloter_baru",
+    "label": "🔄 Kloter Baru (ulang lomba)",
+    "group": "Kacau",
+    "color": "#94a3b8",
+    "supportsDuration": false
+  }
+]

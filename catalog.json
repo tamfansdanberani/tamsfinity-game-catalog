@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T11:50:34Z",
+  "updatedAt": "2026-12-30T12:30:29Z",
   "games": [
     {
       "slug": "mbg",
@@ -1949,6 +1949,109 @@
         "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
         "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
       }
+    },
+    {
+      "slug": "pengaturfps",
+      "actionGameId": "pengaturfps",
+      "presetKey": "pengaturfps",
+      "enabled": true,
+      "order": 14,
+      "name": "Pengatur FPS | Malvin x Tamsfinity",
+      "actionLabel": "Pengatur FPS (Malvin Gaming)",
+      "subtitle": "Limiter FPS Interaktif untuk Semua Game di TikTok LIVE",
+      "subtitleEn": "Interactive FPS Limiter for Any Game on TikTok LIVE",
+      "version": "v1.0.0",
+      "badge": "Official Collab",
+      "themeColor": "#00d2ff",
+      "accentGradient": "linear-gradient(135deg, #00d2ff, #ef4444)",
+      "headerBackground": "linear-gradient(135deg, rgba(15, 23, 42, 0.94) 0%, rgba(30, 27, 75, 0.90) 50%, rgba(69, 10, 10, 0.88) 100%)",
+      "iconUrl": "assets/pengaturfps-icon.png",
+      "bannerUrl": "assets/pengaturfps-banner.webp",
+      "description": "Aplikasi interaktif Pengatur FPS untuk TikTok LIVE! Penonton bisa menurunkan atau menaikkan batas FPS game apa pun yang sedang dimainkan secara real-time hingga 1 FPS (mode slideshow) atau memulihkan kembali ke FPS normal, lengkap dengan tampilan angka FPS & nama pengirim gift di atas layar game.",
+      "descriptionEn": "Interactive FPS Limiter app for TikTok LIVE! Viewers can lower or raise the frame rate limit of any running game in real time down to 1 FPS (slideshow mode) or restore normal FPS, complete with an on-screen FPS HUD and gifter notifications.",
+      "features": [
+        "Limiter FPS Real-Time untuk Semua Game Windows",
+        "HUD Angka FPS & Nama Pengirim Gift di Layar",
+        "13 Perintah Interaktif (1 FPS hingga Normal + Hotkey)",
+        "Login Lisensi Malvin x Tamsfinity"
+      ],
+      "featuresEn": [
+        "Real-Time FPS Limiter for Any Windows Game",
+        "On-Screen FPS HUD & Viewer Gift Notifications",
+        "13 Interactive Commands (1 FPS to Normal + Hotkeys)",
+        "Malvin x Tamsfinity License Login"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "pengaturfps",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di aplikasi Pengatur FPS.",
+        "successInstruction": "Buka aplikasi <b>Pengatur FPS</b> lalu login menggunakan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/pengaturfps-v1.0.0/PengaturFPS_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "PengaturFPS_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "PengaturFPS.exe"
+        ],
+        "launchExe": "PengaturFPS.exe",
+        "launchLabel": "Buka Pengatur FPS",
+        "launchLabelEn": "Open Pengatur FPS",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "setelan.txt"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dibuka 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      },
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6830",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "fps_minus",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/pengaturfps.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "pengaturfps",
+        "profileName": "PengaturFPSxTamsfinity",
+        "title": "Pengatur FPS · Malvin x Tamsfinity",
+        "badge": "10 Actions · 10 Events",
+        "icon": "speed",
+        "accentColor": "#00d2ff",
+        "description": "Preset resmi Pengatur FPS (Malvin Gaming): Rose & Follow menurunkan FPS, Finger Heart (-5 FPS), Doughnut (-10 FPS), Galaxy (1 FPS Slideshow!), serta TikTok/Ice Cream/Perfume/Like untuk menaikkan FPS kembali.",
+        "descriptionEn": "Official Pengatur FPS (Malvin Gaming) preset: Rose & Follow lower FPS, Finger Heart (-5 FPS), Doughnut (-10 FPS), Galaxy (1 FPS Slideshow!), plus TikTok/Ice Cream/Perfume/Like to raise FPS back up.",
+        "templateUrl": "presets/pengaturfps.json"
+      }
     }
   ],
   "bundles": [
@@ -1981,7 +2084,8 @@
         "arena-jagoan",
         "panjatpinang",
         "rodanekat",
-        "srm"
+        "srm",
+        "pengaturfps"
       ],
       "license": {
         "mode": "gamedev",

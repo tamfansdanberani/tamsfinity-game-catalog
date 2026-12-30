@@ -1,0 +1,15 @@
+[
+  { "value": "fps_minus", "label": "📉 −1 FPS (Jumlah = Besar Penurunan)", "color": "#ef4444", "group": "Turunkan FPS (Sabotase)", "supportsDuration": false },
+  { "value": "fps_minus_5", "label": "🔻 −5 FPS", "color": "#f97316", "group": "Turunkan FPS (Sabotase)", "supportsDuration": false },
+  { "value": "fps_minus_10", "label": "💥 −10 FPS", "color": "#dc2626", "group": "Turunkan FPS (Sabotase)", "supportsDuration": false },
+  { "value": "fps_1", "label": "🐢 Langsung 1 FPS (Mode Slideshow!)", "color": "#b91c1c", "group": "Turunkan FPS (Sabotase)", "supportsDuration": false },
+  { "value": "fps_5", "label": "⚠️ Langsung 5 FPS", "color": "#e11d48", "group": "Turunkan FPS (Sabotase)", "supportsDuration": false },
+  { "value": "fps_10", "label": "⚡ Langsung 10 FPS", "color": "#f43f5e", "group": "Turunkan FPS (Sabotase)", "supportsDuration": false },
+  { "value": "fps_15", "label": "🎞️ Langsung 15 FPS", "color": "#fb7185", "group": "Turunkan FPS (Sabotase)", "supportsDuration": false },
+  { "value": "fps_plus", "label": "📈 +1 FPS (Jumlah = Besar Kenaikan)", "color": "#22c55e", "group": "Naikkan FPS (Bantuan)", "supportsDuration": false },
+  { "value": "fps_plus_5", "label": "🚀 +5 FPS", "color": "#10b981", "group": "Naikkan FPS (Bantuan)", "supportsDuration": false },
+  { "value": "fps_plus_10", "label": "⚡ +10 FPS", "color": "#34d399", "group": "Naikkan FPS (Bantuan)", "supportsDuration": false },
+  { "value": "fps_30", "label": "🎯 Langsung 30 FPS", "color": "#38bdf8", "group": "Naikkan FPS (Bantuan)", "supportsDuration": false },
+  { "value": "fps_normal", "label": "✨ Pulihkan FPS Normal", "color": "#00d2ff", "group": "Naikkan FPS (Bantuan)", "supportsDuration": false },
+  { "value": "fps_set", "label": "🎛️ Atur ke FPS Tertentu (sesuai Jumlah)", "color": "#a855f7", "group": "Kontrol Khusus", "supportsDuration": false }
+]

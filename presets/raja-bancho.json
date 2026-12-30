@@ -5,7 +5,7 @@
   "actions": [
     {
       "id": "act_rb_like",
-      "name": "Bancho: 👊 Ikut Gratis (masuk antrean)",
+      "name": "Bancho: 👊 Ikut Gratis (100 Like · antrean)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -164,7 +164,7 @@
     },
     {
       "id": "act_rb_koin_5",
-      "name": "Bancho: 🪙 5 Koin (Berandal Lv.10)",
+      "name": "Bancho: 🪙 5 Koin (Berandal Lv.12)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -217,7 +217,7 @@
     },
     {
       "id": "act_rb_koin_10",
-      "name": "Bancho: 🪙 10 Koin (Berandal Lv.10)",
+      "name": "Bancho: 🪙 10 Koin (Berandal Lv.14)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -270,7 +270,7 @@
     },
     {
       "id": "act_rb_koin_20",
-      "name": "Bancho: 🪙 20 Koin (Berandal Lv.10)",
+      "name": "Bancho: 🪙 20 Koin (Berandal Lv.16)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -323,7 +323,7 @@
     },
     {
       "id": "act_rb_koin_30",
-      "name": "Bancho: 🪙 30 Koin (Berandal Lv.10)",
+      "name": "Bancho: 🪙 30 Koin (Berandal Lv.17)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -429,7 +429,7 @@
     },
     {
       "id": "act_rb_koin_100",
-      "name": "Bancho: 🥊 100 Koin (Petarung Lv.20)",
+      "name": "Bancho: 🥊 100 Koin (Petarung Lv.21)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -535,7 +535,7 @@
     },
     {
       "id": "act_rb_koin_199",
-      "name": "Bancho: 🥋 199 Koin (Wakil Lv.30)",
+      "name": "Bancho: 🥋 199 Koin (Wakil Lv.35)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -641,7 +641,7 @@
     },
     {
       "id": "act_rb_koin_299",
-      "name": "Bancho: 🔥 299 Koin (Ketua Lv.40)",
+      "name": "Bancho: 🔥 299 Koin (Ketua Lv.45)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -747,7 +747,7 @@
     },
     {
       "id": "act_rb_koin_500",
-      "name": "Bancho: 👑 500 Koin (Bancho Lv.50)",
+      "name": "Bancho: 👑 500 Koin (Bancho Lv.65)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -800,7 +800,7 @@
     },
     {
       "id": "act_rb_koin_1000",
-      "name": "Bancho: 👑 1000 Koin (Bancho Lv.50)",
+      "name": "Bancho: 👑 1000 Koin (Bancho Lv.99 MAX)",
       "whatHappens": [
         "trigger_mbg_action"
       ],
@@ -966,7 +966,7 @@
         "act_rb_like"
       ],
       "triggerRandom": [],
-      "minLikes": 1,
+      "minLikes": 100,
       "minCoins": 10,
       "specificGift": "",
       "specificEmote": "",
@@ -1291,6 +1291,98 @@
       "minLikes": 1000,
       "minCoins": 10,
       "specificGift": "7168",
+      "specificEmote": "",
+      "specificComment": "",
+      "minSaweria": 10000,
+      "minSociabuzz": 10000,
+      "minTako": 10000,
+      "topGifterMaxRank": 10,
+      "topGifterPeriod": "all",
+      "specificUsernames": "",
+      "specificUserCooldownSec": 60,
+      "targetUserEnabled": false,
+      "targetUsernames": "",
+      "enabled": true
+    },
+    {
+      "id": "ev_rb_16",
+      "what": "specific_gift",
+      "triggerAll": [
+        "act_rb_koin_149"
+      ],
+      "triggerRandom": [],
+      "minLikes": 1000,
+      "minCoins": 10,
+      "specificGift": "16552",
+      "specificEmote": "",
+      "specificComment": "",
+      "minSaweria": 10000,
+      "minSociabuzz": 10000,
+      "minTako": 10000,
+      "topGifterMaxRank": 10,
+      "topGifterPeriod": "all",
+      "specificUsernames": "",
+      "specificUserCooldownSec": 60,
+      "targetUserEnabled": false,
+      "targetUsernames": "",
+      "enabled": true
+    },
+    {
+      "id": "ev_rb_17",
+      "what": "specific_gift",
+      "triggerAll": [
+        "act_rb_koin_249"
+      ],
+      "triggerRandom": [],
+      "minLikes": 1000,
+      "minCoins": 10,
+      "specificGift": "15752",
+      "specificEmote": "",
+      "specificComment": "",
+      "minSaweria": 10000,
+      "minSociabuzz": 10000,
+      "minTako": 10000,
+      "topGifterMaxRank": 10,
+      "topGifterPeriod": "all",
+      "specificUsernames": "",
+      "specificUserCooldownSec": 60,
+      "targetUserEnabled": false,
+      "targetUsernames": "",
+      "enabled": true
+    },
+    {
+      "id": "ev_rb_18",
+      "what": "specific_gift",
+      "triggerAll": [
+        "act_rb_koin_349"
+      ],
+      "triggerRandom": [],
+      "minLikes": 1000,
+      "minCoins": 10,
+      "specificGift": "56855",
+      "specificEmote": "",
+      "specificComment": "",
+      "minSaweria": 10000,
+      "minSociabuzz": 10000,
+      "minTako": 10000,
+      "topGifterMaxRank": 10,
+      "topGifterPeriod": "all",
+      "specificUsernames": "",
+      "specificUserCooldownSec": 60,
+      "targetUserEnabled": false,
+      "targetUsernames": "",
+      "enabled": true
+    },
+    {
+      "id": "ev_rb_19",
+      "what": "specific_gift",
+      "triggerAll": [
+        "act_rb_koin_1000"
+      ],
+      "triggerRandom": [],
+      "minLikes": 1000,
+      "minCoins": 10,
+      "specificGift": "11046",
       "specificEmote": "",
       "specificComment": "",
       "minSaweria": 10000,

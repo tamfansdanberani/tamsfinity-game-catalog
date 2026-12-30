@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T18:11:39.645Z",
+  "updatedAt": "2026-12-30T18:43:17.715Z",
   "games": [
     {
       "slug": "mbg",
@@ -2245,7 +2245,7 @@
       "actionLabel": "Raja Bancho (Original Tamsfinity)",
       "subtitle": "Tawuran 3D Antar Sekolah Interaktif TikTok LIVE",
       "subtitleEn": "Interactive 3D School Brawl for TikTok LIVE",
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "badge": "Original",
       "themeColor": "#ffc53d",
       "accentGradient": "linear-gradient(135deg, #ffc53d, #b91c2e)",
@@ -2296,7 +2296,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rajabancho-v0.1.0/RajaBancho_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rajabancho-v0.2.0/RajaBancho_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,
@@ -2340,11 +2340,11 @@
         "localTemplateKey": "raja-bancho",
         "profileName": "RajaBanchoxTamsfinity",
         "title": "Raja Bancho · Tamsfinity Original",
-        "badge": "18 Actions · 15 Events",
+        "badge": "18 Actions · 19 Events",
         "icon": "sports_mma",
         "accentColor": "#ffc53d",
-        "description": "Preset resmi Raja Bancho: tap, ketik \"ikut\", atau follow untuk ikut gratis; gift untuk langsung turun, naik pangkat, dan pulih.",
-        "descriptionEn": "Official Raja Bancho preset: tap, comment \"join\", or follow to join free; gifts skip the queue, raise your rank, and heal.",
+        "description": "Preset resmi Raja Bancho: 100 like, ketik \"ikut\", atau follow untuk ikut gratis; tiap tier gift naik level sesuai koin (Lv.10–Lv.99), langsung turun, dan pulih.",
+        "descriptionEn": "Official Raja Bancho preset: 100 likes, comment \"join\", or follow to join free; every gift tier scales level by coins (Lv.10–Lv.99), skips the queue, and heals.",
         "templateUrl": "presets/raja-bancho.json"
       }
     }

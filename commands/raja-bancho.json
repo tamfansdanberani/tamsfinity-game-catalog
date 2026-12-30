@@ -1,7 +1,7 @@
 [
   {
     "value": "like",
-    "label": "👊 Ikut Gratis (masuk antrean)",
+    "label": "👊 Ikut Gratis (100 Like · antrean)",
     "group": "Gratis",
     "color": "#ff5d7a"
   },
@@ -19,25 +19,25 @@
   },
   {
     "value": "koin_5",
-    "label": "🪙 5 Koin (Berandal Lv.10)",
+    "label": "🪙 5 Koin (Berandal Lv.12)",
     "group": "Gift",
     "color": "#e5e7eb"
   },
   {
     "value": "koin_10",
-    "label": "🪙 10 Koin (Berandal Lv.10)",
+    "label": "🪙 10 Koin (Berandal Lv.14)",
     "group": "Gift",
     "color": "#e5e7eb"
   },
   {
     "value": "koin_20",
-    "label": "🪙 20 Koin (Berandal Lv.10)",
+    "label": "🪙 20 Koin (Berandal Lv.16)",
     "group": "Gift",
     "color": "#e5e7eb"
   },
   {
     "value": "koin_30",
-    "label": "🪙 30 Koin (Berandal Lv.10)",
+    "label": "🪙 30 Koin (Berandal Lv.17)",
     "group": "Gift",
     "color": "#e5e7eb"
   },
@@ -49,7 +49,7 @@
   },
   {
     "value": "koin_100",
-    "label": "🥊 100 Koin (Petarung Lv.20)",
+    "label": "🥊 100 Koin (Petarung Lv.21)",
     "group": "Gift",
     "color": "#4ade80"
   },
@@ -61,7 +61,7 @@
   },
   {
     "value": "koin_199",
-    "label": "🥋 199 Koin (Wakil Lv.30)",
+    "label": "🥋 199 Koin (Wakil Lv.35)",
     "group": "Gift",
     "color": "#60a5fa"
   },
@@ -73,7 +73,7 @@
   },
   {
     "value": "koin_299",
-    "label": "🔥 299 Koin (Ketua Lv.40)",
+    "label": "🔥 299 Koin (Ketua Lv.45)",
     "group": "Gift",
     "color": "#a78bfa"
   },
@@ -85,13 +85,13 @@
   },
   {
     "value": "koin_500",
-    "label": "👑 500 Koin (Bancho Lv.50)",
+    "label": "👑 500 Koin (Bancho Lv.65)",
     "group": "Gift",
     "color": "#ffc53d"
   },
   {
     "value": "koin_1000",
-    "label": "👑 1000 Koin (Bancho Lv.50)",
+    "label": "👑 1000 Koin (Bancho Lv.99 MAX)",
     "group": "Gift",
     "color": "#ffc53d"
   },

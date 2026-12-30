@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T14:20:32Z",
+  "updatedAt": "2026-12-30T15:10:11Z",
   "games": [
     {
       "slug": "mbg",
@@ -2116,6 +2116,124 @@
         "buttonLabel": "Atur di Action",
         "buttonLabelEn": "Configure in Action"
       }
+    },
+    {
+      "slug": "balapbrojol",
+      "actionGameId": "balapbrojol",
+      "presetKey": "balapbrojol",
+      "enabled": true,
+      "order": 16,
+      "name": "Balap Brojol | Tamsfinity Original",
+      "actionLabel": "Balap Brojol (Original Tamsfinity)",
+      "subtitle": "Lomba Renang Bibit 3D Menuju Ratu Telur: Siapa Brojol Duluan?",
+      "subtitleEn": "3D Microscopic Swim Race to the Queen Egg: Who Is Born First?",
+      "version": "v1.2.0",
+      "badge": "Original",
+      "themeColor": "#ff6b7f",
+      "accentGradient": "linear-gradient(135deg, #ff6b7f, #ffb648)",
+      "headerBackground": "linear-gradient(135deg, #3a0a22 0%, #7a1c3a 50%, #7a4a12 100%)",
+      "iconUrl": "assets/balapbrojol-icon.png",
+      "bannerUrl": "assets/balapbrojol-banner.webp",
+      "description": "Game balapan 3D orisinal Tamsfinity! Tiap penonton jadi satu bibit yang berenang lewat 5 zona menuju Ratu Telur. Ketik \"ikut\" untuk lomba, tap layar biar ngebut, dan kirim gift untuk jamu, roket, Mode Raksasa, Satpam Imun, petir, sampai Banjir Bandang. Pemenangnya brojol jadi bayi bedong lengkap dengan akta kelahiran.",
+      "descriptionEn": "Tamsfinity's original 3D race! Every viewer is a tiny swimmer crossing 5 zones to reach the Queen Egg. Comment \"ikut\" to join, tap to speed up, and send gifts for boosts, rockets, Giant Mode, immune guards, lightning, or a flash flood. The winner is born with a funny birth certificate.",
+      "features": [
+        "Sampai 300 Penonton Balapan Sekaligus",
+        "5 Zona 3D, Lorong Baru Tiap Kloter",
+        "Akta Brojol Pemenang + Papan Juara",
+        "17 Aksi Interaktif & Audio Bebas Hak Cipta"
+      ],
+      "featuresEn": [
+        "Up to 300 Viewers Racing at Once",
+        "5 3D Zones, a New Tunnel Every Round",
+        "Winner Birth Certificate + Champions Board",
+        "17 Interactive Actions & Royalty-Free Audio"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "balapbrojol",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Balap Brojol.",
+        "successInstruction": "Buka <b>Balap Brojol</b> lalu login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/balapbrojol-v1.2.0/BalapBrojol_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "BalapBrojol_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "BalapBrojol.exe"
+        ],
+        "launchExe": "BalapBrojol.exe",
+        "launchLabel": "Mainkan Balap Brojol",
+        "launchLabelEn": "Play Balap Brojol",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      },
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6816",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "bantu_vitamin",
+        "avatarProxyFormat": "none",
+        "durationCommands": [
+          "bantu_vitamin",
+          "bantu_jamu",
+          "bantu_perisai",
+          "bantu_raksasa",
+          "serang_lendir",
+          "serang_pusaran"
+        ]
+      },
+      "commandsUrl": "commands/balapbrojol.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "balapbrojol",
+        "profileName": "BalapBrojolxTamsfinity",
+        "title": "Balap Brojol · Tamsfinity Original",
+        "badge": "23 Actions · 25 Events",
+        "icon": "child_care",
+        "accentColor": "#ff6b7f",
+        "description": "Preset resmi Balap Brojol: ketik \"ikut\" untuk lomba, \"gas\" dan tap layar menambah tenaga, share dan follow mengisi tenaga penuh, gift membantu pengirimnya atau menjegal yang di depan.",
+        "descriptionEn": "Official Balap Brojol preset: comment \"ikut\" to race, \"gas\" and taps add energy, shares and follows refill it, gifts boost the sender or sabotage the leaders.",
+        "templateUrl": "presets/balapbrojol.json"
+      }
     }
   ],
   "bundles": [
@@ -2150,7 +2268,8 @@
         "rodanekat",
         "srm",
         "loncat-rawa",
-        "pengaturfps"
+        "pengaturfps",
+        "balapbrojol"
       ],
       "license": {
         "mode": "gamedev",

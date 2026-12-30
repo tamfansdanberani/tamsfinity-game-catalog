@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T12:51:19Z",
+  "updatedAt": "2026-12-30T14:20:32Z",
   "games": [
     {
       "slug": "mbg",
@@ -2049,6 +2049,73 @@
         "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
         "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
       }
+    },
+    {
+      "slug": "pengaturfps",
+      "actionGameId": "pengaturfps",
+      "presetKey": "pengaturfps",
+      "enabled": true,
+      "order": 15,
+      "name": "Pengatur FPS | Malvin x Tamsfinity",
+      "actionLabel": "Pengatur FPS (Action Addon)",
+      "subtitle": "Limiter FPS & Durasi Efek Interaktif di Menu Action",
+      "subtitleEn": "Interactive FPS & Effect Duration Limiter in Actions",
+      "version": "v1.0.0",
+      "badge": "Action Addon",
+      "themeColor": "#00d2ff",
+      "accentGradient": "linear-gradient(135deg, #00d2ff, #0070f3)",
+      "headerBackground": "linear-gradient(135deg, rgba(15, 23, 42, 0.94) 0%, rgba(30, 27, 75, 0.90) 50%, rgba(14, 58, 92, 0.90) 100%)",
+      "iconUrl": "assets/pengaturfps-icon.png",
+      "bannerUrl": "assets/pengaturfps-banner.webp",
+      "description": "Fitur bawaan Tamsfinity khusus pelanggan Malvin x Tamsfinity! Penonton TikTok LIVE bisa mengatur target FPS game apa pun secara real-time beserta durasi efeknya dan otomatis kembali normal saat waktu habis.",
+      "descriptionEn": "Built-in Tamsfinity feature exclusive to Malvin x Tamsfinity subscribers! TikTok LIVE viewers can set any running game target FPS in real time with timed duration and automatic restore.",
+      "features": [
+        "Terintegrasi Langsung di Menu Action Tamsfinity",
+        "Atur Target FPS & Durasi Efek Otomatis Kembali Normal",
+        "HUD Angka FPS & Nama Pengirim Gift di Atas Game",
+        "Khusus Pelanggan Malvin x Tamsfinity"
+      ],
+      "featuresEn": [
+        "Built Directly Into Tamsfinity Actions",
+        "Custom Target FPS & Auto-Restore Duration",
+        "On-Screen FPS HUD & Viewer Gift Notifications",
+        "Exclusive to Malvin x Tamsfinity Subscribers"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "malvin-pass",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk mengaktifkan Pengatur FPS di menu Action.",
+        "successInstruction": "Buka menu <b>Actions</b> di Tamsfinity dan aktifkan <b>Pengatur FPS (Limiter)</b>.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "",
+      "downloadComingSoon": false,
+      "installer": null,
+      "webhook": {
+        "enabled": false
+      },
+      "preset": {
+        "enabled": false
+      },
+      "actionAddon": {
+        "enabled": true,
+        "actionType": "trigger_fps_limiter",
+        "buttonLabel": "Atur di Action",
+        "buttonLabelEn": "Configure in Action"
+      }
     }
   ],
   "bundles": [
@@ -2082,7 +2149,8 @@
         "panjatpinang",
         "rodanekat",
         "srm",
-        "loncat-rawa"
+        "loncat-rawa",
+        "pengaturfps"
       ],
       "license": {
         "mode": "gamedev",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T11:38:15Z",
+  "updatedAt": "2026-12-30T11:44:39Z",
   "games": [
     {
       "slug": "mbg",
@@ -747,14 +747,12 @@
       "features": [
         "66 Aksi Chaos & Prank",
         "Avatar & Nama Gifter In-Game",
-        "Login Lisensi In-Game [F11]",
-        "Webhook HMAC-SHA256 Eksklusif"
+        "Login Lisensi In-Game [F11]"
       ],
       "featuresEn": [
         "66 Chaos & Prank Actions",
         "In-Game Gifter Avatars & Names",
-        "In-Game License Login [F11]",
-        "Exclusive HMAC-SHA256 Webhook"
+        "In-Game License Login [F11]"
       ],
       "license": {
         "mode": "gamedev",
@@ -936,14 +934,12 @@
       "features": [
         "80+ Efek Chaos & Spawner 3D",
         "Avatar Gifter Bulat + Floating Nametag",
-        "HUD Timer Bar In-Game",
-        "Webhook HMAC-SHA256 Resmi Tamsfinity"
+        "HUD Timer Bar In-Game"
       ],
       "featuresEn": [
         "80+ Chaos & 3D Spawner Effects",
         "Circular Gifter Avatars + Floating Tags",
-        "In-Game Timer HUD",
-        "Official Tamsfinity HMAC-SHA256 Webhook"
+        "In-Game Timer HUD"
       ],
       "license": {
         "mode": "gamedev",
@@ -1021,14 +1017,12 @@
       "features": [
         "2 Map Pilihan (Jakarta Monas-DPR & Kota Bogor) + Suasana Pagi",
         "Auto-Save Lanjutkan Ronde, Papan Top Gifter & Panah Arah Air",
-        "29 Aksi Interaktif TikTok LIVE + Antrean Visual Otomatis",
-        "Webhook HMAC-SHA256 Resmi Tamsfinity"
+        "29 Aksi Interaktif TikTok LIVE + Antrean Visual Otomatis"
       ],
       "featuresEn": [
         "2 Selectable Maps (Jakarta Monas-DPR & Bogor City) + Dawn Lighting",
         "Auto-Save Resume Round, Live Top Gifter Board & Water Compass",
-        "29 Interactive TikTok LIVE Actions + Automatic Visual Queue",
-        "Official Tamsfinity HMAC-SHA256 Webhook"
+        "29 Interactive TikTok LIVE Actions + Automatic Visual Queue"
       ],
       "license": {
         "mode": "gamedev",
@@ -1123,14 +1117,12 @@
       "features": [
         "23 Aksi Interaktif TikTok LIVE",
         "Pop-Up Avatar Gifter 7-Slot Full VFX",
-        "Login Lisensi Malvin x Tamsfinity [F11]",
-        "Webhook HMAC-SHA256 Resmi Tamsfinity"
+        "Login Lisensi Malvin x Tamsfinity [F11]"
       ],
       "featuresEn": [
         "23 Interactive TikTok LIVE Actions",
         "7-Slot Full-VFX Gifter Avatar Pop-Up",
-        "Malvin x Tamsfinity License Login [F11]",
-        "Official Tamsfinity HMAC-SHA256 Webhook"
+        "Malvin x Tamsfinity License Login [F11]"
       ],
       "license": {
         "mode": "gamedev",
@@ -1226,13 +1218,13 @@
         "Mode 1v1, 1v2 & Free For All (5 Petarung)",
         "12 Karakter 3D Orisinal + Sinematik Jurus",
         "Audio & Musik Bebas Hak Cipta",
-        "3 Senjata, Perisai, Mode Sultan & Webhook HMAC"
+        "3 Senjata, Perisai & Mode Sultan"
       ],
       "featuresEn": [
         "1v1, 1v2 & Free For All (Up to 5 Fighters)",
         "12 Original 3D Fighters + Ultimate Cinematics",
         "Royalty-Free Procedural Audio & Music",
-        "3 Weapons, Shield, Sultan Mode & HMAC Webhook"
+        "3 Weapons, Shield & Sultan Mode"
       ],
       "license": {
         "mode": "gamedev",
@@ -1338,14 +1330,12 @@
       "features": [
         "20 Jenis Musuh & Boss RE4 Remake",
         "In-Game F5 Menu Lengkap (Player, Weapon, HUD)",
-        "Sender Nametag 3D & Boss HP Bar",
-        "Webhook HMAC-SHA256 Resmi Tamsfinity"
+        "Sender Nametag 3D & Boss HP Bar"
       ],
       "featuresEn": [
         "20 RE4 Remake Enemies & Bosses",
         "Full In-Game F5 Menu (Player, Weapon, HUD)",
-        "3D Sender Nametags & Boss HP Bar",
-        "Official Tamsfinity HMAC-SHA256 Webhook"
+        "3D Sender Nametags & Boss HP Bar"
       ],
       "downloadUrl": "",
       "downloadComingSoon": true,
@@ -1643,13 +1633,13 @@
         "Lima Alam 3D + Kamera Sinematik",
         "Penonton Ikut Memanjat dengan Foto Profil",
         "Boss Batara Kala & Mode Garuda",
-        "18 Aksi, Audio Bebas Hak Cipta, Webhook HMAC"
+        "18 Aksi & Audio Bebas Hak Cipta"
       ],
       "featuresEn": [
         "Five 3D Realms + Cinematic Camera",
         "Viewers Climb Along with Their Avatars",
         "Batara Kala Boss & Garuda Mode",
-        "18 Actions, Royalty-Free Audio, HMAC Webhook"
+        "18 Actions & Royalty-Free Audio"
       ],
       "license": {
         "mode": "gamedev",
@@ -1762,13 +1752,13 @@
         "100 Level, 12 Arena 3D + 9 Karakter (termasuk Ibu Kost & Kineticlops)",
         "Bar Keseimbangan + Fisika Roda Satu",
         "4 Film Gift Besar: Garuda, Meteor, Tornado, Chaos",
-        "21 Aksi, Audio Bebas Hak Cipta, Webhook HMAC"
+        "21 Aksi & Audio Bebas Hak Cipta"
       ],
       "featuresEn": [
         "100 Levels, 12 3D Arenas + 9 Characters (including Ibu Kost & Kineticlops)",
         "Balance Bar + Unicycle Physics",
         "4 Big-Gift Films: Garuda, Meteor, Tornado, Chaos",
-        "21 Actions, Royalty-Free Audio, HMAC Webhook"
+        "21 Actions & Royalty-Free Audio"
       ],
       "license": {
         "mode": "gamedev",
@@ -1882,14 +1872,12 @@
       "features": [
         "10 Level Balapan + Cutscene Pembuahan",
         "20 Aksi Tim Baik, Tim Jahat & Gacha Interaksi",
-        "Login Lisensi Malvin x Tamsfinity [F11]",
-        "Webhook HMAC-SHA256 Resmi Tamsfinity"
+        "Login Lisensi Malvin x Tamsfinity [F11]"
       ],
       "featuresEn": [
         "10 Race Levels + Fertilization Cutscene",
         "20 Team Good, Team Evil & Interaction Gacha Actions",
-        "Malvin x Tamsfinity License Login [F11]",
-        "Official Tamsfinity HMAC-SHA256 Webhook"
+        "Malvin x Tamsfinity License Login [F11]"
       ],
       "license": {
         "mode": "gamedev",

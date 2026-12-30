@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T18:23:11.062Z",
+  "updatedAt": "2026-12-30T05:34:58.170Z",
   "games": [
     {
       "slug": "mbg",
@@ -1213,7 +1213,7 @@
       "actionLabel": "Arena Jagoan (Original Tamsfinity)",
       "subtitle": "Duel 3D Juara Bertahan Interaktif TikTok LIVE",
       "subtitleEn": "Interactive 3D King-of-the-Ring for TikTok LIVE",
-      "version": "v0.6.0",
+      "version": "v0.6.1",
       "badge": "Original",
       "themeColor": "#ffc53d",
       "accentGradient": "linear-gradient(135deg, #ffc53d, #e8413a)",
@@ -1264,7 +1264,7 @@
         "bundleSlug": "malvin-pass",
         "hideStandaloneCard": true
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/arja-v0.6.0/ArenaJagoan_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/arja-v0.6.1/ArenaJagoan_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "webhook": {
         "enabled": true,

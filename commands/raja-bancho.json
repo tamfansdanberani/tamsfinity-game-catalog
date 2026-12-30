@@ -1,0 +1,110 @@
+[
+  {
+    "value": "like",
+    "label": "👊 Ikut Gratis (masuk antrean)",
+    "group": "Gratis",
+    "color": "#ff5d7a"
+  },
+  {
+    "value": "ikut",
+    "label": "🏫 Ikut Gratis (komentar / follow)",
+    "group": "Gratis",
+    "color": "#ff5d7a"
+  },
+  {
+    "value": "koin_1",
+    "label": "🪙 1 Koin (Berandal Lv.10)",
+    "group": "Gift",
+    "color": "#e5e7eb"
+  },
+  {
+    "value": "koin_5",
+    "label": "🪙 5 Koin (Berandal Lv.10)",
+    "group": "Gift",
+    "color": "#e5e7eb"
+  },
+  {
+    "value": "koin_10",
+    "label": "🪙 10 Koin (Berandal Lv.10)",
+    "group": "Gift",
+    "color": "#e5e7eb"
+  },
+  {
+    "value": "koin_20",
+    "label": "🪙 20 Koin (Berandal Lv.10)",
+    "group": "Gift",
+    "color": "#e5e7eb"
+  },
+  {
+    "value": "koin_30",
+    "label": "🪙 30 Koin (Berandal Lv.10)",
+    "group": "Gift",
+    "color": "#e5e7eb"
+  },
+  {
+    "value": "koin_99",
+    "label": "🥊 99 Koin (Petarung Lv.20)",
+    "group": "Gift",
+    "color": "#4ade80"
+  },
+  {
+    "value": "koin_100",
+    "label": "🥊 100 Koin (Petarung Lv.20)",
+    "group": "Gift",
+    "color": "#4ade80"
+  },
+  {
+    "value": "koin_149",
+    "label": "🥋 149 Koin (Wakil Lv.30)",
+    "group": "Gift",
+    "color": "#60a5fa"
+  },
+  {
+    "value": "koin_199",
+    "label": "🥋 199 Koin (Wakil Lv.30)",
+    "group": "Gift",
+    "color": "#60a5fa"
+  },
+  {
+    "value": "koin_249",
+    "label": "🔥 249 Koin (Ketua Lv.40)",
+    "group": "Gift",
+    "color": "#a78bfa"
+  },
+  {
+    "value": "koin_299",
+    "label": "🔥 299 Koin (Ketua Lv.40)",
+    "group": "Gift",
+    "color": "#a78bfa"
+  },
+  {
+    "value": "koin_349",
+    "label": "👑 349 Koin (Bancho Lv.50)",
+    "group": "Gift",
+    "color": "#ffc53d"
+  },
+  {
+    "value": "koin_500",
+    "label": "👑 500 Koin (Bancho Lv.50)",
+    "group": "Gift",
+    "color": "#ffc53d"
+  },
+  {
+    "value": "koin_1000",
+    "label": "👑 1000 Koin (Bancho Lv.50)",
+    "group": "Gift",
+    "color": "#ffc53d"
+  },
+  {
+    "value": "ganti_cuaca",
+    "label": "🌧️ Ganti Cuaca (senja / hujan)",
+    "group": "Suasana",
+    "color": "#38bdf8"
+  },
+  {
+    "value": "reset_arena",
+    "label": "🔄 Reset Lapangan",
+    "group": "Kontrol",
+    "color": "#ef4444"
+  }
+]

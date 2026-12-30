@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T15:13:05Z",
+  "updatedAt": "2026-12-30T18:11:39.645Z",
   "games": [
     {
       "slug": "mbg",
@@ -2234,6 +2234,119 @@
         "descriptionEn": "Official Balap Brojol preset: comment \"ikut\" to race, \"gas\" and taps add energy, shares and follows refill it, gifts boost the sender or sabotage the leaders.",
         "templateUrl": "presets/balapbrojol.json"
       }
+    },
+    {
+      "slug": "raja-bancho",
+      "actionGameId": "raja-bancho",
+      "presetKey": "raja-bancho",
+      "enabled": true,
+      "order": 17,
+      "name": "Raja Bancho | Tamsfinity Original",
+      "actionLabel": "Raja Bancho (Original Tamsfinity)",
+      "subtitle": "Tawuran 3D Antar Sekolah Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive 3D School Brawl for TikTok LIVE",
+      "version": "v0.1.0",
+      "badge": "Original",
+      "themeColor": "#ffc53d",
+      "accentGradient": "linear-gradient(135deg, #ffc53d, #b91c2e)",
+      "headerBackground": "linear-gradient(135deg, rgba(22, 16, 22, 0.94) 0%, rgba(70, 14, 24, 0.90) 60%, rgba(150, 60, 20, 0.88) 100%)",
+      "iconUrl": "assets/raja-bancho-icon.png",
+      "bannerUrl": "assets/raja-bancho-banner.webp",
+      "description": "Tawuran 3D orisinal Tamsfinity untuk TikTok LIVE! Penonton turun ke lapangan sebagai anak sekolah, gift menaikkan pangkat dari Murid sampai Bancho, dan KO terbaik diputar ulang gerak lambat.",
+      "descriptionEn": "Tamsfinity's original 3D school brawl for TikTok LIVE! Viewers join as students, gifts raise their rank up to Bancho, and the best knockouts get a slow-motion replay.",
+      "features": [
+        "Tap Layar Langsung Ikut Tawuran",
+        "6 Pangkat Berseragam & 4 Sekolah",
+        "Replay KO Gerak Lambat",
+        "Mode Geng, Cuaca Hujan & Audio Bebas Hak Cipta"
+      ],
+      "featuresEn": [
+        "Tap the Screen to Join",
+        "6 Uniformed Ranks & 4 Schools",
+        "Slow-Motion KO Replay",
+        "Gang Mode, Rain & Royalty-Free Audio"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "rajabancho",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Raja Bancho.",
+        "successInstruction": "Buka <b>Raja Bancho</b> lalu login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rajabancho-v0.1.0/RajaBancho_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "RajaBancho_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "RajaBancho.exe"
+        ],
+        "launchExe": "RajaBancho.exe",
+        "launchLabel": "Mainkan Raja Bancho",
+        "launchLabelEn": "Play Raja Bancho",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "config.json"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      },
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6817",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "like",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/raja-bancho.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "raja-bancho",
+        "profileName": "RajaBanchoxTamsfinity",
+        "title": "Raja Bancho · Tamsfinity Original",
+        "badge": "18 Actions · 15 Events",
+        "icon": "sports_mma",
+        "accentColor": "#ffc53d",
+        "description": "Preset resmi Raja Bancho: tap, ketik \"ikut\", atau follow untuk ikut gratis; gift untuk langsung turun, naik pangkat, dan pulih.",
+        "descriptionEn": "Official Raja Bancho preset: tap, comment \"join\", or follow to join free; gifts skip the queue, raise your rank, and heal.",
+        "templateUrl": "presets/raja-bancho.json"
+      }
     }
   ],
   "bundles": [
@@ -2269,7 +2382,8 @@
         "srm",
         "loncat-rawa",
         "pengaturfps",
-        "balapbrojol"
+        "balapbrojol",
+        "raja-bancho"
       ],
       "license": {
         "mode": "gamedev",

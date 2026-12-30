@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T11:44:39Z",
+  "updatedAt": "2026-12-30T11:50:34Z",
   "games": [
     {
       "slug": "mbg",
@@ -1883,7 +1883,7 @@
         "mode": "gamedev",
         "gamedevSlug": "srm",
         "bundleSlug": "malvin-pass",
-        "hideStandaloneCard": false,
+        "hideStandaloneCard": true,
         "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Sperm.",
         "successInstruction": "Buka game <b>Sperm.exe</b> dan login menggunakan email & password akun Tamsfinity Anda.",
         "tiers": [

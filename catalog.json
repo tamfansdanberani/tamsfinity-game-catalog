@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T16:22:03.221Z",
+  "updatedAt": "2026-12-31T17:00:27.058Z",
   "games": [
     {
       "slug": "mbg",
@@ -2610,7 +2610,7 @@
             "tagEn": "ALL GAMES",
             "sub": "Akses semua game Malvin 30 hari",
             "subEn": "Access all Malvin games for 30 days",
-            "defaultPrice": 150000
+            "defaultPrice": 200000
           }
         ]
       }

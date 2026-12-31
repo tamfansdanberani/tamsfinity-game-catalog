@@ -96,12 +96,6 @@
         "group":  "Tim Jahat"
     },
     {
-        "value":  "reset_keras",
-        "label":  "☠️ Reset Tanpa Selamat (Tim Jahat)",
-        "color":  "#7f1d1d",
-        "group":  "Tim Jahat"
-    },
-    {
         "value":  "roda",
         "label":  "🎰 Roda Acak",
         "color":  "#a855f7",

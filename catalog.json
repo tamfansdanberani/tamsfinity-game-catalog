@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T20:44:07Z",
+  "updatedAt": "2026-12-31T03:22:52Z",
   "games": [
     {
       "slug": "mbg",
@@ -2129,7 +2129,7 @@
       "actionLabel": "Balap Brojol (Original Tamsfinity)",
       "subtitle": "Lomba Renang Bibit 3D Menuju Ratu Telur: Siapa Brojol Duluan?",
       "subtitleEn": "3D Microscopic Swim Race to the Queen Egg: Who Is Born First?",
-      "version": "v1.2.0",
+      "version": "v1.2.1",
       "badge": "Original",
       "themeColor": "#ff6b7f",
       "accentGradient": "linear-gradient(135deg, #ff6b7f, #ffb648)",
@@ -2180,7 +2180,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/balapbrojol-v1.2.0/BalapBrojol_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/balapbrojol-v1.2.1/BalapBrojol_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,

@@ -1,0 +1,576 @@
+{
+  "_tamsfinityVersion": "1.0",
+  "name": "GTASAxTamsfinity (15 Action - Max 299 Koin)",
+  "lastUpdatedAt": 1798637184040,
+  "actions": [
+    {
+      "id": "act_gtasa_heal",
+      "name": "GTASA: ❤️ Darah Penuh (100 Likes / Rose 1 Koin)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "heal",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_gtasa_jatuh",
+      "name": "GTASA: 🍌 Kepleset (GG 1 Koin)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "jatuh",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_gtasa_ballas",
+      "name": "GTASA: 🟣 2x Geng Ballas (TikTok 1 Koin)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "spawn_attackers",
+        "mbgCount": 2,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_gtasa_explode",
+      "name": "GTASA: 💥 Ledakan (Finger Heart 5 Koin)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "explode",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_gtasa_vehicle",
+      "name": "GTASA: 🏎️ Kirim Mobil Sport (Overreact 5 Koin)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "spawn_vehicle",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_gtasa_launch",
+      "name": "GTASA: 🚀 Semua Mobil Terbang (Rosa 10 Koin)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "launch_up",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_gtasa_kangguru",
+      "name": "GTASA: 🦘 Mobil Kangguru (Slow Motion 10 Koin)",
+      "enabled": true,
+      "duration": 12,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "mobil_kangguru",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 12
+      }
+    },
+    {
+      "id": "act_gtasa_cage",
+      "name": "GTASA: 🔒 Kandang 3D Tamsfinity (Perfume 20 Koin)",
+      "enabled": true,
+      "duration": 12,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "cage",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 12
+      }
+    },
+    {
+      "id": "act_gtasa_nenek",
+      "name": "GTASA: 👵 3x Nenek Gergaji Mesin (Rage Mode 20 Koin)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "spawn_nenek",
+        "mbgCount": 3,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_gtasa_hujan_mobil",
+      "name": "GTASA: 🚗 Hujan Mobil (Doughnut 30 Koin)",
+      "enabled": true,
+      "duration": 12,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "hujan_mobil",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 12
+      }
+    },
+    {
+      "id": "act_gtasa_ram",
+      "name": "GTASA: 🚙 2x Monster Truck Penabrak (Bouquet Flower 30 Koin)",
+      "enabled": true,
+      "duration": 3,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "spawn_ram",
+        "mbgCount": 2,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_gtasa_meteor",
+      "name": "GTASA: ☄️ Hujan Meteor (Paper Crane / Hat & Mustache 99 Koin)",
+      "enabled": true,
+      "duration": 18,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "meteor",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 18
+      }
+    },
+    {
+      "id": "act_gtasa_yacht",
+      "name": "GTASA: ⛵ Hujan Yacht (Mishka Bear / Confetti 100 Koin)",
+      "enabled": true,
+      "duration": 12,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "hujan_yacht",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 12
+      }
+    },
+    {
+      "id": "act_gtasa_tornado",
+      "name": "GTASA: 🌪️ Tornado 3D Raksasa (Sunglasses 199 Koin)",
+      "enabled": true,
+      "duration": 25,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "tornado",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 25
+      }
+    },
+    {
+      "id": "act_gtasa_blackhole",
+      "name": "GTASA: 🕳️ BLACK HOLE 3D (Corgi 299 Koin)",
+      "enabled": true,
+      "duration": 25,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "gtasa",
+        "mbgCommand": "blackhole",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6727",
+        "mbgDuration": 25
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "ev_gtasa_likes100",
+      "enabled": true,
+      "what": "likes",
+      "minLikes": 100,
+      "triggerAll": [
+        "act_gtasa_heal"
+      ]
+    },
+    {
+      "id": "ev_gtasa_rose",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5655",
+      "triggerAll": [
+        "act_gtasa_heal"
+      ]
+    },
+    {
+      "id": "ev_gtasa_gg",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "6064",
+      "triggerAll": [
+        "act_gtasa_jatuh"
+      ]
+    },
+    {
+      "id": "ev_gtasa_tiktok",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5269",
+      "triggerAll": [
+        "act_gtasa_ballas"
+      ]
+    },
+    {
+      "id": "ev_gtasa_fingerheart",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5487",
+      "triggerAll": [
+        "act_gtasa_explode"
+      ]
+    },
+    {
+      "id": "ev_gtasa_overreact",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "19447",
+      "triggerAll": [
+        "act_gtasa_vehicle"
+      ]
+    },
+    {
+      "id": "ev_gtasa_rosa",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "8913",
+      "triggerAll": [
+        "act_gtasa_launch"
+      ]
+    },
+    {
+      "id": "ev_gtasa_slowmotion",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "19448",
+      "triggerAll": [
+        "act_gtasa_kangguru"
+      ]
+    },
+    {
+      "id": "ev_gtasa_perfume",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5658",
+      "triggerAll": [
+        "act_gtasa_cage"
+      ]
+    },
+    {
+      "id": "ev_gtasa_ragemode",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "1473095",
+      "triggerAll": [
+        "act_gtasa_nenek"
+      ]
+    },
+    {
+      "id": "ev_gtasa_doughnut",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5879",
+      "triggerAll": [
+        "act_gtasa_hujan_mobil"
+      ]
+    },
+    {
+      "id": "ev_gtasa_bouquet",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5780",
+      "triggerAll": [
+        "act_gtasa_ram"
+      ]
+    },
+    {
+      "id": "ev_gtasa_papercrane",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5659",
+      "triggerAll": [
+        "act_gtasa_meteor"
+      ]
+    },
+    {
+      "id": "ev_gtasa_hatmustache",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "6427",
+      "triggerAll": [
+        "act_gtasa_meteor"
+      ]
+    },
+    {
+      "id": "ev_gtasa_mishka1",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5566",
+      "triggerAll": [
+        "act_gtasa_yacht"
+      ]
+    },
+    {
+      "id": "ev_gtasa_mishka2",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5582",
+      "triggerAll": [
+        "act_gtasa_yacht"
+      ]
+    },
+    {
+      "id": "ev_gtasa_confetti",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5585",
+      "triggerAll": [
+        "act_gtasa_yacht"
+      ]
+    },
+    {
+      "id": "ev_gtasa_sunglasses",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "5509",
+      "triggerAll": [
+        "act_gtasa_tornado"
+      ]
+    },
+    {
+      "id": "ev_gtasa_corgi",
+      "enabled": true,
+      "what": "specific_gift",
+      "specificGift": "6267",
+      "triggerAll": [
+        "act_gtasa_blackhole"
+      ]
+    }
+  ],
+  "chatbot": {
+    "enabled": false,
+    "onJoinGreeting": false,
+    "greetingTemplate": "Selamat datang, {user}!",
+    "giftThankYou": false,
+    "giftTemplate": "Terima kasih untuk {gift}-nya kak {user}!",
+    "minGifterLevel": 0,
+    "requireFanBadge": false,
+    "commands": [],
+    "autoTimerIntervalMs": 900000,
+    "autoTimerMessage": "Jangan lupa tap tap layar ya!"
+  },
+  "soundAlerts": {
+    "alerts": [],
+    "settings": {
+      "enabled": true,
+      "playSimultaneously": true,
+      "firstEmoteOnly": true,
+      "maxQueue": 100
+    }
+  }
+}

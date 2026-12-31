@@ -1,0 +1,416 @@
+[
+  {
+    "value": "blackhole",
+    "label": "🕳️ Black Hole",
+    "color": "#a855f7",
+    "group": "Bencana 3D"
+  },
+  {
+    "value": "tornado",
+    "label": "🌪️ Tornado",
+    "color": "#38bdf8",
+    "group": "Bencana 3D"
+  },
+  {
+    "value": "meteor",
+    "label": "☄️ Hujan Meteor",
+    "color": "#ef4444",
+    "group": "Bencana 3D"
+  },
+  {
+    "value": "airstrike",
+    "label": "💣 Serangan Udara",
+    "color": "#dc2626",
+    "group": "Bencana 3D"
+  },
+  {
+    "value": "hujan_mobil",
+    "label": "🚗 Hujan Mobil",
+    "color": "#f97316",
+    "group": "Bencana 3D"
+  },
+  {
+    "value": "hujan_yacht",
+    "label": "⛵ Hujan Yacht",
+    "color": "#0ea5e9",
+    "group": "Bencana 3D"
+  },
+  {
+    "value": "gempa",
+    "label": "🌋 Gempa Bumi",
+    "color": "#f59e0b",
+    "group": "Bencana 3D"
+  },
+  {
+    "value": "launch_up",
+    "label": "🚀 Semua Mobil Terbang",
+    "color": "#a855f7",
+    "group": "Chaos"
+  },
+  {
+    "value": "magnet",
+    "label": "🧲 Magnet Mobil",
+    "color": "#c084fc",
+    "group": "Chaos"
+  },
+  {
+    "value": "zero_gravity",
+    "label": "🌙 Gravitasi Bulan",
+    "color": "#818cf8",
+    "group": "Chaos"
+  },
+  {
+    "value": "salto",
+    "label": "🤸 CJ Terpental",
+    "color": "#f472b6",
+    "group": "Chaos"
+  },
+  {
+    "value": "jatuh",
+    "label": "🍌 Kepleset",
+    "color": "#facc15",
+    "group": "Chaos"
+  },
+  {
+    "value": "cage",
+    "label": "🔒 Kandang",
+    "color": "#f59e0b",
+    "group": "Chaos"
+  },
+  {
+    "value": "slow_mo",
+    "label": "🐢 Slow Motion",
+    "color": "#38bdf8",
+    "group": "Chaos"
+  },
+  {
+    "value": "fast_mo",
+    "label": "⚡ Hyper Speed",
+    "color": "#f59e0b",
+    "group": "Chaos"
+  },
+  {
+    "value": "drunk_cam",
+    "label": "🍺 Mabuk",
+    "color": "#ec4899",
+    "group": "Chaos"
+  },
+  {
+    "value": "night_vision",
+    "label": "🟢 Night Vision",
+    "color": "#22c55e",
+    "group": "Chaos"
+  },
+  {
+    "value": "thermal",
+    "label": "🔥 Kamera Thermal",
+    "color": "#f97316",
+    "group": "Chaos"
+  },
+  {
+    "value": "radar_off",
+    "label": "📡 Radar Mati",
+    "color": "#64748b",
+    "group": "Chaos"
+  },
+  {
+    "value": "tangan_kosong",
+    "label": "✋ Senjata Macet",
+    "color": "#94a3b8",
+    "group": "Chaos"
+  },
+  {
+    "value": "warga_ngamuk",
+    "label": "😡 Warga Ngamuk",
+    "color": "#ef4444",
+    "group": "Chaos"
+  },
+  {
+    "value": "explode",
+    "label": "💥 Ledakan",
+    "color": "#ef4444",
+    "group": "Chaos"
+  },
+  {
+    "value": "bakar",
+    "label": "🔥 Bakar CJ",
+    "color": "#ea580c",
+    "group": "Chaos"
+  },
+  {
+    "value": "gas_nyangkut",
+    "label": "🏎️ Gas Nyangkut",
+    "color": "#f43f5e",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "rem_mendadak",
+    "label": "🛑 Rem Mendadak",
+    "color": "#dc2626",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "setir_oleng",
+    "label": "🥴 Setir Oleng",
+    "color": "#eab308",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "putar",
+    "label": "🌀 Mobil Gasing",
+    "color": "#8b5cf6",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "mobil_kangguru",
+    "label": "🦘 Mobil Kangguru",
+    "color": "#84cc16",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "pop_tires",
+    "label": "💥 Ban Pecah",
+    "color": "#f97316",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "uturn",
+    "label": "↩️ Putar Balik",
+    "color": "#06b6d4",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "leave_car",
+    "label": "🚪 Lempar Keluar Mobil",
+    "color": "#fb7185",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "broken_car",
+    "label": "🔧 Mobil Berasap",
+    "color": "#78716c",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "explode_vehicle",
+    "label": "🧨 Mobil Meledak",
+    "color": "#b91c1c",
+    "group": "Sabotase Mobil"
+  },
+  {
+    "value": "spawn_attackers",
+    "label": "🟣 Geng Ballas",
+    "color": "#a855f7",
+    "group": "Musuh"
+  },
+  {
+    "value": "spawn_vagos",
+    "label": "🟡 Geng Vagos",
+    "color": "#facc15",
+    "group": "Musuh"
+  },
+  {
+    "value": "spawn_nenek",
+    "label": "👵 Nenek Gergaji Mesin",
+    "color": "#f472b6",
+    "group": "Musuh"
+  },
+  {
+    "value": "spawn_ayam",
+    "label": "🐔 Manusia Ayam",
+    "color": "#fb923c",
+    "group": "Musuh"
+  },
+  {
+    "value": "spawn_petasan",
+    "label": "🧨 Manusia Petasan",
+    "color": "#ef4444",
+    "group": "Musuh"
+  },
+  {
+    "value": "spawn_juggernaut",
+    "label": "🛡️ Pasukan SWAT",
+    "color": "#3b82f6",
+    "group": "Musuh"
+  },
+  {
+    "value": "spawn_army",
+    "label": "🪖 Tentara Minigun",
+    "color": "#4d7c0f",
+    "group": "Musuh"
+  },
+  {
+    "value": "spawn_tank",
+    "label": "🚜 Tank Rhino Pemburu",
+    "color": "#65a30d",
+    "group": "Musuh"
+  },
+  {
+    "value": "spawn_ram",
+    "label": "🚙 Monster Truck Penabrak",
+    "color": "#f97316",
+    "group": "Musuh"
+  },
+  {
+    "value": "spawn_heli",
+    "label": "🚁 Heli Hunter",
+    "color": "#0f766e",
+    "group": "Musuh"
+  },
+  {
+    "value": "palang_jalan",
+    "label": "🚌 Palang Jalan Bus",
+    "color": "#eab308",
+    "group": "Musuh"
+  },
+  {
+    "value": "police",
+    "label": "🚨 Wanted 6 Bintang",
+    "color": "#2563eb",
+    "group": "Musuh"
+  },
+  {
+    "value": "increase_wanted",
+    "label": "⭐ Wanted +1",
+    "color": "#3b82f6",
+    "group": "Musuh"
+  },
+  {
+    "value": "heal",
+    "label": "❤️ Darah Penuh",
+    "color": "#22c55e",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "armor",
+    "label": "🦺 Armor Penuh",
+    "color": "#94a3b8",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "godmode",
+    "label": "🛡️ Kebal",
+    "color": "#fde047",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "wanted_clear",
+    "label": "🕊️ Hapus Wanted",
+    "color": "#22c55e",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "give_weapon",
+    "label": "🔫 Kasih Senjata",
+    "color": "#facc15",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "add_money",
+    "label": "💵 Tambah Uang",
+    "color": "#4ade80",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "spawn_bodyguard",
+    "label": "🟢 Bodyguard Grove Street",
+    "color": "#16a34a",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "repair_current_vehicle",
+    "label": "🔧 Perbaiki Mobil",
+    "color": "#38bdf8",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "spawn_vehicle",
+    "label": "🏎️ Kirim Kendaraan",
+    "color": "#06b6d4",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "help_win",
+    "label": "🏆 Bantuan Penuh",
+    "color": "#22c55e",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "remove_attackers",
+    "label": "🧹 Basmi Musuh Kiriman",
+    "color": "#4ade80",
+    "group": "Bantuan Streamer"
+  },
+  {
+    "value": "badai",
+    "label": "🏜️ Badai Pasir",
+    "color": "#d97706",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "kabut",
+    "label": "🌫️ Kabut Tebal",
+    "color": "#94a3b8",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "time_day",
+    "label": "☀️ Jadi Siang",
+    "color": "#fde047",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "time_night",
+    "label": "🌃 Jadi Malam",
+    "color": "#1e3a8a",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "skydive",
+    "label": "🪂 Terjun Payung",
+    "color": "#38bdf8",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "gunung",
+    "label": "⛰️ Teleport Mt. Chiliad",
+    "color": "#a16207",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "telerandom",
+    "label": "🎲 Teleport Acak",
+    "color": "#8b5cf6",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "rampok",
+    "label": "💸 Rampok Uang",
+    "color": "#dc2626",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "suicide",
+    "label": "💀 Wasted",
+    "color": "#7f1d1d",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "fail_mission",
+    "label": "❌ Gagalkan Misi",
+    "color": "#991b1b",
+    "group": "Dunia & Teleport"
+  },
+  {
+    "value": "toast",
+    "label": "💬 Tampilkan Nama",
+    "color": "#e2e8f0",
+    "group": "Alat"
+  },
+  {
+    "value": "stop_effects",
+    "label": "⏹️ Hentikan Semua Efek",
+    "color": "#e2e8f0",
+    "group": "Alat"
+  }
+]

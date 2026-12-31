@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T04:01:20Z",
+  "updatedAt": "2026-12-31T05:34:30Z",
   "games": [
     {
       "slug": "mbg",
@@ -2349,6 +2349,114 @@
         "descriptionEn": "Official Raja Bancho preset: 100 likes, comment \"join\", or follow to join free; every gift tier scales level by coins (Lv.10–Lv.99), skips the queue, and heals.",
         "templateUrl": "presets/raja-bancho.json"
       }
+    },
+    {
+      "slug": "gtasa",
+      "actionGameId": "gtasa",
+      "presetKey": "gtasa",
+      "enabled": true,
+      "order": 18,
+      "name": "GTA San Andreas | Tamsfinity Edition",
+      "actionLabel": "GTA San Andreas (Tamsfinity Edition)",
+      "subtitle": "GTA San Andreas PC Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive GTA San Andreas PC for TikTok LIVE",
+      "version": "v1.0.0",
+      "badge": "Official Collab",
+      "themeColor": "#a855f7",
+      "accentGradient": "linear-gradient(135deg, #a855f7, #00d2ff)",
+      "headerBackground": "linear-gradient(135deg, rgba(38, 16, 62, 0.90) 0%, rgba(16, 22, 42, 0.85) 50%, rgba(14, 48, 72, 0.90) 100%)",
+      "iconUrl": "assets/gtasa-icon.png",
+      "bannerUrl": "assets/gtasa-banner.webp",
+      "description": "Mainkan GTA San Andreas PC dengan 69 efek interaktif TikTok LIVE! Penonton bisa spawn geng bersenjata, mobil sport, tank Rhino, helikopter Hunter, tornado 3D, blackhole penyedot, hujan meteor, serangan udara, hingga kurungan 3D di sekitar CJ.",
+      "descriptionEn": "Play GTA San Andreas PC with 69 interactive TikTok LIVE effects! Viewers can spawn armed gangs, sports cars, Rhino tanks, Hunter helicopters, 3D tornadoes, blackhole vortexes, meteor showers, airstrikes, and 3D cages around CJ.",
+      "features": [
+        "69 Efek Interaktif TikTok LIVE (Ped, Kendaraan, Chaos & Cuaca)",
+        "Peluncur Kustom Borderless Fullscreen & Windowed",
+        "Branding Tamsfinity In-Game & Perlindungan Misi",
+        "Login Lisensi In-Game [F11] & Panic Stop [F10]"
+      ],
+      "featuresEn": [
+        "69 Interactive TikTok LIVE Effects (Peds, Vehicles, Chaos & Weather)",
+        "Custom Borderless Fullscreen & Windowed Launcher",
+        "In-Game Tamsfinity Branding & Mission Protection",
+        "In-Game License Login [F11] & Panic Stop [F10]"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "gtasa",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game GTA San Andreas.",
+        "successInstruction": "Buka <b>TamsfinityGTASA-Launcher.exe</b> dan login menggunakan email & password akun Tamsfinity Anda pada jendela lisensi <b>[F11]</b>.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "Langganan 30 Hari",
+            "nameEn": "30-Day Subscription",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/gtasa-v1.0.0/GTASA_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6727",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "explode",
+        "avatarProxyFormat": "none",
+        "durationCommands": [
+          "*"
+        ]
+      },
+      "commandsUrl": "commands/gtasa.json",
+      "preset": {
+        "enabled": true,
+        "profileName": "GTASAxTamsfinity",
+        "title": "GTA San Andreas · Tamsfinity Edition",
+        "badge": "15 Actions · 19 Events (Max 299 Coins)",
+        "icon": "directions_car",
+        "accentColor": "#a855f7",
+        "description": "Preset siap pakai 15 aksi interaktif GTA San Andreas untuk TikTok LIVE dengan gift tertinggi 299 koin.",
+        "descriptionEn": "Ready-to-use 15-action GTA San Andreas TikTok LIVE preset with max gift capped at 299 coins.",
+        "templateUrl": "presets/gtasa.json",
+        "templateFallbackUrl": "",
+        "localTemplateKey": "gtasa"
+      },
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "GTASA_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "TamsfinityGTASA-Launcher.exe",
+          "gta_sa.exe"
+        ],
+        "launchExe": "TamsfinityGTASA-Launcher.exe",
+        "launchLabel": "Mainkan GTA San Andreas",
+        "launchLabelEn": "Play GTA San Andreas",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [
+          "TamsfinityGTASA.ini",
+          "scripts/III.VC.SA.WindowedMode.cfg"
+        ],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Pengaturan layar dan konfigurasi mod tetap aman saat update.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Display settings and mod configuration are preserved on updates."
+      }
     }
   ],
   "bundles": [
@@ -2385,7 +2493,8 @@
         "loncat-rawa",
         "pengaturfps",
         "balapbrojol",
-        "raja-bancho"
+        "raja-bancho",
+        "gtasa"
       ],
       "license": {
         "mode": "gamedev",

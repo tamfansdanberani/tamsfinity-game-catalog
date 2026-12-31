@@ -1,51 +1,105 @@
 [
     {
         "value":  "naik",
-        "label":  "⬆️ Naik Level (Menolong)",
+        "label":  "⬆️ Naik Level (Tim Baik)",
         "color":  "#10b981",
-        "group":  "Menolong"
+        "group":  "Tim Baik"
+    },
+    {
+        "value":  "angin",
+        "label":  "💨 Angin Dorong (Tim Baik)",
+        "color":  "#34d399",
+        "group":  "Tim Baik"
+    },
+    {
+        "value":  "jembatan",
+        "label":  "🌉 Jembatan Darurat (Tim Baik)",
+        "color":  "#2dd4bf",
+        "group":  "Tim Baik"
+    },
+    {
+        "value":  "perisai",
+        "label":  "🛡️ Perisai Lentera (Tim Baik)",
+        "color":  "#06b6d4",
+        "group":  "Tim Baik"
     },
     {
         "value":  "selamat",
-        "label":  "🛡️ Selamat dari Reset (Menolong)",
+        "label":  "✨ Selamat dari Reset (Tim Baik)",
         "color":  "#38bdf8",
-        "group":  "Menolong"
+        "group":  "Tim Baik"
     },
     {
         "value":  "tonjok_mati",
-        "label":  "✋ Tonjok Mati (Menolong)",
+        "label":  "✋ Tonjok Mati (Tim Baik)",
         "color":  "#22d3ee",
-        "group":  "Menolong"
+        "group":  "Tim Baik"
     },
     {
         "value":  "turun",
-        "label":  "⬇️ Turun Level (Mengganggu)",
+        "label":  "⬇️ Turun Level (Tim Jahat)",
         "color":  "#ef4444",
-        "group":  "Mengganggu"
+        "group":  "Tim Jahat"
+    },
+    {
+        "value":  "tengkorak",
+        "label":  "💀 Tengkorak (Tim Jahat)",
+        "color":  "#f43f5e",
+        "group":  "Tim Jahat"
     },
     {
         "value":  "tonjok",
-        "label":  "👊 Tonjok Raksasa (Mengganggu)",
-        "color":  "#f43f5e",
-        "group":  "Mengganggu"
+        "label":  "👊 Tonjok Raksasa (Tim Jahat)",
+        "color":  "#fb7185",
+        "group":  "Tim Jahat"
     },
     {
         "value":  "tonjok_nyala",
-        "label":  "🔥 Tonjok Nyala (Mengganggu)",
-        "color":  "#fb7185",
-        "group":  "Mengganggu"
+        "label":  "🔥 Tonjok Nyala (Tim Jahat)",
+        "color":  "#e11d48",
+        "group":  "Tim Jahat"
+    },
+    {
+        "value":  "ombak",
+        "label":  "🌊 Ombak (Tim Jahat)",
+        "color":  "#be123c",
+        "group":  "Tim Jahat"
+    },
+    {
+        "value":  "loncat",
+        "label":  "🦘 Paksa Loncat (Tim Jahat)",
+        "color":  "#f97316",
+        "group":  "Tim Jahat"
+    },
+    {
+        "value":  "rapuh",
+        "label":  "🪵 Papan Rapuh (Tim Jahat)",
+        "color":  "#ea580c",
+        "group":  "Tim Jahat"
+    },
+    {
+        "value":  "buaya",
+        "label":  "🐊 Buaya Lapar (Tim Jahat)",
+        "color":  "#dc2626",
+        "group":  "Tim Jahat"
+    },
+    {
+        "value":  "amukan",
+        "label":  "👹 Amukan Penunggu (Tim Jahat)",
+        "color":  "#b91c1c",
+        "group":  "Tim Jahat"
     },
     {
         "value":  "reset",
-        "label":  "🔄 Reset ke Level 1 (Mengganggu)",
-        "color":  "#dc2626",
-        "group":  "Mengganggu"
+        "label":  "🔄 Reset ke Level 1 (Tim Jahat)",
+        "color":  "#991b1b",
+        "group":  "Tim Jahat"
     },
     {
         "value":  "reset_keras",
-        "label":  "💀 Reset Tanpa Selamat (Mengganggu)",
-        "color":  "#991b1b",
-        "group":  "Mengganggu"
+        "label":  "☠️ Reset Tanpa Selamat (Tim Jahat)",
+        "color":  "#7f1d1d",
+        "group":  "Tim Jahat"
     },
     {
         "value":  "roda",

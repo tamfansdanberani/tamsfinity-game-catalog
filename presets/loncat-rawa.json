@@ -1096,6 +1096,62 @@
         "spinWheelCount": 1,
         "spinWheelMode": "free"
       }
+    },
+    {
+      "id": "1810000000415",
+      "name": "Punch ON/OFF",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "duration": 1,
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "enabled": true,
+      "settings": {
+        "autoDuration": false,
+        "volume": 100,
+        "overlayScreen": "1",
+        "globalCooldown": 0,
+        "userCooldown": 0,
+        "fade": true,
+        "repeat": true,
+        "skip": false,
+        "audioPath": "",
+        "audioUrl": "",
+        "audioName": "",
+        "videoPath": "",
+        "videoName": "",
+        "picturePath": "",
+        "pictureName": "",
+        "alertText": "",
+        "keystrokeSequence": "",
+        "keystrokeCtrl": false,
+        "keystrokeAlt": false,
+        "keystrokeShift": false,
+        "keystrokeGameCompat": true,
+        "keystrokeDuration": 30,
+        "keystrokeRepeat": 1,
+        "webhookUrl": "",
+        "mbgGame": "loncat-rawa",
+        "mbgCommand": "punch_onoff",
+        "mbgUrl": "http://127.0.0.1:6824",
+        "mbgCount": 1,
+        "mbgDuration": 30,
+        "minecraftCommand": "",
+        "ttsText": "",
+        "ttsEngine": "browser",
+        "ttsVoice": "",
+        "ttsLanguage": "",
+        "ttsSpeed": 50,
+        "ttsPitch": 50,
+        "spinWheelCount": 1,
+        "spinWheelMode": "free",
+        "fpsLimiterMode": "set",
+        "fpsLimiterFps": 5,
+        "fpsLimiterDuration": 10
+      }
     }
   ],
   "events": [

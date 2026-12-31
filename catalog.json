@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T11:42:09Z",
+  "updatedAt": "2026-12-31T14:47:32Z",
   "games": [
     {
       "slug": "mbg",
@@ -1962,23 +1962,23 @@
       "actionLabel": "Loncat Rawa (Malvin Gaming)",
       "subtitle": "Loncat di Rawa Malam 50 Level Interaktif TikTok LIVE",
       "subtitleEn": "50-Level Night Swamp Jumping Game for TikTok LIVE",
-      "version": "v3.0",
+      "version": "v4.0",
       "badge": "Official Collab",
       "themeColor": "#10b981",
       "accentGradient": "linear-gradient(135deg, #10b981, #eab308)",
       "headerBackground": "linear-gradient(135deg, rgba(6, 78, 59, 0.92) 0%, rgba(15, 23, 42, 0.88) 50%, rgba(113, 63, 18, 0.90) 100%)",
       "iconUrl": "assets/loncat-rawa-icon.png",
       "bannerUrl": "assets/loncat-rawa-banner.webp",
-      "description": "Game parkour rawa malam 100 level dengan 21 rintangan bertahap, hitung mundur FINISH, Level Minus & mode Bantu Saya untuk TikTok LIVE! Penonton membantu (Naik Level, Angin, Jembatan Darurat, Perisai Lentera, Tonjok Mati, Selamat) atau mengganggu (Turun Level, Tengkorak, Tonjok Raksasa, Ombak, Paksa Loncat, Papan Rapuh, Buaya Lapar, Amukan Penunggu, Reset, Roda Acak) dengan pop-up 7 slot.",
-      "descriptionEn": "100-level night swamp parkour game with 21 progressive obstacles, FINISH countdown, Negative Levels & Save Me mode for TikTok LIVE! Viewers help (Level Up, Push Wind, Emergency Bridge, Lantern Shield, Kill Giant, Save) or troll (Level Down, Skull, Giant Punch, Wave, Force Jump, Fragile Plank, Hungry Croc, Guardian Rampage, Reset, Random Wheel) with 7-slot popups.",
+      "description": "Game parkour rawa malam 100 level dengan 21 rintangan bertahap, animasi burung/monster naik-turun level, Atur Isi Gacha, custom gambar Bantu Saya & Punch ON/OFF untuk TikTok LIVE! Penonton membantu (Naik Level, Angin, Jembatan Darurat, Perisai Lentera, Punch OFF, Selamat) atau mengganggu (Turun Level, Tengkorak, Punch, Ombak, Paksa Loncat, Papan Rapuh, Buaya Lapar, Amukan Penunggu, Reset, Roda Acak) dengan pop-up 7 slot.",
+      "descriptionEn": "100-level night swamp parkour game with 21 progressive obstacles, giant bird/monster level transitions, Custom Gacha Pool, custom Save Me image & Punch ON/OFF for TikTok LIVE! Viewers help (Level Up, Push Wind, Emergency Bridge, Lantern Shield, Punch OFF, Save) or troll (Level Down, Skull, Punch, Wave, Force Jump, Fragile Plank, Hungry Croc, Guardian Rampage, Reset, Random Wheel) with 7-slot popups.",
       "features": [
-        "100 Level Rawa Malam + 12 Rintangan Baru & Hitung Mundur FINISH",
-        "19 Aksi Tim Baik, Tim Jahat, Bantu Saya & Roda Acak + Pop-Up 7 Slot",
+        "100 Level Rawa Malam + Atur Isi Gacha & Custom Gambar Bantu Saya",
+        "20 Aksi Tim Baik, Tim Jahat, Punch ON/OFF & Roda Acak + Pop-Up 7 Slot",
         "Login Lisensi Malvin x Tamsfinity [F11]"
       ],
       "featuresEn": [
-        "100 Night Swamp Levels + 12 New Obstacles & FINISH Countdown",
-        "19 Team Good, Team Evil, Save Me & Wheel Actions + 7-Slot Popups",
+        "100 Night Swamp Levels + Custom Gacha Pool & Save Me Image",
+        "20 Team Good, Team Evil, Punch ON/OFF & Wheel Actions + 7-Slot Popups",
         "Malvin x Tamsfinity License Login [F11]"
       ],
       "license": {
@@ -2001,7 +2001,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/loncat-rawa-v3.0/LoncatRawa_Tamsfinity_Customer_v3.0.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/loncat-rawa-v4.0/LoncatRawa_Tamsfinity_Customer_v4.0.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6824",
@@ -2016,11 +2016,11 @@
         "enabled": true,
         "profileName": "LoncatRawaxTamsfinity",
         "title": "Loncat Rawa · Tamsfinity Edition",
-        "badge": "20 Actions · 14 Events",
+        "badge": "21 Actions · 14 Events",
         "icon": "bolt",
         "accentColor": "#10b981",
-        "description": "Preset resmi Loncat Rawa v3.0 (Malvin Gaming): 20 Actions & 14 Events siap pakai (Naik/Turun Level, Tengkorak, Tonjok, Angin, Ombak, Loncat, Jembatan, Papan Rapuh, Perisai, Buaya Lapar, Amukan Penunggu, Bantu Saya, Roda Acak, dan Kontrol Streamer).",
-        "descriptionEn": "Official Loncat Rawa v3.0 (Malvin Gaming) preset: 20 Actions & 14 Events ready to use (Level Up/Down, Skull, Punch, Wind, Wave, Jump, Bridge, Fragile Plank, Shield, Hungry Croc, Guardian Rampage, Save Me, Random Wheel, and Streamer Controls).",
+        "description": "Preset resmi Loncat Rawa v4.0 (Malvin Gaming): 21 Actions & 14 Events siap pakai (termasuk Punch ON/OFF, Naik/Turun Level, Tengkorak, Punch, Angin, Ombak, Loncat, Jembatan, Papan Rapuh, Perisai, Buaya Lapar, Amukan Penunggu, Bantu Saya, Roda Acak, dan Kontrol Streamer).",
+        "descriptionEn": "Official Loncat Rawa v4.0 (Malvin Gaming) preset: 21 Actions & 14 Events ready to use (including Punch ON/OFF, Level Up/Down, Skull, Punch, Wind, Wave, Jump, Bridge, Fragile Plank, Shield, Hungry Croc, Guardian Rampage, Save Me, Random Wheel, and Streamer Controls).",
         "templateUrl": "presets/loncat-rawa.json",
         "templateFallbackUrl": "",
         "localTemplateKey": "loncat-rawa"
@@ -2030,7 +2030,7 @@
         "enabled": true,
         "type": "standalone",
         "githubRepo": "",
-        "assetName": "LoncatRawa_Tamsfinity_Customer_v3.0.zip",
+        "assetName": "LoncatRawa_Tamsfinity_Customer_v4.0.zip",
         "targetExe": "",
         "processNames": [
           "Loncat Rawa.exe"

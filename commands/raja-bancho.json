@@ -12,6 +12,30 @@
     "color": "#ff5d7a"
   },
   {
+    "value": "geng_1",
+    "label": "🔴 Pilih Geng 1: KUROGANE (komen 1 / kurogane)",
+    "group": "Mode Geng",
+    "color": "#c4202f"
+  },
+  {
+    "value": "geng_2",
+    "label": "🔵 Pilih Geng 2: SHIROGANE (komen 2 / shirogane)",
+    "group": "Mode Geng",
+    "color": "#35488c"
+  },
+  {
+    "value": "geng_3",
+    "label": "🟠 Pilih Geng 3: BENIKAWA (komen 3 / benikawa)",
+    "group": "Mode Geng",
+    "color": "#e0862a"
+  },
+  {
+    "value": "geng_4",
+    "label": "🩵 Pilih Geng 4: KAZEOKA (komen 4 / kazeoka)",
+    "group": "Mode Geng",
+    "color": "#49c1c4"
+  },
+  {
     "value": "koin_1",
     "label": "🪙 1 Koin (Berandal Lv.10)",
     "group": "Gift",
@@ -91,7 +115,7 @@
   },
   {
     "value": "koin_1000",
-    "label": "👑 1000 Koin (Bancho Lv.99 MAX)",
+    "label": "👑 1000 Koin (Bancho Lv.115+)",
     "group": "Gift",
     "color": "#ffc53d"
   },

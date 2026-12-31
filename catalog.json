@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T14:47:32Z",
+  "updatedAt": "2026-12-31T16:22:03.221Z",
   "games": [
     {
       "slug": "mbg",
@@ -2247,7 +2247,7 @@
       "actionLabel": "Raja Bancho (Original Tamsfinity)",
       "subtitle": "Tawuran 3D Antar Sekolah Interaktif TikTok LIVE",
       "subtitleEn": "Interactive 3D School Brawl for TikTok LIVE",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "badge": "Original",
       "themeColor": "#ffc53d",
       "accentGradient": "linear-gradient(135deg, #ffc53d, #b91c2e)",
@@ -2257,16 +2257,16 @@
       "description": "Tawuran 3D orisinal Tamsfinity untuk TikTok LIVE! Penonton turun ke lapangan sebagai anak sekolah, gift menaikkan pangkat dari Murid sampai Bancho, dan KO terbaik diputar ulang gerak lambat.",
       "descriptionEn": "Tamsfinity's original 3D school brawl for TikTok LIVE! Viewers join as students, gifts raise their rank up to Bancho, and the best knockouts get a slow-motion replay.",
       "features": [
-        "Tap Layar Langsung Ikut Tawuran",
-        "6 Pangkat Berseragam & 4 Sekolah",
-        "Replay KO Gerak Lambat",
-        "Mode Geng, Cuaca Hujan & Audio Bebas Hak Cipta"
+        "Tap Layar & Komen 1-4 / Nama Geng Langsung Ikut",
+        "6 Pangkat Berseragam & 4 Sekolah + Mode Geng",
+        "6 Angle Kamera & Custom Keybind + Replay KO",
+        "Cuaca Hujan & Audio Bebas Hak Cipta"
       ],
       "featuresEn": [
-        "Tap the Screen to Join",
-        "6 Uniformed Ranks & 4 Schools",
-        "Slow-Motion KO Replay",
-        "Gang Mode, Rain & Royalty-Free Audio"
+        "Tap Screen or Comment 1-4 / Gang Name to Join",
+        "6 Uniformed Ranks & 4 Schools + Gang Mode",
+        "6 Camera Angles & Custom Keybinds + KO Replay",
+        "Rain Weather & Royalty-Free Audio"
       ],
       "license": {
         "mode": "gamedev",
@@ -2298,7 +2298,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rajabancho-v0.2.0/RajaBancho_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rajabancho-v0.3.0/RajaBancho_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,
@@ -2342,11 +2342,11 @@
         "localTemplateKey": "raja-bancho",
         "profileName": "RajaBanchoxTamsfinity",
         "title": "Raja Bancho · Tamsfinity Original",
-        "badge": "18 Actions · 19 Events",
+        "badge": "22 Actions · 27 Events",
         "icon": "sports_mma",
         "accentColor": "#ffc53d",
-        "description": "Preset resmi Raja Bancho: 100 like, ketik \"ikut\", atau follow untuk ikut gratis; tiap tier gift naik level sesuai koin (Lv.10–Lv.99), langsung turun, dan pulih.",
-        "descriptionEn": "Official Raja Bancho preset: 100 likes, comment \"join\", or follow to join free; every gift tier scales level by coins (Lv.10–Lv.99), skips the queue, and heals.",
+        "description": "Preset resmi Raja Bancho: 100 like, follow, atau komen \"ikut\" / 1-4 / nama geng (kurogane, shirogane, benikawa, kazeoka) untuk ikut & pilih geng; tiap tier gift naik level sesuai koin (Lv.10+ tanpa batas), langsung turun, dan pulih.",
+        "descriptionEn": "Official Raja Bancho preset: 100 likes, follow, or comment \"join\" / 1-4 / gang name (kurogane, shirogane, benikawa, kazeoka) to join & pick a gang; every gift tier scales level by coins (Lv.10+, unlimited level), skips the queue, and heals.",
         "templateUrl": "presets/raja-bancho.json"
       }
     },

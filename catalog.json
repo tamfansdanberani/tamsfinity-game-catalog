@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T07:51:00Z",
+  "updatedAt": "2027-01-01T08:35:47Z",
   "games": [
     {
       "slug": "mbg",
@@ -2556,6 +2556,228 @@
         "description": "Preset resmi Hapus Tato v1.0 (Malvin Gaming): 16 Actions & 15 Events siap pakai (Tato Nama/Foto, Pusaran Penghapus, Lubang Hitam, Tumpahan/Meteor Tinta, Tornado, Hapus Semua, Tinta Sekujur Badan, Mundur Klien, Langsung Menang, Gacha Pengali, Kalah Instan, Penjara Laser, dan Kontrol Streamer).",
         "descriptionEn": "Official Hapus Tato v1.0 (Malvin Gaming) preset: 16 Actions & 15 Events ready to use (Name/Photo Tattoos, Eraser Vortex, Black Hole, Ink Spills/Meteors, Tornado, Clear All, Full-Body Ink, Step Back, Instant Win, Multiplier Gacha, Instant Lose, Laser Cage, and Streamer Controls)."
       }
+    },
+    {
+      "slug": "tnt",
+      "actionGameId": "tnt",
+      "presetKey": "tnt",
+      "enabled": true,
+      "order": 20,
+      "name": "Tamsfinity TNT | Original Standalone",
+      "actionLabel": "Tamsfinity TNT (Original Standalone)",
+      "subtitle": "Bangun & Ledakkan Arena 3D Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive 3D Block Arena & TNT Chaos for TikTok LIVE",
+      "version": "v2.2.5",
+      "badge": "Original",
+      "themeColor": "#ef4444",
+      "accentGradient": "linear-gradient(135deg, #f97316, #dc2626)",
+      "headerBackground": "linear-gradient(135deg, #2b0909 0%, #1c102b 55%, #3d1604 100%)",
+      "iconUrl": "assets/tnt-icon.png",
+      "bannerUrl": "assets/tnt-banner.webp",
+      "description": "Game TNT 3D standalone orisinal Tamsfinity tanpa perlu client atau server Minecraft! Penonton menjatuhkan TNT, Zeus Reset, Forest Reset, Black Hole, hingga Hujan Meteor secara real-time saat Anda membangun arena.",
+      "descriptionEn": "Tamsfinity's original standalone 3D TNT game — no Minecraft client or server required! Viewers drop TNT, Zeus Reset, Forest Reset, Black Hole, and Meteor Showers in real time while you build the arena.",
+      "features": [
+        "Standalone 3D Tanpa Client / Server Minecraft",
+        "Zeus, Forest, Black Hole, Meteor & TNT Nuke Sinematik",
+        "Tata Letak HUD 16:9 & 9:16 + Pop-up Foto Gifter",
+        "Auto Build, Hitung Mundur & Audio Bebas Hak Cipta"
+      ],
+      "featuresEn": [
+        "Standalone 3D Without Minecraft Client or Server",
+        "Cinematic Zeus, Forest, Black Hole, Meteor & TNT Nuke",
+        "16:9 & 9:16 HUD Layout + Viewer Avatar Pop-ups",
+        "Auto Build, Countdown & Royalty-Free Audio"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "tnt",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Tamsfinity TNT.",
+        "successInstruction": "Buka <b>Tamsfinity TNT</b> lalu login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/tnt-v2.2.5/TamsfinityTNT_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "TamsfinityTNT_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "Tamsfinity-TNT.exe"
+        ],
+        "launchExe": "Tamsfinity-TNT.exe",
+        "launchLabel": "Mainkan Tamsfinity TNT",
+        "launchLabelEn": "Play Tamsfinity TNT",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      },
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6814",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "tnt_1",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/tnt.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "tnt",
+        "profileName": "TNTxTamsfinity",
+        "title": "Tamsfinity TNT · Original Standalone",
+        "badge": "23 Actions · 26 Events",
+        "icon": "local_fire_department",
+        "accentColor": "#ef4444",
+        "description": "Preset resmi Tamsfinity TNT: follow, like, dan gift langsung menjatuhkan TNT, Zeus, Forest, Black Hole, hingga Meteor ke arena.",
+        "descriptionEn": "Official Tamsfinity TNT preset: follows, likes, and gifts drop TNT, Zeus, Forest, Black Hole, and Meteors directly onto the arena.",
+        "templateUrl": "presets/tnt.json"
+      }
+    },
+    {
+      "slug": "sand",
+      "actionGameId": "sand",
+      "presetKey": "sand",
+      "enabled": true,
+      "order": 21,
+      "name": "Tamsfinity SAND | Original Standalone",
+      "actionLabel": "Tamsfinity SAND (Original Standalone)",
+      "subtitle": "Gali Pasir vs Serangan Gurun 3D Interaktif TikTok LIVE",
+      "subtitleEn": "Interactive 3D Sand Digging vs Desert Chaos for TikTok LIVE",
+      "version": "v1.1.0",
+      "badge": "Original",
+      "themeColor": "#f59e0b",
+      "accentGradient": "linear-gradient(135deg, #f59e0b, #d97706)",
+      "headerBackground": "linear-gradient(135deg, #2d1b06 0%, #1e1326 55%, #451a03 100%)",
+      "iconUrl": "assets/sand-icon.png",
+      "bannerUrl": "assets/sand-banner.webp",
+      "description": "Game gali pasir 3D orisinal Tamsfinity! Penonton menimbun arena dengan Badai Pasir, Cacing Raksasa, Black Hole, dan Piramida Terkutuk, sementara Anda menggali dengan sekop, Tsunami, UFO, dan Gacha Pengali hingga x100.",
+      "descriptionEn": "Tamsfinity's original 3D sand-digging game! Viewers bury the arena with Sandstorms, Giant Sandworms, Black Holes, and Cursed Pyramids while you clear it using shovels, Tsunamis, UFOs, and up to x100 Gacha multipliers.",
+      "features": [
+        "Arena Pasir Dinamis + Mode Longsor & Batas Kalah",
+        "Serangan Badai Pasir, Cacing Raksasa, Black Hole & Piramida",
+        "Bantuan Tsunami, UFO Penyedot, Bor Raksasa & Gacha x100",
+        "Kamera TPP/FPP + Tata Letak HUD 16:9 & 9:16"
+      ],
+      "featuresEn": [
+        "Dynamic Sand Arena + Avalanche & Lose Height Modes",
+        "Sandstorm, Giant Sandworm, Black Hole & Pyramid Attacks",
+        "Tsunami, UFO Vacuum, Giant Drill & x100 Gacha Multiplier",
+        "TPP/FPP Camera + 16:9 & 9:16 HUD Layout"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "sand",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Tamsfinity SAND.",
+        "successInstruction": "Buka <b>Tamsfinity SAND</b> lalu login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sand-v1.1.0/TamsfinitySAND_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "TamsfinitySAND_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "Tamsfinity-SAND.exe"
+        ],
+        "launchExe": "Tamsfinity-SAND.exe",
+        "launchLabel": "Mainkan Tamsfinity SAND",
+        "launchLabelEn": "Play Tamsfinity SAND",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      },
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6815",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "sand_1",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/sand.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "sand",
+        "profileName": "SANDxTamsfinity",
+        "title": "Tamsfinity SAND · Original Standalone",
+        "badge": "25 Actions · 38 Events",
+        "icon": "hourglass_top",
+        "accentColor": "#f59e0b",
+        "description": "Preset resmi Tamsfinity SAND (1–899 Koin / Train): duel Tim Serang (Pasir, Lapisan, Meteor, Badai, Cacing, Black Hole, Piramida) vs Tim Bantu (TNT, Keruk, Perisai, Bor, Hutan, Zeus, UFO, Tsunami) + Gacha Pengali, 100 Likes & Heart Me acak.",
+        "descriptionEn": "Official Tamsfinity SAND preset (1–899 Coins / Train): Team Attack (Sand, Layers, Meteor, Storm, Sandworm, Black Hole, Pyramid) vs Team Help (TNT, Dig, Shield, Drill, Forest, Zeus, UFO, Tsunami) + Gacha Multiplier, 100 Likes & random Heart Me.",
+        "templateUrl": "presets/sand.json"
+      }
     }
   ],
   "bundles": [
@@ -2594,7 +2816,9 @@
         "balapbrojol",
         "raja-bancho",
         "gtasa",
-        "hapus-tato"
+        "hapus-tato",
+        "tnt",
+        "sand"
       ],
       "license": {
         "mode": "gamedev",

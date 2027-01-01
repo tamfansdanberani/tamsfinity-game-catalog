@@ -1,0 +1,1190 @@
+{
+  "_tamsfinityVersion": "1.7.0",
+  "name": "SANDxTamsfinity",
+  "goals": {},
+  "actions": [
+    {
+      "id": "act_sand_50",
+      "name": "SERANG: 50 Pasir [Rose 1c / 100 Likes]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "sand_50",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_sand_250",
+      "name": "SERANG: 250 Pasir [Finger Heart 5c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "sand_250",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 4
+      }
+    },
+    {
+      "id": "act_sand_layer_1",
+      "name": "SERANG: 1x Lapisan Pasir [Hi Bear 10c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "sand_layer",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 4
+      }
+    },
+    {
+      "id": "act_sand_rain",
+      "name": "SERANG: Hujan Pasir [I love you 10c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "sand_rain",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 4
+      }
+    },
+    {
+      "id": "act_sand_meteor",
+      "name": "SERANG: Meteor Pasir [Perfume 20c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "meteor",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 5
+      }
+    },
+    {
+      "id": "act_sand_layer_5",
+      "name": "SERANG: 5x Lapisan Pasir [Bouquet Flower 30c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "sand_layer",
+        "mbgCount": 5,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 5
+      }
+    },
+    {
+      "id": "act_sand_meteor_shower",
+      "name": "SERANG: Hujan Meteor [Confetti 100c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "meteor_shower",
+        "mbgCount": 2,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 6
+      }
+    },
+    {
+      "id": "act_sand_storm",
+      "name": "SERANG: Badai Pasir [Hand Heart 100c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "sandstorm",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 7
+      }
+    },
+    {
+      "id": "act_sand_worm",
+      "name": "SERANG: Cacing Pasir Raksasa [Sunglasses 199c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "sandworm",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 7
+      }
+    },
+    {
+      "id": "act_sand_layer_10",
+      "name": "SERANG: 10x Lapisan Pasir [Corgi 299c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "sand_layer",
+        "mbgCount": 10,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 6
+      }
+    },
+    {
+      "id": "act_sand_blackhole",
+      "name": "SERANG: Black Hole Pasir [Wishing Cake 400c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "blackhole",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 8
+      }
+    },
+    {
+      "id": "act_sand_pyramid",
+      "name": "SERANG: Piramida Terkutuk [Swan 699c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "pyramid",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 9
+      }
+    },
+    {
+      "id": "act_sand_tnt_1",
+      "name": "BANTU: 1 TNT [TikTok 1c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "tnt_1",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 3
+      }
+    },
+    {
+      "id": "act_sand_tnt_5",
+      "name": "BANTU: 5 TNT [Tempe Tofu 5c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "tnt_5",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 4
+      }
+    },
+    {
+      "id": "act_sand_tnt_rain",
+      "name": "BANTU: TNT Rain [Rosa 10c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "tnt_rain",
+        "mbgCount": 3,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 5
+      }
+    },
+    {
+      "id": "act_sand_dig_layer",
+      "name": "BANTU: Keruk 2 Lapisan [Headphone TikTok 20c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "dig_layer",
+        "mbgCount": 2,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 4
+      }
+    },
+    {
+      "id": "act_sand_tnt_nuke",
+      "name": "BANTU: TNT Nuke [Doughnut 30c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "tnt_nuke",
+        "mbgCount": 5,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 6
+      }
+    },
+    {
+      "id": "act_sand_shield",
+      "name": "BANTU: Perisai Pasir 20 dtk [Paper Crane 99c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "shield",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 6
+      }
+    },
+    {
+      "id": "act_sand_zeus_rain",
+      "name": "BANTU: TNT Zeus Rain [Mishka Bear 100c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "zeus_rain",
+        "mbgCount": 10,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 8
+      }
+    },
+    {
+      "id": "act_sand_drill",
+      "name": "BANTU: Bor Raksasa [Hearts 199c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "drill",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 7
+      }
+    },
+    {
+      "id": "act_sand_forest",
+      "name": "BANTU: Hutan Ajaib [Boxing Gloves 299c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "forest",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 8
+      }
+    },
+    {
+      "id": "act_sand_zeus",
+      "name": "BANTU: Petir Zeus [Money Gun 500c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "zeus",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 8
+      }
+    },
+    {
+      "id": "act_sand_ufo",
+      "name": "BANTU: UFO Penyedot [You're Amazing 500c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "ufo",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 8
+      }
+    },
+    {
+      "id": "act_sand_tsunami",
+      "name": "BANTU ULTIMATE: TSUNAMI [Train 899c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "tsunami",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 10
+      }
+    },
+    {
+      "id": "act_sand_gacha",
+      "name": "GACHA: Pengali x2–x100 [Hat & Mustache 99c]",
+      "enabled": true,
+      "duration": 1,
+      "overlayScreen": "1",
+      "whatHappens": [
+        "trigger_mbg_action"
+      ],
+      "rewards": {
+        "addPoints": false,
+        "removePoints": false
+      },
+      "settings": {
+        "overlayScreen": "1",
+        "volume": 100,
+        "autoDuration": true,
+        "repeat": true,
+        "mbgGame": "sand",
+        "mbgCommand": "gacha",
+        "mbgCount": 1,
+        "mbgUrl": "http://127.0.0.1:6815",
+        "mbgDuration": 7
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "ev_sand_likes_100",
+      "enabled": true,
+      "what": "likes",
+      "minLikes": 100,
+      "minCoins": 0,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_50"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_rose",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5655",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_50"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_tiktok",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5269",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_tnt_1"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_heartme",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "7934",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_50",
+        "act_sand_tnt_1",
+        "act_sand_250",
+        "act_sand_tnt_5",
+        "act_sand_layer_1",
+        "act_sand_tnt_rain",
+        "act_sand_meteor",
+        "act_sand_dig_layer"
+      ]
+    },
+    {
+      "id": "ev_sand_fingerheart",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5487",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_250"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_tempetofu",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5462",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_tnt_5"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_hibear",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "10293",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_layer_1"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_iloveyou",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5779",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_rain"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_rosa",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "8913",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_tnt_rain"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_perfume",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5658",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_meteor"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_headphone",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "60028",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_dig_layer"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_bouquet",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5780",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_layer_5"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_doughnut",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5879",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_tnt_nuke"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_papercrane",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5659",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_shield"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_hatmustache",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "6427",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_gacha"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_confetti",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5585",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_meteor_shower"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_handheart",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5660",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_storm"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_mishka",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5566",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_zeus_rain"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_sunglasses",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5509",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_worm"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_hearts",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5586",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_drill"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_corgi",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "6267",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_layer_10"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_gloves",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "6007",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_forest"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_cake",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "13999",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_blackhole"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_moneygun",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "7168",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_zeus"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_amazing",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "9948",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_ufo"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_swan",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5897",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_pyramid"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_train",
+      "enabled": true,
+      "what": "specific_gift",
+      "minLikes": 0,
+      "minCoins": 0,
+      "specificGift": "5978",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [
+        "act_sand_tsunami"
+      ],
+      "triggerRandom": []
+    },
+    {
+      "id": "ev_sand_min_1",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 1,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_50",
+        "act_sand_tnt_1"
+      ]
+    },
+    {
+      "id": "ev_sand_min_5",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 5,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_250",
+        "act_sand_tnt_5"
+      ]
+    },
+    {
+      "id": "ev_sand_min_10",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 10,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_layer_1",
+        "act_sand_rain",
+        "act_sand_tnt_rain"
+      ]
+    },
+    {
+      "id": "ev_sand_min_20",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 20,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_meteor",
+        "act_sand_dig_layer"
+      ]
+    },
+    {
+      "id": "ev_sand_min_30",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 30,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_layer_5",
+        "act_sand_tnt_nuke"
+      ]
+    },
+    {
+      "id": "ev_sand_min_99",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 99,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_shield",
+        "act_sand_gacha",
+        "act_sand_meteor_shower",
+        "act_sand_storm",
+        "act_sand_zeus_rain"
+      ]
+    },
+    {
+      "id": "ev_sand_min_199",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 199,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_worm",
+        "act_sand_drill"
+      ]
+    },
+    {
+      "id": "ev_sand_min_299",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 299,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_layer_10",
+        "act_sand_forest"
+      ]
+    },
+    {
+      "id": "ev_sand_min_400",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 400,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_blackhole",
+        "act_sand_zeus",
+        "act_sand_ufo"
+      ]
+    },
+    {
+      "id": "ev_sand_min_699",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 699,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_pyramid",
+        "act_sand_ufo",
+        "act_sand_zeus"
+      ]
+    },
+    {
+      "id": "ev_sand_min_899",
+      "enabled": true,
+      "what": "gift_min_coins",
+      "minLikes": 0,
+      "minCoins": 899,
+      "specificGift": "",
+      "specificEmote": "",
+      "specificComment": "",
+      "triggerAll": [],
+      "triggerRandom": [
+        "act_sand_tsunami",
+        "act_sand_pyramid"
+      ]
+    }
+  ]
+}

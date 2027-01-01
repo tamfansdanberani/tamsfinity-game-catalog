@@ -1,0 +1,271 @@
+{
+  "game": "sand",
+  "webhookHost": "http://127.0.0.1:6815",
+  "urlStyle": "query_spawn",
+  "commands": [
+    {
+      "value": "sand_1",
+      "label": "1 Pasir",
+      "group": "Menyerang",
+      "color": "#facc15"
+    },
+    {
+      "value": "sand_5",
+      "label": "5 Pasir",
+      "group": "Menyerang",
+      "color": "#fbbf24"
+    },
+    {
+      "value": "sand_10",
+      "label": "10 Pasir",
+      "group": "Menyerang",
+      "color": "#f59e0b"
+    },
+    {
+      "value": "sand_20",
+      "label": "20 Pasir",
+      "group": "Menyerang",
+      "color": "#f97316"
+    },
+    {
+      "value": "sand_30",
+      "label": "30 Pasir",
+      "group": "Menyerang",
+      "color": "#f97316"
+    },
+    {
+      "value": "sand_50",
+      "label": "50 Pasir",
+      "group": "Menyerang",
+      "color": "#ea580c"
+    },
+    {
+      "value": "sand_100",
+      "label": "100 Pasir",
+      "group": "Menyerang",
+      "color": "#ea580c"
+    },
+    {
+      "value": "sand_250",
+      "label": "250 Pasir",
+      "group": "Menyerang",
+      "color": "#dc2626"
+    },
+    {
+      "value": "sand_300",
+      "label": "300 Pasir",
+      "group": "Menyerang",
+      "color": "#dc2626"
+    },
+    {
+      "value": "sand_1000",
+      "label": "1000 Pasir",
+      "group": "Menyerang",
+      "color": "#b91c1c"
+    },
+    {
+      "value": "sand_1000_m1",
+      "label": "1000 Pasir (-1 WIN)",
+      "group": "Menyerang",
+      "color": "#991b1b"
+    },
+    {
+      "value": "sand_3000_m5",
+      "label": "3000 Pasir (-5 WIN)",
+      "group": "Menyerang",
+      "color": "#7f1d1d"
+    },
+    {
+      "value": "sand_5000_m10",
+      "label": "5000 Pasir (-10 WIN)",
+      "group": "Menyerang",
+      "color": "#450a0a"
+    },
+    {
+      "value": "gacha",
+      "label": "GACHA PENGALI (x2 sampai x100, 30 detik)",
+      "group": "Gacha",
+      "color": "#fbbf24"
+    },
+    {
+      "value": "sand_rain",
+      "label": "Hujan Pasir",
+      "group": "Menyerang",
+      "color": "#fb923c"
+    },
+    {
+      "value": "sand_layer",
+      "label": "Lapisan Pasir (1 lapis penuh)",
+      "group": "Menyerang",
+      "color": "#d97706"
+    },
+    {
+      "value": "meteor_shower",
+      "label": "Hujan Meteor",
+      "group": "Menyerang",
+      "color": "#ef4444"
+    },
+    {
+      "value": "sandstorm",
+      "label": "BADAI PASIR",
+      "group": "Menyerang",
+      "color": "#b45309"
+    },
+    {
+      "value": "meteor",
+      "label": "METEOR PASIR",
+      "group": "Menyerang",
+      "color": "#dc2626"
+    },
+    {
+      "value": "sandworm",
+      "label": "CACING PASIR",
+      "group": "Menyerang",
+      "color": "#c2410c"
+    },
+    {
+      "value": "blackhole",
+      "label": "BLACK HOLE PASIR",
+      "group": "Menyerang",
+      "color": "#7c3aed"
+    },
+    {
+      "value": "pyramid",
+      "label": "PIRAMIDA TERKUTUK",
+      "group": "Menyerang",
+      "color": "#ca8a04"
+    },
+    {
+      "value": "tnt_1",
+      "label": "1 TNT",
+      "group": "Membantu",
+      "color": "#86efac"
+    },
+    {
+      "value": "tnt_5",
+      "label": "5 TNT",
+      "group": "Membantu",
+      "color": "#4ade80"
+    },
+    {
+      "value": "tnt_10",
+      "label": "10 TNT",
+      "group": "Membantu",
+      "color": "#4ade80"
+    },
+    {
+      "value": "tnt_30",
+      "label": "30 TNT",
+      "group": "Membantu",
+      "color": "#22c55e"
+    },
+    {
+      "value": "tnt_100",
+      "label": "100 TNT",
+      "group": "Membantu",
+      "color": "#16a34a"
+    },
+    {
+      "value": "tnt_rain",
+      "label": "Hujan TNT",
+      "group": "Membantu",
+      "color": "#22c55e"
+    },
+    {
+      "value": "zeus_rain",
+      "label": "Hujan Zeus",
+      "group": "Membantu",
+      "color": "#38bdf8"
+    },
+    {
+      "value": "tnt_nuke",
+      "label": "Nuklir TNT",
+      "group": "Membantu",
+      "color": "#15803d"
+    },
+    {
+      "value": "dig_layer",
+      "label": "Keruk Lapisan",
+      "group": "Membantu",
+      "color": "#2dd4bf"
+    },
+    {
+      "value": "shield",
+      "label": "PERISAI PASIR (20 detik)",
+      "group": "Membantu",
+      "color": "#22d3ee"
+    },
+    {
+      "value": "tsunami",
+      "label": "TSUNAMI",
+      "group": "Membantu",
+      "color": "#0ea5e9"
+    },
+    {
+      "value": "ufo",
+      "label": "UFO PENYEDOT",
+      "group": "Membantu",
+      "color": "#34d399"
+    },
+    {
+      "value": "drill",
+      "label": "BOR RAKSASA",
+      "group": "Membantu",
+      "color": "#eab308"
+    },
+    {
+      "value": "zeus",
+      "label": "PETIR ZEUS",
+      "group": "Membantu",
+      "color": "#60a5fa"
+    },
+    {
+      "value": "forest",
+      "label": "HUTAN AJAIB",
+      "group": "Membantu",
+      "color": "#16a34a"
+    },
+    {
+      "value": "add_wins",
+      "label": "Tambah WIN",
+      "group": "Lainnya",
+      "color": "#4ade80"
+    },
+    {
+      "value": "reduce_wins",
+      "label": "Kurangi WIN",
+      "group": "Lainnya",
+      "color": "#f87171"
+    },
+    {
+      "value": "new_round",
+      "label": "Ronde Baru",
+      "group": "Lainnya",
+      "color": "#94a3b8"
+    },
+    {
+      "value": "clear_arena",
+      "label": "Kosongkan Arena",
+      "group": "Lainnya",
+      "color": "#94a3b8"
+    },
+    {
+      "value": "toggle_countdown",
+      "label": "Hitung Mundur ON/OFF",
+      "group": "Lainnya",
+      "color": "#94a3b8"
+    },
+    {
+      "value": "toggle_slowcd",
+      "label": "Lambat di Detik Akhir ON/OFF",
+      "group": "Lainnya",
+      "color": "#94a3b8"
+    },
+    {
+      "value": "toggle_autodig",
+      "label": "Gali Otomatis ON/OFF",
+      "group": "Lainnya",
+      "color": "#94a3b8"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "game": "tnt",
+  "webhookHost": "http://127.0.0.1:6814",
+  "urlStyle": "query_spawn",
+  "commands": [
+    {
+      "value": "tnt_1",
+      "label": "1 TNT (Fuse 20t, Power 2.5)",
+      "group": "TNT",
+      "color": "#facc15"
+    },
+    {
+      "value": "tnt_5",
+      "label": "5 TNT (Fuse 40t, Power 3.0)",
+      "group": "TNT",
+      "color": "#fb923c"
+    },
+    {
+      "value": "tnt_10",
+      "label": "10 TNT (Fuse 40t, Power 3.0)",
+      "group": "TNT",
+      "color": "#f97316"
+    },
+    {
+      "value": "tnt_20",
+      "label": "20 TNT (Fuse 40t, Power 3.0)",
+      "group": "TNT",
+      "color": "#ef4444"
+    },
+    {
+      "value": "tnt_30",
+      "label": "30 TNT (Fuse 40t, Power 3.0)",
+      "group": "TNT",
+      "color": "#dc2626"
+    },
+    {
+      "value": "tnt_100",
+      "label": "100 TNT (Fuse 40t, Power 3.0)",
+      "group": "TNT",
+      "color": "#b91c1c"
+    },
+    {
+      "value": "tnt_300",
+      "label": "300 TNT (Fuse 40t, Power 3.0)",
+      "group": "TNT",
+      "color": "#991b1b"
+    },
+    {
+      "value": "tnt_1000",
+      "label": "1000 TNT (Subscribe / Gift)",
+      "group": "TNT",
+      "color": "#a855f7"
+    },
+    {
+      "value": "tnt_1000_m1",
+      "label": "1000 TNT (-1 WIN)",
+      "group": "TNT",
+      "color": "#9333ea"
+    },
+    {
+      "value": "tnt_3000_m5",
+      "label": "3000 TNT (-5 WIN)",
+      "group": "TNT",
+      "color": "#16a34a"
+    },
+    {
+      "value": "tnt_5000_m10",
+      "label": "5000 TNT (-10 WIN)",
+      "group": "TNT",
+      "color": "#ec4899"
+    },
+    {
+      "value": "tnt_rain",
+      "label": "TNT Rain (3x3 Wave + Thunder)",
+      "group": "Rain & Chaos",
+      "color": "#38bdf8"
+    },
+    {
+      "value": "zeus_rain",
+      "label": "Zeus Rain (TNT Rain + Petir)",
+      "group": "Rain & Chaos",
+      "color": "#818cf8"
+    },
+    {
+      "value": "tnt_nuke",
+      "label": "TNT Nuke (Brutal 1-Tick)",
+      "group": "Rain & Chaos",
+      "color": "#c084fc"
+    },
+    {
+      "value": "forest_reset",
+      "label": "Forest Reset (Pohon Raksasa + Badai Daun)",
+      "group": "Rain & Chaos",
+      "color": "#22c55e"
+    },
+    {
+      "value": "zeus_reset",
+      "label": "Zeus Reset (Badai + Tombak Petir)",
+      "group": "Rain & Chaos",
+      "color": "#e879f9"
+    },
+    {
+      "value": "blackhole",
+      "label": "Black Hole Reset (Sedot Seluruh Arena)",
+      "group": "Rain & Chaos",
+      "color": "#a78bfa"
+    },
+    {
+      "value": "meteor",
+      "label": "Meteor Raksasa (Kawah + Api)",
+      "group": "Rain & Chaos",
+      "color": "#fb923c"
+    },
+    {
+      "value": "meteor_shower",
+      "label": "Hujan Meteor (12 Meteor Kecil)",
+      "group": "Rain & Chaos",
+      "color": "#f97316"
+    },
+    {
+      "value": "fake_tnt",
+      "label": "Fake TNT Troll (Nama Random)",
+      "group": "Rain & Chaos",
+      "color": "#f472b6"
+    },
+    {
+      "value": "help_build",
+      "label": "Help Full Build (Isi 4 Lapisan)",
+      "group": "Help & Admin",
+      "color": "#4ade80"
+    },
+    {
+      "value": "aquascape",
+      "label": "AquaScape (Isi Air + Ikan)",
+      "group": "Help & Admin",
+      "color": "#2dd4bf"
+    },
+    {
+      "value": "add_wins",
+      "label": "Tambah Win Counter",
+      "group": "Help & Admin",
+      "color": "#22c55e"
+    },
+    {
+      "value": "reduce_wins",
+      "label": "Kurangi Win Counter",
+      "group": "Help & Admin",
+      "color": "#f87171"
+    },
+    {
+      "value": "clear_arena",
+      "label": "Kosongkan Arena",
+      "group": "Help & Admin",
+      "color": "#94a3b8"
+    },
+    {
+      "value": "toggle_countdown",
+      "label": "Toggle Auto Countdown",
+      "group": "Help & Admin",
+      "color": "#cbd5e1"
+    },
+    {
+      "value": "toggle_faketnt",
+      "label": "Toggle Fake TNT Countdown",
+      "group": "Help & Admin",
+      "color": "#cbd5e1"
+    },
+    {
+      "value": "toggle_autobuild",
+      "label": "Toggle Auto Build",
+      "group": "Help & Admin",
+      "color": "#cbd5e1"
+    }
+  ]
+}

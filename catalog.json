@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T08:54:27Z",
+  "updatedAt": "2027-01-01T15:18:19Z",
   "games": [
     {
       "slug": "mbg",
@@ -2778,6 +2778,119 @@
         "descriptionEn": "Official Tamsfinity SAND preset (1–899 Coins / Train): Team Attack (Sand, Layers, Meteor, Storm, Sandworm, Black Hole, Pyramid) vs Team Help (TNT, Dig, Shield, Drill, Forest, Zeus, UFO, Tsunami) + Gacha Multiplier, 100 Likes & random Heart Me.",
         "templateUrl": "presets/sand.json"
       }
+    },
+    {
+      "slug": "cuci-kinclong",
+      "actionGameId": "cuci-kinclong",
+      "presetKey": "cuci-kinclong",
+      "enabled": true,
+      "order": 22,
+      "name": "Cuci Kinclong | Tamsfinity Original",
+      "actionLabel": "Cuci Kinclong (Original Tamsfinity)",
+      "subtitle": "Cuci Mobil di Rawa Malam, Tim Baik vs Tim Jahat",
+      "subtitleEn": "Night Swamp Car Wash, Good Team vs Evil Team",
+      "version": "v0.6.0",
+      "badge": "Original",
+      "themeColor": "#5bb8f2",
+      "accentGradient": "linear-gradient(135deg, #5bb8f2, #1d5c93)",
+      "headerBackground": "linear-gradient(135deg, rgba(11, 12, 14, 0.94) 0%, rgba(20, 52, 82, 0.90) 60%, rgba(47, 143, 216, 0.88) 100%)",
+      "iconUrl": "assets/cuci-kinclong-icon.png",
+      "bannerUrl": "assets/cuci-kinclong-banner.webp",
+      "description": "Cuci mobil 3D orisinal Tamsfinity di bangsal tepi rawa. Tim Baik menurunkan angka sisa kotoran, Tim Jahat menaikkannya. Ada Naga Air, Lubang Hitam, Tornado, Tsunami, Meteor, Portal Langit, Gacha Pengali, dan papan peringkat kedua tim. Penonton bisa memasukkan mobilnya ke antrean cuci, lengkap dengan foto profil dan nama di pelatnya.",
+      "descriptionEn": "Tamsfinity's original 3D car wash in a night swamp. The Good Team brings the dirt counter down, the Evil Team pushes it up. Features a Water Dragon, a Black Hole, a Tornado, a Tsunami, a Meteor, a Sky Portal, a multiplier gacha, and a leaderboard for both teams. Viewers can queue their own car to be washed, complete with their profile photo and name on the plate.",
+      "features": [
+        "Tim Baik vs Tim Jahat, Satu Angka Kotoran",
+        "Naga Air, Lubang Hitam, Tsunami, Meteor, Portal Langit",
+        "Antre Mobil Penonton dengan Foto & Nama di Pelat",
+        "Host FPP/TPP, Bebas Keliling Peta Rawa",
+        "Layar Tegak 9:16 atau Mendatar 16:9"
+      ],
+      "featuresEn": [
+        "Good Team vs Evil Team, One Dirt Counter",
+        "Water Dragon, Black Hole, Tsunami, Meteor, Sky Portal",
+        "Viewer Car Queue with Photo & Name on Plate",
+        "First/Third-Person Host, Free-Roam Swamp Map",
+        "Portrait 9:16 or Landscape 16:9"
+      ],
+      "license": {
+        "mode": "gamedev",
+        "gamedevSlug": "cucikinclong",
+        "bundleSlug": "malvin-pass",
+        "hideStandaloneCard": true,
+        "loginInstruction": "Gunakan <b>Email & Password</b> akun <b>Malvin x Tamsfinity</b> Anda untuk login langsung di dalam game Cuci Kinclong.",
+        "successInstruction": "Buka <b>Cuci Kinclong</b> lalu login dengan email & password akun Tamsfinity Anda.",
+        "tiers": [
+          {
+            "id": "30d",
+            "name": "30 Hari",
+            "nameEn": "30 Days",
+            "tag": "BULANAN",
+            "tagEn": "MONTHLY",
+            "sub": "Akses penuh 30 hari",
+            "subEn": "Full access for 30 days",
+            "defaultPrice": 150000
+          },
+          {
+            "id": "lifetime",
+            "name": "Permanen",
+            "nameEn": "Lifetime",
+            "tag": "BEST VALUE",
+            "tagEn": "BEST VALUE",
+            "sub": "Sekali bayar selamanya",
+            "subEn": "Pay once, keep forever",
+            "defaultPrice": 300000
+          }
+        ]
+      },
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/cucikinclong-v0.6.0/CuciKinclong_Tamsfinity_Customer.zip",
+      "downloadComingSoon": false,
+      "installer": {
+        "enabled": true,
+        "type": "standalone",
+        "githubRepo": "",
+        "assetName": "CuciKinclong_Tamsfinity_Customer.zip",
+        "targetExe": "",
+        "processNames": [
+          "CuciKinclong.exe"
+        ],
+        "launchExe": "CuciKinclong.exe",
+        "launchLabel": "Mainkan Cuci Kinclong",
+        "launchLabelEn": "Play Cuci Kinclong",
+        "detect": {
+          "steamAppIds": [],
+          "steamFolderNames": [],
+          "epicKeywords": [],
+          "registryKeys": [],
+          "registryValue": "",
+          "commonPaths": []
+        },
+        "prerequisites": [],
+        "preserveIfExists": [],
+        "notes": "Otomatis terpasang di folder TamsfinityGames & langsung bisa dimainkan 1-klik. Update terbaru otomatis menimpa file lama.",
+        "notesEn": "Automatically installs into TamsfinityGames and launches in 1 click. Future updates automatically replace old files."
+      },
+      "webhook": {
+        "enabled": true,
+        "defaultHost": "http://127.0.0.1:6830",
+        "urlStyle": "query_spawn",
+        "includeCountQuery": true,
+        "defaultCommand": "like",
+        "avatarProxyFormat": "none",
+        "durationCommands": []
+      },
+      "commandsUrl": "commands/cuci-kinclong.json",
+      "preset": {
+        "enabled": true,
+        "localTemplateKey": "cuci-kinclong",
+        "profileName": "CuciKinclongxTamsfinity",
+        "title": "Cuci Kinclong · Tamsfinity Original",
+        "badge": "19 Actions · 17 Events",
+        "icon": "local_car_wash",
+        "accentColor": "#5bb8f2",
+        "description": "Preset resmi Cuci Kinclong (maks 1000 koin): 100 like & gift 1 koin menyiram air pakai ember, 10 koin untuk semprot (ikut menyemprot + skor), Antre Mobil untuk memasukkan mobil penonton, Heart Me memutar gacha, dan gift 1–1000 koin untuk Tim Baik vs Tim Jahat.",
+        "descriptionEn": "Official Cuci Kinclong preset (max 1000 coins): 100 likes & 1-coin gifts splash a water bucket, 10 coins to join and spray, Car Queue to put the viewer's car in line, Heart Me to spin the gacha, and 1–1000 coin gifts for Good Team vs Evil Team.",
+        "templateUrl": "presets/cuci-kinclong.json"
+      }
     }
   ],
   "bundles": [
@@ -2818,7 +2931,8 @@
         "gtasa",
         "hapus-tato",
         "tnt",
-        "sand"
+        "sand",
+        "cuci-kinclong"
       ],
       "license": {
         "mode": "gamedev",

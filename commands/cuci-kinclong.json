@@ -1,0 +1,152 @@
+[
+  {
+    "value": "like",
+    "label": "🪣 Siram Ember (100 Like / 1c)",
+    "group": "Cuci (Tim Baik)",
+    "color": "#5bb8f2"
+  },
+  {
+    "value": "donat",
+    "label": "🚗 Antre Mobil",
+    "group": "Mobil",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "donat_hatchback",
+    "label": "🚗 Antre Mobil · Lincah (hatchback)",
+    "group": "Mobil",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "donat_mpv",
+    "label": "🚗 Antre Mobil · Rombongan (MPV)",
+    "group": "Mobil",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "donat_suv",
+    "label": "🚗 Antre Mobil · Jelajah (SUV)",
+    "group": "Mobil",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "donat_sport",
+    "label": "🚗 Antre Mobil · Kilat (sport)",
+    "group": "Mobil",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "donat_sedan",
+    "label": "🚗 Antre Mobil · Anggun (sedan)",
+    "group": "Mobil",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "donat_pickup",
+    "label": "🚗 Antre Mobil · Tangguh (pickup)",
+    "group": "Mobil",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "semprot",
+    "label": "💦 Semprot",
+    "group": "Cuci (Tim Baik)",
+    "color": "#5bb8f2"
+  },
+  {
+    "value": "busa",
+    "label": "🫧 Busa Salju",
+    "group": "Cuci (Tim Baik)",
+    "color": "#5bb8f2"
+  },
+  {
+    "value": "sikat",
+    "label": "🧽 Gerbang Sikat",
+    "group": "Cuci (Tim Baik)",
+    "color": "#5bb8f2"
+  },
+  {
+    "value": "tirai",
+    "label": "🌊 Tirai Air",
+    "group": "Cuci (Tim Baik)",
+    "color": "#5bb8f2"
+  },
+  {
+    "value": "naga",
+    "label": "🐉 Naga Air",
+    "group": "Cuci (Tim Baik)",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "lubang",
+    "label": "🕳️ Lubang Hitam",
+    "group": "Cuci (Tim Baik)",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "burung",
+    "label": "🐦 Kotoran Burung",
+    "group": "Kotori (Tim Jahat)",
+    "color": "#a9713c"
+  },
+  {
+    "value": "lumpur",
+    "label": "🟤 Lempar Lumpur",
+    "group": "Kotori (Tim Jahat)",
+    "color": "#a9713c"
+  },
+  {
+    "value": "debu",
+    "label": "🌪️ Tornado",
+    "group": "Kotori (Tim Jahat)",
+    "color": "#a9713c"
+  },
+  {
+    "value": "banjir",
+    "label": "🌊 Tsunami Lumpur",
+    "group": "Kotori (Tim Jahat)",
+    "color": "#a9713c"
+  },
+  {
+    "value": "meteor",
+    "label": "☄️ Meteor",
+    "group": "Kotori (Tim Jahat)",
+    "color": "#a9713c"
+  },
+  {
+    "value": "portal",
+    "label": "🌀 Portal Langit",
+    "group": "Kotori (Tim Jahat)",
+    "color": "#a9713c"
+  },
+  {
+    "value": "gacha",
+    "label": "🎰 Gacha Pengali",
+    "group": "Khusus",
+    "color": "#f6c21c"
+  },
+  {
+    "value": "menang",
+    "label": "🏆 Menang Langsung",
+    "group": "Kontrol",
+    "color": "#94a3b8"
+  },
+  {
+    "value": "kalah",
+    "label": "💀 Kalah Langsung",
+    "group": "Kontrol",
+    "color": "#94a3b8"
+  },
+  {
+    "value": "lewati",
+    "label": "⏭️ Mobil Berikutnya",
+    "group": "Kontrol",
+    "color": "#94a3b8"
+  },
+  {
+    "value": "reset",
+    "label": "🔄 Reset Game",
+    "group": "Kontrol",
+    "color": "#ef4444"
+  }
+]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T15:18:19Z",
+  "updatedAt": "2027-01-01T16:29:17Z",
   "games": [
     {
       "slug": "mbg",
@@ -2567,7 +2567,7 @@
       "actionLabel": "Tamsfinity TNT (Original Standalone)",
       "subtitle": "Bangun & Ledakkan Arena 3D Interaktif TikTok LIVE",
       "subtitleEn": "Interactive 3D Block Arena & TNT Chaos for TikTok LIVE",
-      "version": "v2.2.5",
+      "version": "v2.2.6",
       "badge": "Original",
       "themeColor": "#ef4444",
       "accentGradient": "linear-gradient(135deg, #f97316, #dc2626)",
@@ -2618,7 +2618,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/tnt-v2.2.5/TamsfinityTNT_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/tnt-v2.2.6/TamsfinityTNT_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,
@@ -2678,7 +2678,7 @@
       "actionLabel": "Tamsfinity SAND (Original Standalone)",
       "subtitle": "Gali Pasir vs Serangan Gurun 3D Interaktif TikTok LIVE",
       "subtitleEn": "Interactive 3D Sand Digging vs Desert Chaos for TikTok LIVE",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "badge": "Original",
       "themeColor": "#f59e0b",
       "accentGradient": "linear-gradient(135deg, #f59e0b, #d97706)",
@@ -2729,7 +2729,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sand-v1.1.0/TamsfinitySAND_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/sand-v1.1.1/TamsfinitySAND_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,

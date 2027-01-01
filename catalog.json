@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T17:00:27.058Z",
+  "updatedAt": "2027-01-01T07:02:40Z",
   "games": [
     {
       "slug": "mbg",
@@ -1960,9 +1960,9 @@
       "order": 14,
       "name": "Loncat Rawa | Tamsfinity Edition",
       "actionLabel": "Loncat Rawa (Malvin Gaming)",
-      "subtitle": "Loncat di Rawa Malam 50 Level Interaktif TikTok LIVE",
-      "subtitleEn": "50-Level Night Swamp Jumping Game for TikTok LIVE",
-      "version": "v4.0",
+      "subtitle": "Loncat di Rawa Malam 100 Level Interaktif TikTok LIVE",
+      "subtitleEn": "100-Level Night Swamp Jumping Game for TikTok LIVE",
+      "version": "v4.1",
       "badge": "Official Collab",
       "themeColor": "#10b981",
       "accentGradient": "linear-gradient(135deg, #10b981, #eab308)",
@@ -1973,12 +1973,12 @@
       "descriptionEn": "100-level night swamp parkour game with 21 progressive obstacles, giant bird/monster level transitions, Custom Gacha Pool, custom Save Me image & Punch ON/OFF for TikTok LIVE! Viewers help (Level Up, Push Wind, Emergency Bridge, Lantern Shield, Punch OFF, Save) or troll (Level Down, Skull, Punch, Wave, Force Jump, Fragile Plank, Hungry Croc, Guardian Rampage, Reset, Random Wheel) with 7-slot popups.",
       "features": [
         "100 Level Rawa Malam + Atur Isi Gacha & Custom Gambar Bantu Saya",
-        "20 Aksi Tim Baik, Tim Jahat, Punch ON/OFF & Roda Acak + Pop-Up 7 Slot",
+        "20 Aksi Tim Baik, Tim Jahat, Punch ON/OFF, Custom Jarak Tengkorak & Pop-Up 7 Slot",
         "Login Lisensi Malvin x Tamsfinity [F11]"
       ],
       "featuresEn": [
         "100 Night Swamp Levels + Custom Gacha Pool & Save Me Image",
-        "20 Team Good, Team Evil, Punch ON/OFF & Wheel Actions + 7-Slot Popups",
+        "20 Team Good, Team Evil, Punch ON/OFF, Custom Skull Knockback & 7-Slot Popups",
         "Malvin x Tamsfinity License Login [F11]"
       ],
       "license": {
@@ -2001,7 +2001,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/loncat-rawa-v4.0/LoncatRawa_Tamsfinity_Customer_v4.0.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/loncat-rawa-v4.1/LoncatRawa_Tamsfinity_Customer_v4.1.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6824",
@@ -2030,7 +2030,7 @@
         "enabled": true,
         "type": "standalone",
         "githubRepo": "",
-        "assetName": "LoncatRawa_Tamsfinity_Customer_v4.0.zip",
+        "assetName": "LoncatRawa_Tamsfinity_Customer_v4.1.zip",
         "targetExe": "",
         "processNames": [
           "Loncat Rawa.exe"

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T08:35:47Z",
+  "updatedAt": "2027-01-01T08:54:27Z",
   "games": [
     {
       "slug": "mbg",
@@ -1962,7 +1962,7 @@
       "actionLabel": "Loncat Rawa (Malvin Gaming)",
       "subtitle": "Loncat di Rawa Malam 100 Level Interaktif TikTok LIVE",
       "subtitleEn": "100-Level Night Swamp Jumping Game for TikTok LIVE",
-      "version": "v4.2",
+      "version": "v4.3",
       "badge": "Official Collab",
       "themeColor": "#10b981",
       "accentGradient": "linear-gradient(135deg, #10b981, #eab308)",
@@ -2001,7 +2001,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/loncat-rawa-v4.2/LoncatRawa_Tamsfinity_Customer_v4.2.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/loncat-rawa-v4.3/LoncatRawa_Tamsfinity_Customer_v4.3.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6824",
@@ -2030,7 +2030,7 @@
         "enabled": true,
         "type": "standalone",
         "githubRepo": "",
-        "assetName": "LoncatRawa_Tamsfinity_Customer_v4.2.zip",
+        "assetName": "LoncatRawa_Tamsfinity_Customer_v4.3.zip",
         "targetExe": "",
         "processNames": [
           "Loncat Rawa.exe"

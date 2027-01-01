@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T07:02:40Z",
+  "updatedAt": "2027-01-01T07:51:00Z",
   "games": [
     {
       "slug": "mbg",
@@ -1962,7 +1962,7 @@
       "actionLabel": "Loncat Rawa (Malvin Gaming)",
       "subtitle": "Loncat di Rawa Malam 100 Level Interaktif TikTok LIVE",
       "subtitleEn": "100-Level Night Swamp Jumping Game for TikTok LIVE",
-      "version": "v4.1",
+      "version": "v4.2",
       "badge": "Official Collab",
       "themeColor": "#10b981",
       "accentGradient": "linear-gradient(135deg, #10b981, #eab308)",
@@ -1972,12 +1972,12 @@
       "description": "Game parkour rawa malam 100 level dengan 21 rintangan bertahap, animasi burung/monster naik-turun level, Atur Isi Gacha, custom gambar Bantu Saya & Punch ON/OFF untuk TikTok LIVE! Penonton membantu (Naik Level, Angin, Jembatan Darurat, Perisai Lentera, Punch OFF, Selamat) atau mengganggu (Turun Level, Tengkorak, Punch, Ombak, Paksa Loncat, Papan Rapuh, Buaya Lapar, Amukan Penunggu, Reset, Roda Acak) dengan pop-up 7 slot.",
       "descriptionEn": "100-level night swamp parkour game with 21 progressive obstacles, giant bird/monster level transitions, Custom Gacha Pool, custom Save Me image & Punch ON/OFF for TikTok LIVE! Viewers help (Level Up, Push Wind, Emergency Bridge, Lantern Shield, Punch OFF, Save) or troll (Level Down, Skull, Punch, Wave, Force Jump, Fragile Plank, Hungry Croc, Guardian Rampage, Reset, Random Wheel) with 7-slot popups.",
       "features": [
-        "100 Level Rawa Malam + Atur Isi Gacha & Custom Gambar Bantu Saya",
+        "100 Level Rawa Malam + Custom Maks Level / Endless, Atur Isi Gacha & Gambar Bantu Saya",
         "20 Aksi Tim Baik, Tim Jahat, Punch ON/OFF, Custom Jarak Tengkorak & Pop-Up 7 Slot",
         "Login Lisensi Malvin x Tamsfinity [F11]"
       ],
       "featuresEn": [
-        "100 Night Swamp Levels + Custom Gacha Pool & Save Me Image",
+        "100 Night Swamp Levels + Custom Max Level / Endless, Gacha Pool & Save Me Image",
         "20 Team Good, Team Evil, Punch ON/OFF, Custom Skull Knockback & 7-Slot Popups",
         "Malvin x Tamsfinity License Login [F11]"
       ],
@@ -2001,7 +2001,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/loncat-rawa-v4.1/LoncatRawa_Tamsfinity_Customer_v4.1.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/loncat-rawa-v4.2/LoncatRawa_Tamsfinity_Customer_v4.2.zip",
       "webhook": {
         "enabled": true,
         "defaultHost": "http://127.0.0.1:6824",
@@ -2030,7 +2030,7 @@
         "enabled": true,
         "type": "standalone",
         "githubRepo": "",
-        "assetName": "LoncatRawa_Tamsfinity_Customer_v4.1.zip",
+        "assetName": "LoncatRawa_Tamsfinity_Customer_v4.2.zip",
         "targetExe": "",
         "processNames": [
           "Loncat Rawa.exe"

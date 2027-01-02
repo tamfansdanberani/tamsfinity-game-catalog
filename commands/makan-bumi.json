@@ -1,0 +1,122 @@
+[
+  {
+    "label": "🍴 Garpu Jatuh (-10rb)",
+    "color": "#10b981",
+    "group": "Tim Lapar (Kurangi)",
+    "value": "gigit"
+  },
+  {
+    "label": "🌧️ Hujan Garpu (-100rb)",
+    "color": "#34d399",
+    "group": "Tim Lapar (Kurangi)",
+    "value": "hujan_garpu"
+  },
+  {
+    "label": "🪏 Sekop Raksasa (-500rb)",
+    "color": "#06b6d4",
+    "group": "Tim Lapar (Kurangi)",
+    "value": "sekop"
+  },
+  {
+    "label": "🔱 Garpu Raksasa (-1jt)",
+    "color": "#0ea5e9",
+    "group": "Tim Lapar (Kurangi)",
+    "value": "garpu_raksasa"
+  },
+  {
+    "label": "🧁 Kiriman Kue (+10rb)",
+    "color": "#fb7185",
+    "group": "Tim Koki (Tambah)",
+    "value": "adonan"
+  },
+  {
+    "label": "🎂 Hujan Kue (+100rb)",
+    "color": "#f43f5e",
+    "group": "Tim Koki (Tambah)",
+    "value": "hujan_kue"
+  },
+  {
+    "label": "💉 Sedot Lemak (+200rb)",
+    "color": "#e11d48",
+    "group": "Tim Koki (Tambah)",
+    "value": "sedot_lemak"
+  },
+  {
+    "label": "🍰 Tart Raksasa (+500rb)",
+    "color": "#dc2626",
+    "group": "Tim Koki (Tambah)",
+    "value": "tart"
+  },
+  {
+    "label": "🌊 Banjir Adonan (+1jt)",
+    "color": "#be123c",
+    "group": "Tim Koki (Tambah)",
+    "value": "adonan_raksasa"
+  },
+  {
+    "label": "🏭 Pabrik Kue Meledak (+2jt)",
+    "color": "#991b1b",
+    "group": "Tim Koki (Tambah)",
+    "value": "pabrik"
+  },
+  {
+    "label": "⬆️ Naik Alat",
+    "color": "#3b82f6",
+    "group": "Alat & Gacha",
+    "value": "naik_alat"
+  },
+  {
+    "label": "⬇️ Turun Alat",
+    "color": "#6366f1",
+    "group": "Alat & Gacha",
+    "value": "turun_alat"
+  },
+  {
+    "label": "🎰 Gacha Pengali",
+    "color": "#a855f7",
+    "group": "Alat & Gacha",
+    "value": "gacha"
+  },
+  {
+    "label": "🕳️ Lubang Hitam",
+    "color": "#7c3aed",
+    "group": "Alat & Gacha",
+    "value": "lubang"
+  },
+  {
+    "label": "🛟 Selamatkan",
+    "color": "#22c55e",
+    "group": "Alat & Gacha",
+    "value": "selamat"
+  },
+  {
+    "label": "🏆 Menang Instan",
+    "color": "#22c55e",
+    "group": "Streamer",
+    "value": "win"
+  },
+  {
+    "label": "💀 Kalah Instan",
+    "color": "#ef4444",
+    "group": "Streamer",
+    "value": "lose"
+  },
+  {
+    "label": "➕ WINS +1",
+    "color": "#10b981",
+    "group": "Streamer",
+    "value": "win_plus"
+  },
+  {
+    "label": "➖ WINS -1",
+    "color": "#f97316",
+    "group": "Streamer",
+    "value": "win_minus"
+  },
+  {
+    "label": "🔄 Ulang Ronde",
+    "color": "#38bdf8",
+    "group": "Streamer",
+    "value": "restart"
+  }
+]

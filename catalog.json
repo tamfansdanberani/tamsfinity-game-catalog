@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-02T10:35:03Z",
+  "updatedAt": "2027-01-02T11:22:07.151Z",
   "games": [
     {
       "slug": "mbg",
@@ -2247,7 +2247,7 @@
       "actionLabel": "Raja Bancho (Original Tamsfinity)",
       "subtitle": "Tawuran 3D Antar Sekolah Interaktif TikTok LIVE",
       "subtitleEn": "Interactive 3D School Brawl for TikTok LIVE",
-      "version": "v0.3.0",
+      "version": "v0.4.0",
       "badge": "Original",
       "themeColor": "#ffc53d",
       "accentGradient": "linear-gradient(135deg, #ffc53d, #b91c2e)",
@@ -2260,13 +2260,13 @@
         "Tap Layar & Komen 1-4 / Nama Geng Langsung Ikut",
         "6 Pangkat Berseragam & 4 Sekolah + Mode Geng",
         "6 Angle Kamera & Custom Keybind + Replay KO",
-        "Cuaca Hujan & Audio Bebas Hak Cipta"
+        "Atur Jumlah Bot (1-22), Mode EXP (KO / Tiap Serangan) & Timer Reset"
       ],
       "featuresEn": [
         "Tap Screen or Comment 1-4 / Gang Name to Join",
         "6 Uniformed Ranks & 4 Schools + Gang Mode",
         "6 Camera Angles & Custom Keybinds + KO Replay",
-        "Rain Weather & Royalty-Free Audio"
+        "Custom Bot Count, EXP Modes (KO / Per-Hit) & Auto Reset Timer"
       ],
       "license": {
         "mode": "gamedev",
@@ -2298,7 +2298,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rajabancho-v0.3.0/RajaBancho_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/rajabancho-v0.4.0/RajaBancho_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,

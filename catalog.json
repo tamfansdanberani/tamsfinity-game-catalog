@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-02T11:22:07.151Z",
+  "updatedAt": "2027-01-02T12:05:37Z",
   "games": [
     {
       "slug": "mbg",
@@ -2789,7 +2789,7 @@
       "actionLabel": "Cuci Kinclong (Original Tamsfinity)",
       "subtitle": "Cuci Mobil 3D di Tepi Rawa, Tim Baik vs Tim Jahat",
       "subtitleEn": "3D Swamp Car Wash, Good Team vs Evil Team",
-      "version": "v0.7.1",
+      "version": "v0.8.0",
       "badge": "Original",
       "themeColor": "#5bb8f2",
       "accentGradient": "linear-gradient(135deg, #5bb8f2, #1d5c93)",
@@ -2799,18 +2799,18 @@
       "description": "Cuci mobil 3D orisinal Tamsfinity di bangsal tepi rawa. Tim Baik menurunkan angka sisa kotoran, Tim Jahat menaikkannya. Ada Naga Air, Lubang Hitam, Tornado, Tsunami, Meteor, Portal Langit, Gacha Pengali, dan papan peringkat kedua tim. Penonton bisa memasukkan mobilnya ke antrean cuci, lengkap dengan foto profil dan nama di pelatnya.",
       "descriptionEn": "Tamsfinity's original 3D car wash in a night swamp. The Good Team brings the dirt counter down, the Evil Team pushes it up. Features a Water Dragon, a Black Hole, a Tornado, a Tsunami, a Meteor, a Sky Portal, a multiplier gacha, and a leaderboard for both teams. Viewers can queue their own car to be washed, complete with their profile photo and name on the plate.",
       "features": [
+        "14 Model Mobil (Termasuk Mobil MBG, Pajero, Fortuner, Civic)",
         "4 Waktu Peta (Malam, Fajar, Siang, Senja) & Shader Baru",
         "Tim Baik vs Tim Jahat, Skor Minus & Kecepatan Cuci",
-        "Naga Air, Lubang Hitam, Tsunami, Meteor, Portal Langit",
-        "Antre Mobil Penonton + NPC Penyemprot Aktif",
-        "Resize Jendela Fleksibel 9:16, 16:9 hingga Bebas Tarik"
+        "Naga Air, Lubang Hitam, Tornado Lumpur, Tsunami, Meteor, Portal",
+        "Antre Mobil Penonton + Resize Jendela Fleksibel"
       ],
       "featuresEn": [
+        "14 Car Models (Including MBG Van, Pajero, Fortuner, Civic)",
         "4 Times of Day (Night, Dawn, Day, Dusk) & Upgraded Shaders",
         "Good vs Evil Team, Configurable Negative Score & Wash Speed",
-        "Water Dragon, Black Hole, Tsunami, Meteor, Sky Portal",
-        "Viewer Car Queue + Active Helper Spray NPCs",
-        "Flexible Mouse-Resizable Window (9:16, 16:9, or Custom)"
+        "Water Dragon, Black Hole, Mud Tornado, Tsunami, Meteor, Portal",
+        "Viewer Car Queue + Flexible Mouse-Resizable Window"
       ],
       "license": {
         "mode": "gamedev",
@@ -2842,7 +2842,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/cucikinclong-v0.7.1/CuciKinclong_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/cucikinclong-v0.8.0/CuciKinclong_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,

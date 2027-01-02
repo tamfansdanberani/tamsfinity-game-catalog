@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-02T09:51:00Z",
+  "updatedAt": "2027-01-02T10:35:03Z",
   "games": [
     {
       "slug": "mbg",
@@ -2789,7 +2789,7 @@
       "actionLabel": "Cuci Kinclong (Original Tamsfinity)",
       "subtitle": "Cuci Mobil 3D di Tepi Rawa, Tim Baik vs Tim Jahat",
       "subtitleEn": "3D Swamp Car Wash, Good Team vs Evil Team",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "badge": "Original",
       "themeColor": "#5bb8f2",
       "accentGradient": "linear-gradient(135deg, #5bb8f2, #1d5c93)",
@@ -2842,7 +2842,7 @@
           }
         ]
       },
-      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/cucikinclong-v0.7.0/CuciKinclong_Tamsfinity_Customer.zip",
+      "downloadUrl": "https://github.com/tamfansdanberani/tamsfinity-mod-releases/releases/download/cucikinclong-v0.7.1/CuciKinclong_Tamsfinity_Customer.zip",
       "downloadComingSoon": false,
       "installer": {
         "enabled": true,

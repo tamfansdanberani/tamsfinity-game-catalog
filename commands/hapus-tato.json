@@ -1,18 +1,164 @@
 [
-    { "value": "hapus20", "label": "🌀 Pusaran Penghapus (Tim Baik)", "color": "#10b981", "group": "Tim Baik" },
-    { "value": "hapus50", "label": "🕳️ Lubang Hitam (Tim Baik)", "color": "#34d399", "group": "Tim Baik" },
-    { "value": "hapus150", "label": "🌪️ Tornado Penghapus (Tim Baik)", "color": "#06b6d4", "group": "Tim Baik" },
-    { "value": "bersih", "label": "✨ Hapus Semua Tato (Tim Baik)", "color": "#38bdf8", "group": "Tim Baik" },
-    { "value": "menang", "label": "🏆 Langsung Menang (Tim Baik)", "color": "#22c55e", "group": "Tim Baik" },
-    { "value": "nama", "label": "✍️ Tato Nama Pengirim (Tim Jahat)", "color": "#ef4444", "group": "Tim Jahat" },
-    { "value": "foto", "label": "🖼️ Tato Foto Pengirim (Tim Jahat)", "color": "#f43f5e", "group": "Tim Jahat" },
-    { "value": "tambah50", "label": "💧 Tumpahan Tinta (Tim Jahat)", "color": "#fb7185", "group": "Tim Jahat" },
-    { "value": "tambah150", "label": "☄️ Meteor Tinta (Tim Jahat)", "color": "#e11d48", "group": "Tim Jahat" },
-    { "value": "sekujur", "label": "🖤 Tinta Sekujur Badan (Tim Jahat)", "color": "#dc2626", "group": "Tim Jahat" },
-    { "value": "mundur", "label": "⏪ Mundur 1 Klien (Tim Jahat)", "color": "#b91c1c", "group": "Tim Jahat" },
-    { "value": "kalah", "label": "💀 Kalah Instan (Tim Jahat)", "color": "#991b1b", "group": "Tim Jahat" },
-    { "value": "penjara", "label": "⛓️ Penjara Laser (Tim Jahat)", "color": "#f97316", "group": "Tim Jahat" },
-    { "value": "gacha", "label": "🎰 Gacha Pengali", "color": "#a855f7", "group": "Gacha" },
-    { "value": "win_plus", "label": "➕ WINS +1", "color": "#22c55e", "group": "Streamer" },
-    { "value": "win_minus", "label": "➖ WINS -1", "color": "#f97316", "group": "Streamer" }
+    {
+        "label":  "🫧 Semprot Busa (Tim Baik)",
+        "color":  "#10b981",
+        "group":  "Tim Baik",
+        "value":  "hapus20"
+    },
+    {
+        "label":  "🧻 Lap Raksasa (Tim Baik)",
+        "color":  "#34d399",
+        "group":  "Tim Baik",
+        "value":  "hapus50"
+    },
+    {
+        "label":  "⚡ Laser Raksasa (Tim Baik)",
+        "color":  "#06b6d4",
+        "group":  "Tim Baik",
+        "value":  "hapus150"
+    },
+    {
+        "label":  "🛡️ Krim Pelindung (Tim Baik)",
+        "color":  "#2dd4bf",
+        "group":  "Tim Baik",
+        "value":  "krim"
+    },
+    {
+        "label":  "🛰️ Laser Satelit (Tim Baik)",
+        "color":  "#0ea5e9",
+        "group":  "Tim Baik",
+        "value":  "satelit"
+    },
+    {
+        "label":  "🚒 Truk Damkar (Tim Baik)",
+        "color":  "#38bdf8",
+        "group":  "Tim Baik",
+        "value":  "damkar"
+    },
+    {
+        "label":  "🐘 Gajah Penyedot Tinta (Tim Baik)",
+        "color":  "#60a5fa",
+        "group":  "Tim Baik",
+        "value":  "gajah"
+    },
+    {
+        "label":  "🧹 Pasukan Penghapus (Tim Baik)",
+        "color":  "#4ade80",
+        "group":  "Tim Baik",
+        "value":  "pasukan_hapus"
+    },
+    {
+        "label":  "✨ Hapus Semua Tato (Tim Baik)",
+        "color":  "#38bdf8",
+        "group":  "Tim Baik",
+        "value":  "bersih"
+    },
+    {
+        "label":  "🏆 Langsung Menang (Tim Baik)",
+        "color":  "#22c55e",
+        "group":  "Tim Baik",
+        "value":  "menang"
+    },
+    {
+        "label":  "🖼️ Foto Kecil Pengirim (Tim Jahat)",
+        "color":  "#f87171",
+        "group":  "Tim Jahat",
+        "value":  "foto_kecil"
+    },
+    {
+        "label":  "🖼️ Foto Sedang Pengirim (Tim Jahat)",
+        "color":  "#f43f5e",
+        "group":  "Tim Jahat",
+        "value":  "foto"
+    },
+    {
+        "label":  "🖼️ Foto Besar Pengirim (Tim Jahat)",
+        "color":  "#e11d48",
+        "group":  "Tim Jahat",
+        "value":  "foto_besar"
+    },
+    {
+        "label":  "✍️ Tato Nama Pengirim (Tim Jahat)",
+        "color":  "#ef4444",
+        "group":  "Tim Jahat",
+        "value":  "nama"
+    },
+    {
+        "label":  "💧 Tumpahan Tinta (Tim Jahat)",
+        "color":  "#fb7185",
+        "group":  "Tim Jahat",
+        "value":  "tambah50"
+    },
+    {
+        "label":  "🍾 Botol Tinta Pecah (Tim Jahat)",
+        "color":  "#e11d48",
+        "group":  "Tim Jahat",
+        "value":  "tambah150"
+    },
+    {
+        "label":  "🖤 Tinta Sekujur Badan (Tim Jahat)",
+        "color":  "#dc2626",
+        "group":  "Tim Jahat",
+        "value":  "sekujur"
+    },
+    {
+        "label":  "🌊 Ombak Tinta (Tim Jahat)",
+        "color":  "#be123c",
+        "group":  "Tim Jahat",
+        "value":  "ombak"
+    },
+    {
+        "label":  "🐙 Gurita Tinta (Tim Jahat)",
+        "color":  "#9f1239",
+        "group":  "Tim Jahat",
+        "value":  "gurita"
+    },
+    {
+        "label":  "🖋️ Pasukan Mesin Tato (Tim Jahat)",
+        "color":  "#b91c1c",
+        "group":  "Tim Jahat",
+        "value":  "pasukan_tato"
+    },
+    {
+        "label":  "🚛 Truk Tangki Tinta (Tim Jahat)",
+        "color":  "#991b1b",
+        "group":  "Tim Jahat",
+        "value":  "truk"
+    },
+    {
+        "label":  "⏪ Mundur 1 Klien (Tim Jahat)",
+        "color":  "#b91c1c",
+        "group":  "Tim Jahat",
+        "value":  "mundur"
+    },
+    {
+        "label":  "💀 Kalah Instan (Tim Jahat)",
+        "color":  "#991b1b",
+        "group":  "Tim Jahat",
+        "value":  "kalah"
+    },
+    {
+        "label":  "⛓️ Penjara Laser (Tim Jahat)",
+        "color":  "#f97316",
+        "group":  "Tim Jahat",
+        "value":  "penjara"
+    },
+    {
+        "label":  "🎰 Gacha Pengali",
+        "color":  "#a855f7",
+        "group":  "Gacha",
+        "value":  "gacha"
+    },
+    {
+        "label":  "➕ WINS +1",
+        "color":  "#22c55e",
+        "group":  "Streamer",
+        "value":  "win_plus"
+    },
+    {
+        "label":  "➖ WINS -1",
+        "color":  "#f97316",
+        "group":  "Streamer",
+        "value":  "win_minus"
+    }
 ]
